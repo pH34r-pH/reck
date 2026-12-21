@@ -1,6 +1,6 @@
 # Research and development register
 
-Proposed work, grouped by dependency. Each row specifies a comparison or a reviewable artifact. Start with RECK-33 and its misconception check RECK-38. A null result counts as completion.
+Proposed work, grouped by dependency. Each row specifies a comparison or a reviewable artifact. The pantheon and its stories come first and do not wait on any study here. When testing begins, start with RECK-33 and its misconception check RECK-38. A null result counts as completion. RECK-01 through RECK-18 belong to the wider questions set aside for later.
 
 
 ## Cultural knowledge

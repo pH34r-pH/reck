@@ -31,6 +31,16 @@ A slain god needs a rebirth to return. A fulfilled god can appear as a guest at 
 - **The Narrow Kingdom**. An old ruler loses the stars but still sets the course of the ferries. A navigator must decide where his warrants expire. This is restricted jurisdiction, not a death.
 - **The Second Thunder**. Two distant courts hear the same storm. Preserve separate histories and voices. Shared physics cannot establish that two sacred traditions are interchangeable.
 
+## The road to Hunger
+
+Four tales introduce Praxis and Signa separately. *Hunger* brings them together. *The Empty Mill* follows it. Praxis has no mouth of his own in the first two. Keep measurement failures out of his early tales and rewards out of hers, so that the meeting in *Hunger* is new.
+
+- [The Longest Road](road.md). The cord is honest and the road is good. Praxis wants an answer from a far slope, and the short pass has none. Check whether readers blame the sisters or the bargain.
+- [The Swiftest Ship](ship.md). Praxis spends whatever Ilvane leaves out, and then finds he has spent his own voice. Stop at “Nothing else?” in the last scene and ask what will happen to the house.
+- [The Night of No Lamps](lamps.md). Silence with somebody behind it. Signa's shout only adds to the noise. Stop when Bram points and ask what his count is worth.
+- [The Bell at Upper Teth](bell.md). A sound with nobody behind it. Pair with the lamps and ask what the two tests have in common. The hollow keys return in *Hunger*.
+- [The Empty Mill](mill.md). The failure from *Hunger* with nobody wanting it. Praxis could silence the crowd and does not. Check whether readers think his song started the wheel.
+
 ## Before publication
 
 Read aloud without the commentary. Remove lines that merely translate a scene. Have a second reader identify the turning point and predict a new outcome. Have a subject reviewer check what happens physically. Document invented chronology, translations and any cultural review still needed.

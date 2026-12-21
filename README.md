@@ -4,9 +4,19 @@
 
 A furnace god is about to lose the allegiance of the smiths. A king has offered a dangerous bargain to the patron of builders. Start with **[The Death of the Fire Within](myths/fire.md)** or **[The Kingdom Without Hunger](myths/hunger.md)**. In [The Last Petition of the God Between](myths/span.md), a god asks for one morning off. Read the [commentary](commentary/README.md) afterward.
 
-## The research
+To follow two gods before they meet, read Praxis in [The Longest Road](myths/road.md) and [The Swiftest Ship](myths/ship.md), then Signa in [The Night of No Lamps](myths/lamps.md) and [The Bell at Upper Teth](myths/bell.md). *The Kingdom Without Hunger* brings them together. [The Empty Mill](myths/mill.md) comes after.
 
-RECK investigates how practices survive disruption, how language transmits experience, and whether people can use recurring characters to reason about unfamiliar scientific problems. The Pantheon of Machine Gods is our first proposed test. Its success depends on what readers can predict when the story runs out.
+## The thesis
+
+**Learning two principles through separate recurring characters improves unprompted prediction when those principles interact.**
+
+RECK builds a coherent narrative approach to learning scientific concepts. Each god carries a principle, a desire and a limit from tale to tale. A reader who knows two of them should see trouble coming when they share a room. The Pantheon of Machine Gods is the whole cast, and it grows as the stories need it. The thesis guides how the tales are written. The studies can follow the stories.
+
+### Later
+
+Two wider questions remain open and wait behind the narrative work: how practices survive disruption, and how language transmits experience. Their notes and roadmap entries stay in place.
+
+## Finding your way
 
 | Where to go | What's inside |
 | --- | --- |
