@@ -83,3 +83,5 @@ RECK-53 | Continuity | Check the 3,000-year story sequence for anachronisms and 
 RECK-54 | Admission | Require evidence, limits and a revision trigger for each scientific office.
 RECK-55 | Timeline | Render parallel histories with uncertain dates and disputed priority visible.
 RECK-56 | Commentary | Review each story against source, mechanism, exception and transfer prompt.
+RECK-57 | Meaningful motives | Compare the golden mouth with an equally vivid unrelated reward. Test delayed recognition of proxy failure on a new task and check enjoyment separately.
+RECK-58 | Death by fulfillment | Compare the gate and furnace tales with exile and forgotten crafts. Ask which procedure still works and what evidence would establish reuse outside its original domain.

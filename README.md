@@ -2,7 +2,7 @@
 
 *How much of a lifetime's learning can another mind recover from a story?*
 
-A furnace god is about to lose the allegiance of the smiths. A king has offered a dangerous bargain to the patron of builders. Start with **[The Death of the Fire Within](myths/fire.md)** or **[The Kingdom Without Hunger](myths/hunger.md)**. Read the [commentary](commentary/README.md) afterward.
+A furnace god is about to lose the allegiance of the smiths. A king has offered a dangerous bargain to the patron of builders. Start with **[The Death of the Fire Within](myths/fire.md)** or **[The Kingdom Without Hunger](myths/hunger.md)**. In [The Last Petition of the God Between](myths/span.md), a god asks for one morning off. Read the [commentary](commentary/README.md) afterward.
 
 ## The research
 
@@ -11,7 +11,7 @@ RECK investigates how practices survive disruption, how language transmits exper
 | Where to go | What's inside |
 | --- | --- |
 | [Research foundations](research/README.md) | Cultural persistence, language as distillation, indirect learning |
-| [Roadmap](research/roadmap.md) | RECK-01 through RECK-56, each with a test or deliverable |
+| [Roadmap](research/roadmap.md) | RECK-01 through RECK-58, each with a test or deliverable |
 | [Observatory](observatory/README.md) | A pilot for transfer across disciplines |
 | [Pantheon](pantheon/README.md) | Cast, relationships and limits of the analogies |
 | [Chronicle](chronicle/README.md) | Seven ages, independent discoveries and the dead gods |

@@ -13,7 +13,7 @@ A reader who knows Praxis and Signa should be able to anticipate a danger neithe
 | Ananke | Constraints | Can close a road, cannot choose the destination. |
 | Tyche | Uncertainty | Travels every road and refuses to promise that a good choice will end well. |
 | Phlogiston | The disputed substance of fire | Loves the smiths and will ruin them to keep their worship. Slain at the river. |
-| Praxis | Optimization | Wants a mouth of his own. Holds the granary roads and once held its book. |
+| Praxis | Optimization | Wants a freely given answer. Can compel every outward sign of one. |
 | Signa | Signals and measurement channels | Wants a hearing for the absent. A signal can be distorted or fabricated. |
 | Sophia | Inference | Revises the court's accounts. Some explanations remain indistinguishable. |
 | Mnemos | Persistent memory | Hoards the past, including errors. |
@@ -21,6 +21,18 @@ A reader who knows Praxis and Signa should be able to anticipate a danger neithe
 | Mimesis | Distillation | Can pass on a choice without knowing its cause. |
 | Kyber | Feedback | Hates delay. In chasing an old reading he can destabilize the system. |
 | Dissona | Dissent | Can find a contradiction without knowing which witness erred. |
+
+## Recurring desires and finite offices
+
+| Being | What they seek | How their power complicates it |
+| --- | --- | --- |
+| Signa | To be heard above every other voice | Raising every voice together can bury the weakest again. |
+| Mnemos | To spare the living a second loss | Preserving every version forces each generation to find the relevant one again. |
+| Forma | A warning small enough to reach every village | The omitted exception may be the reason a village needed it. |
+| Kyber | A perfectly still needle | Correcting a delayed reading can keep the needle moving. |
+| The God Between | One morning away from the gates | His followers can copy his method indefinitely. Dead by fulfillment. |
+
+These are pressures on choices, not universal scientific laws. A local task can end while a wider domain endures. The God Between held only the midpoint of a straight span. Geometry survives him.
 
 ## Houses under development
 

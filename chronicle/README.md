@@ -34,3 +34,7 @@ Record births, names, ascensions, alliances, fusion, division, wounds, exile, de
 **Restricted** — Newtonian mechanics retains its authority in appropriate regimes. A useful approximation may lose a universal claim and keep a kingdom.
 
 **Reborn** — Require a new account that explains the old successes, survives the old counterexample and makes a fresh prediction. A new name or a revival of worship is insufficient.
+
+**Death by fulfillment** — [The God Between](../myths/span.md) dies when the final guild learns his construction. Record the precise task, validity conditions, evidence of independent reproduction and the crafts that inherit it. An indispensable result can become an anonymous step in many other procedures. The old office dies while the result continues to work. Its reuse alone is no resurrection.
+
+Contrast Phlogiston, whose central explanation failed, with the god whose method succeeded. For both, lost allegiance explains a change in power. To decide which history to record, inspect what the successors can still reproduce. Also allow abandonment through coercion, fashion or lost infrastructure. Such cases settle neither truth nor completeness.

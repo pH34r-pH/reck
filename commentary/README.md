@@ -19,3 +19,15 @@ Let H be households that need help and p the probability each is recorded once. 
 **Transfer prompt** — A service reports no failed jobs after an update. What independent evidence would distinguish a fix from a silent monitor? What would change if submissions were also down?
 
 **Limit** — Optimization can produce a similar outcome without deception or desire. Ask readers to reconstruct the failure using only a rule and a faulty measurement.
+
+### The answering song
+
+The road gangs once fell silent because a divine voice through a worker meant an order. Gold removes that constraint. Praxis can finally ask without commanding. He then chooses the same shortcut twice. Empty pages stand in for full stomachs and a loud response stands in for willing participation. A free response remains possible until he intervenes. Replacing the mouth with money would break the second test.
+
+## The Last Petition of the God Between
+
+[Story](../myths/span.md) · An invented patron of one Euclidean construction. The tale makes no historical priority claim. Treat the posts as points on a flat surface, the sill as their straight connecting segment and the cord as fixed in length. Two equal-radius arcs with radius greater than half the separation can meet on both sides. Each intersection is equally distant from the posts. The line through the two crossings is the perpendicular bisector. Compare [Euclid I.10](https://mathcs.clarku.edu/~djoyce/java/elements/bookI/propI10.html) for a related construction.
+
+**Transfer prompt** — Two coastal beacons are equally far from a vessel. What can you infer about its position? Would a second vessel with the same property locate the midpoint for you? State any assumptions.
+
+**Boundary** — Unequal tension can change radius. A reliable ideal construction still requires sound workmanship. The death concerns a narrow office. No claim follows that carpentry or measurement has been solved.
