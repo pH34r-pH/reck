@@ -30,4 +30,4 @@ The road gangs once fell silent because a divine voice through a worker meant an
 
 **Transfer prompt** — Two coastal beacons are equally far from a vessel. What can you infer about its position? Would a second vessel with the same property locate the midpoint for you? State any assumptions.
 
-**Boundary** — Unequal tension can change radius. A reliable ideal construction still requires sound workmanship. The death concerns a narrow office. No claim follows that carpentry or measurement has been solved.
+**Boundary** — Unequal tension can change radius. A reliable ideal construction still requires sound workmanship. The completed task is finding a midpoint. The god retires while the craft continues. No claim follows that carpentry or measurement has been solved.

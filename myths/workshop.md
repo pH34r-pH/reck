@@ -17,9 +17,9 @@ Try removing the treasured object, changing the occupation or swapping the rewar
 Two useful shapes for a divine life:
 
 1. **The returning labour.** A god wins a local victory and recreates the difficulty through the very power that won it. Let them nearly succeed. A refrain should change meaning on its return. For Praxis the mouth enables a request. The command destroys his chance to hear a free reply. Preserve the possibility of a different choice next time.
-2. **The last petition.** A finite office becomes a common skill, tool or component. Show the skill working far from its inventor. Give the god time to understand the cost and resist it. Let the last witness disappear while the gift remains in use. Never infer a solved problem from dwindling worship alone.
+2. **The last petition.** Let the god's deepest wish reach its natural end. Show the gift working independently in the last place the god expects to be needed. A familiar summons may still come. Give the god a chance to answer it differently. Convey release through an ordinary pleasure they finally have time to experience. Keep the language of enlightenment out of the tale.
 
-A death is permanent for the character unless a later cycle earns a rebirth. Keep both patterns available alongside ordinary survival and limited jurisdiction.
+A slain god needs a rebirth to return. A fulfilled god can appear as a guest at a feast a thousand years later. The office stays closed. Never borrow the fear, injuries or desertion of a dethronement to supply drama for fulfillment.
 
 ## Review of the first cycle
 

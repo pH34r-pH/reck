@@ -35,6 +35,8 @@ Record births, names, ascensions, alliances, fusion, division, wounds, exile, de
 
 **Reborn** — Require a new account that explains the old successes, survives the old counterexample and makes a fresh prediction. A new name or a revival of worship is insufficient.
 
-**Death by fulfillment** — [The God Between](../myths/span.md) dies when the final guild learns his construction. Record the precise task, validity conditions, evidence of independent reproduction and the crafts that inherit it. An indispensable result can become an anonymous step in many other procedures. The old office dies while the result continues to work. Its reuse alone is no resurrection.
+**Fulfillment** — The oldest rolls count this among the deaths because the office closes forever. The god retires whole, with nothing left to prove or repeat. [The God Between](../myths/span.md) carries his craft to the last shore and finds it has arrived ahead of him. He may still be loved, invoked and remembered. His last worshipper can also be the one who completes his work.
 
-Contrast Phlogiston, whose central explanation failed, with the god whose method succeeded. For both, lost allegiance explains a change in power. To decide which history to record, inspect what the successors can still reproduce. Also allow abandonment through coercion, fashion or lost infrastructure. Such cases settle neither truth nor completeness.
+Record the exact task, the conditions under which the solution holds and who can reproduce it independently. Trace how other crafts absorb it. Later use continues the achievement. It takes no resurrection to draw the arcs again.
+
+Phlogiston loses his throne when his account fails and the smiths turn against him. The God Between finishes his work while his gift flourishes. If a shrine simply falls silent, investigate displacement, coercion and loss of records before assigning either fate.

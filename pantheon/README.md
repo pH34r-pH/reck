@@ -24,15 +24,15 @@ A reader who knows Praxis and Signa should be able to anticipate a danger neithe
 
 ## Recurring desires and finite offices
 
-| Being | What they seek | How their power complicates it |
+| Being | What they seek | What becomes of the desire |
 | --- | --- | --- |
 | Signa | To be heard above every other voice | Raising every voice together can bury the weakest again. |
 | Mnemos | To spare the living a second loss | Preserving every version forces each generation to find the relevant one again. |
 | Forma | A warning small enough to reach every village | The omitted exception may be the reason a village needed it. |
 | Kyber | A perfectly still needle | Correcting a delayed reading can keep the needle moving. |
-| The God Between | One morning away from the gates | His followers can copy his method indefinitely. Dead by fulfillment. |
+| The God Between | One morning away from the gates | His gift reaches the last gate ahead of him. Retired in fulfillment. |
 
-These are pressures on choices, not universal scientific laws. A local task can end while a wider domain endures. The God Between held only the midpoint of a straight span. Geometry survives him.
+These are pressures on choices, not universal scientific laws. A local task can end while a wider domain endures. The God Between held only the midpoint of a straight span. He leaves the cord in human hands.
 
 ## Houses under development
 

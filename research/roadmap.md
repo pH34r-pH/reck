@@ -84,4 +84,4 @@ RECK-54 | Admission | Require evidence, limits and a revision trigger for each s
 RECK-55 | Timeline | Render parallel histories with uncertain dates and disputed priority visible.
 RECK-56 | Commentary | Review each story against source, mechanism, exception and transfer prompt.
 RECK-57 | Meaningful motives | Compare the golden mouth with an equally vivid unrelated reward. Test delayed recognition of proxy failure on a new task and check enjoyment separately.
-RECK-58 | Death by fulfillment | Compare the gate and furnace tales with exile and forgotten crafts. Ask which procedure still works and what evidence would establish reuse outside its original domain.
+RECK-58 | Fulfillment and retirement | Compare the gate and furnace tales with exile and forgotten crafts. Ask what happened to each god, which procedures still work and how to tell independent mastery from simple abandonment. Score recognition of completion separately from recall of the method.
