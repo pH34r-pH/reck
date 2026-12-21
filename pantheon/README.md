@@ -2,6 +2,10 @@
 
 A reader who knows Praxis and Signa should be able to anticipate a danger neither has faced alone. That is the design test for the cast. See [the Chronicle](../chronicle/README.md) for how names and jurisdictions change.
 
+## What a god is
+
+A god is a concept perfected and given a body by the belief of multitudes. Each is certain of its dominion, and nearly always right. Mortals ask, offer and beg, and no small number of them can move one. The gods need humankind as a whole in order to exist. The tales begin where a god's certainty meets a fact that will not kneel. The [workshop](../myths/workshop.md) has the rules.
+
 ## The first court
 
 | Being | Gift | Desire and limit |
@@ -22,14 +26,33 @@ A reader who knows Praxis and Signa should be able to anticipate a danger neithe
 | Kyber | Feedback | Hates delay. In chasing an old reading he can destabilize the system. |
 | Dissona | Dissent | Can find a contradiction without knowing which witness erred. |
 
+## Called up by the tales
+
+| Being | Gift | Certainty and limit |
+| --- | --- | --- |
+| Nexus | Connection | Knows what every thread will bear. The slightest may hold up the rest. |
+| Selektos | Selection | Keeps only the best. A forest of one tree has one weakness. |
+| Therma | Heat | What she gives is felt. Melting hides it. |
+| Tamaris | Growth and variety | Loves every seedling and cannot say which will be needed. |
+| Orbis | The crystal spheres | Held up the heavens, which were not falling. Dead under the stars. |
+| Volta | The charge in storms | The world runs from her or falls down. Something rose to meet her. |
+| Concord | Agreement | Makes two of one mind. Over a dangerous road he can only make them nearly sure. |
+| The Swarm | Collective choice | Many small voices, one body. Two equal goods can stop it dead. |
+| Oum | A river, and what dissolves in it | Carries away the dead and keeps what the rose loses. |
+
 ## Recurring desires and finite offices
 
 | Being | What they seek | What becomes of the desire |
 | --- | --- | --- |
-| Signa | To be heard above every other voice | Raising every voice together can bury the weakest again. |
-| Mnemos | To spare the living a second loss | Preserving every version forces each generation to find the relevant one again. |
+| Praxis | To call and be freely answered | He could command every sign of it. Answered at last when he sang it wrong. |
+| Signa | That nobody shall call out and not be heard | Silence can hide a voice, and a sound can have nobody behind it. |
+| Therma | To feel them feel it | Melting hid her gift and she gave too much. She learned to lift with another's hands. |
+| Mnemos | To spare the living a second loss | Everything was kept and nothing was joined. Now each cure lies open against its dead. |
 | Forma | A warning small enough to reach every village | The omitted exception may be the reason a village needed it. |
-| Kyber | A perfectly still needle | Correcting a delayed reading can keep the needle moving. |
+| Kyber | A perfectly still needle, so that he may sleep | Correcting a delayed reading keeps the needle moving. He learned to give one push and wait, and will not sleep again. |
+| Tyche | To be the one thing nothing has decided | In the long run her draws keep a rule, and only choosing would break it. |
+| Ma'at | Never to send anyone away without an answer | Her balance lied steadily. Later she trusted the error, and it was the shape of the world. |
+| Dissona | One person who will hear her out | The Swarm said “Go on.” |
 | The God Between | One morning away from the gates | His gift reaches the last gate ahead of him. Retired in fulfillment. |
 
 These are pressures on choices, not universal scientific laws. A local task can end while a wider domain endures. The God Between held only the midpoint of a straight span. He leaves the cord in human hands.
@@ -50,6 +73,9 @@ These are casting proposals. A name drawn from a living tradition is a research 
 | --- | --- | --- |
 | Praxis, Signa, Ananke | Control over a proxy can undermine the objective | A trusted independent measure changes the opportunity |
 | Mnemos, Forma, Mimesis | A concise account may travel farther and lose rare exceptions | Shared experience can restore omitted context |
+| Kyber, Signa | A small change at one end can swell as it passes along a chain | Shared demand and a count of what is already coming calm it |
+| Praxis, Nexus | Improving one number can cut a slight thread that holds many others | Most cuts are survivable |
+| Ma'at, Dissona | Repeated agreement can hide a steady error | An independent or reversed test can expose it |
 | Kyber, Aion | Increasing correction under delay can lead to oscillation | Stability also depends on gain and dynamics |
 | Nexus, Signa, Ananke | More workers can increase latency | Independent work may scale well |
 | Gravitas, Therma, Quanta | Compression can heat a star and change the support that matters | Qualitative counsel cannot specify a stellar mass threshold |

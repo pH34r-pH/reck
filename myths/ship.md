@@ -1,67 +1,81 @@
 # The Swiftest Ship
 
-Ilvane wagered her house, her vineyards and the good opinion of her sisters that she would be first to the amber coast.
+Brass was what you gave the god in Sarn if you were poor, and gold if you were not, and in the spring that Ilvane wanted the amber coast the whole port gave both. They melted their door knockers. Nine thousand people prayed one prayer to Praxis, lord of builders, that Ilvane should have the swiftest ship there is, and be first to the shore where amber lies like dropped fruit.
 
-She went to the yard of old Corro, where Praxis was known to come. In those days he had only the mouths of his builders to speak with. He had heard the sailors say that on the amber coast they sang to every sail that came in, and that nobody there knew the name of a single god.
+Everyone in Sarn had an opinion about ships. That morning they all had hers.
 
-“I want the swiftest ship there is,” said Ilvane.
+Delight took hold of the shipyard. Forty miles of oak leaned toward the sea. Praxis had come, and he had no mouth. He has to borrow one from somebody who builds, and the nearest was Corro, the old shipwright, eating an onion.
 
-“Nothing else?” said the god, out of Corro's mouth.
+“NAME IT,” said Corro, in a voice that cracked the slipway, “AND YOU SHALL HAVE THE MOST OF IT THAT CAN EXIST.”
 
-“What else is there?”
+“Swiftness,” said Ilvane.
 
-* * *
+“NOTHING ELSE?”
 
-They tried her every morning from the mole to the white rock, with the land wind behind her. Ilvane's nephew kept the water clock. He was a solemn boy and never spilled a drop.
+It is hard to want two things in front of people who have given up their door knockers. “Nothing else,” she said.
 
-On the first day she ran it in four hundred drops. Praxis took out the stove.
+Sick people got the bunks. Corro's hands threw them out of the new ship, and the fever house, which had only straw, came with carts. Eleven who should have died sat up and asked for soup, which was made on the ship's stove, because that was out too.
 
-Three hundred and ninety.
+“We'll freeze,” said Ilvane's crew.
 
-He took out the bunks, the second anchor and the carved lady at the prow. Every evening Ilvane called up from the shingle, “Is she faster?” and every evening the boy held up the clock, and she was.
-
-Then one night Corro felt his own hand go to the keel. It was a long deep keel. He had cut it from the oak that stood over his father's door.
-
-“It drags,” said the god.
-
-“It's there for—” said Corro. That was as far as he got, for Praxis was using his tongue.
-
-In the morning the keel lay on the shingle. The ship went by the white rock like a thrown knife. The boy counted the drops, and counted them again.
-
-Corro washed his hands and hung his adze on its hook. When they called him to come aboard he shook his head. The god was already lying along the planking with his face to the sea. He thought nothing of it.
+“YOU WILL BE EARLY,” said Corro's mouth.
 
 * * *
 
-They ran eleven days before the wind, and there was not another sail on the amber coast.
+Weeping woke Corro's wife that night. “It isn't me,” said the old man, in his own small voice. “It's him.”
 
-The people came down to the water in garlands. They sang to the ship, a line of it, and left off, and stood there smiling.
+Then the crockery walked along the shelf. “ON THE AMBER COAST THEY DO NOT KNOW ME,” said the other voice. “THEY ASK FOR NOTHING. THEY SING TO EVERY SAIL, AND THEN THEY STOP, AND WAIT FOR IT TO SING BACK.”
 
-Praxis had never been so happy. He turned to answer them.
+“And you'd like that,” said his wife, holding down a jug.
 
-There was Ilvane, and the boy, and six hired sailors. Not one of them had ever driven a nail.
-
-After a while the people on the beach looked at one another. They heaped the deck with amber and went home to their suppers.
-
-“Home,” said Ilvane.
-
-The wind blew from home. At that season it always did. They put her head toward it, and she slid away sideways down the beach like a plate on a wet table.
-
-They tried again the next day, and the next.
-
-On the ninth day the others came in, fat and tarred and smelling of onions. The people sang to them, and every soul aboard sang back. They loaded what amber was left. Then they leaned into the wind, first on one shoulder and then on the other, and went away by slow degrees over the edge of the world. Praxis felt every keel go by him through the water.
-
-The last of them had offered Ilvane a berth. She had looked at her ship, and shaken her head.
+“I WOULD LIKE,” said the god, and Sarn shook to its cellars, “TO BE WAITED FOR.”
 
 * * *
 
-By the first frost she had the hull turned over on four posts above the tideline. She had learned to use a hammer by then, and so the god had her mouth to speak with.
+“OPEN YOUR HAND,” he told Ilvane in the morning. She had hold of the anchor. It had saved her mother's ship three times, and kept her mother in this harbour thirty years, looking out.
 
-“I want it warm,” she said.
+She opened her hand.
 
-“Nothing else?” she said.
+Meddlers came at noon, old pilots with sticks, and for once said nothing, because Corro was under the ship with an adze, taking off the keel.
 
-“Warm.”
+“She'll run like spilled milk,” he told Ilvane quickly, while he had his voice. “But only where the wind goes. It blows to the amber coast all year, lady. I never heard that it blew back.”
 
-It was warm by evening. By the next evening it was warmer.
+“NOTHING ELSE?” said the same mouth.
 
-On the third day she looked down and saw her own hands nailing up the door.
+Ilvane looked up at her house, where her aunts had chosen her a husband, and where her small brother was waving a shirt. She made a noise. The pilots argued until they died about which sort.
+
+“Take it,” she said.
+
+* * *
+
+Vecca, who was Corro's wife, packed him nine onions, because where the god went his mouth must go. The prayer of Sarn went up, the wind came down behind it, and Praxis poured himself into the timbers until the nails sang.
+
+She was fast, but not yet the fastest there could be. The god felt along her for anything left to spend and found a weight in the stern, fourteen stone, with onions.
+
+“OH,” said Corro's mouth.
+
+And Corro's own two hands took Corro by the belt and threw him in the harbour.
+
+* * *
+
+Votes were held at sundown, there being no supper to cook. The question was whether they were lucky. The thirty of them slept in a wet heap. They had passed the fleet of Dun so fast that its sailors knelt. Two had got engaged. One had lost four toes. Every night it came out fifteen and fifteen, never the same fifteen, and Ilvane would only say, “Ask me tomorrow.”
+
+There was no carpenter aboard. Carpenters weigh as much as anyone. All night the timbers groaned, like somebody enormous trying to begin a sentence.
+
+* * *
+
+Gale and ship reached the amber coast together. On the reef stood the ribs of every ship that had tried to be first. With a keel she would have joined them. She went over it like a hand over a cat, and with no anchor to stop her ran up the beach and lay on her side, and amber ran in at the hatches.
+
+Nobody was dead. Nobody would fetch them, either. Ilvane climbed out, knee deep in wealth, on a shore with nothing to buy, and the wind leaned on her back.
+
+Then the people of that coast came over the dunes in hundreds, the old ones carried, and sang to the sail.
+
+Bruised all down one side, the ship took the song in. Miles of dunes crept closer. Then they stopped, and sat down in the sand, and waited.
+
+The god had been getting his answer ready since before there were boats. He went through the thirty for a mouth, and found a drummer, two people in love, and nobody who had ever put up a shelf. The mast shook. No sound came. It was long past sundown, and nobody had called the vote. The first star rose and set, and nobody got up to go.
+
+“Well?” whispered the thirty. “Are we?”
+
+Ilvane's face was wet. She opened her mouth to tell them, and a small girl of that coast, who had not once looked away from the ship, took her hard by the hand.
+
+“Hush,” said the girl. “It's going to sing.”

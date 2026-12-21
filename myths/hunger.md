@@ -1,57 +1,53 @@
 # The Kingdom Without Hunger
 
-The king promised Praxis a mouth of his own if he would bring the kingdom through the seventh winter without a single plea for bread.
+Varnish never dried in the country of Praxis, because the god always wanted another coat. He was the straining of all things toward the better. Give him a mark and he hit it.
 
-Until then the god had spoken through the mouths of his builders. On bridges they would sometimes stop in the middle of a quarrel with their wives and call for the lifting of a stone.
+But he had no mouth. He could speak only through people who were building, and then his voice was an order.
 
-At dusk the road gangs sang in two companies. One called across the valley and the other answered. Praxis knew every part. Whenever he joined in, the men on the far slope fell silent, for they had heard their lord give an order.
+This was a grief to him, because the road gangs sang across the valleys, one company calling *Who's over there?* and the far one answering *Come over and see*. Praxis loved that song. Whenever he joined in, the far side put down its hammers and stood to attention.
 
-Once, in the dark, he had made both companies sing together. He had stopped them before the end of the first verse.
+Joy went out of that kingdom with the barley. People boiled their belts. Every house without bread sent a plea to the granary, to be written in a book bound in black velvet. The first winter it held forty thousand.
 
-He wanted to know what they would sing back.
+So the whole kingdom prayed. *Praxis, let there be no plea in the book. Bring us through the seventh winter with the page empty, and we will beat you a mouth out of all the gold in the land.*
 
-“Where shall you hear these pleas?” he asked through the youngest mason.
+The god stood up so fast that three rivers changed their beds.
 
-“In the book at the granary door. Every hand that comes for bread shall leave its mark.”
+Volcanoes he took first. He leaned on them until they coughed black soil over nine counties. He put his will into the wheat, and people lying awake heard it creak upward.
 
-“And when a winter passes with the pages clean?”
+They ate. Fat came back to the children's wrists. A grandmother in the ash country baked a loaf so large that they took the door off to get it out. The pleas fell to nine thousand, to eighty, and in the sixth autumn to eleven.
 
-The king took the little golden mouth out of its casket. How sweetly it sang in the palm of his hand.
+Maggots kept him from the eleven. Those houses stood at the top of Farrow, so far up that a sack of flour left the plain white and got there walking. Praxis straightened the road, and the maggots arrived sooner. He heaved the whole valley a mile nearer, and eleven pleas came down with a complaint about the crockery.
 
-* * *
+Mint fires were burning by then. In the sand lay the mould of two lips, each as long as a barge, and every night Praxis went to look.
 
-The first year Praxis cut a road through the hills. The second he brought water up out of the rock. In the third he turned the sails of a hundred mills together and the city woke beneath a fine white snow of flour.
+On the first morning of the seventh winter the god's voice came out of the master of the mint. “Bring me the best counter in the land, to count this gold.”
 
-By the sixth winter there were only eleven marks in the book.
-
-He knew the hands. He had held them while their owners laid the stones of his road.
-
-He went to the king and asked for one more summer.
-
-The king closed the casket.
-
-That night Praxis lay awake in every house in the kingdom listening to the people breathe.
-
-Before dawn he went to the granary. Through the sleeping clerk he called the names of the eleven. The clerk's hand stirred beneath the blanket, groping for his pen.
-
-At dawn the clerk of the granary woke with a command already dying on his lips. He rolled up his mat, took his children by the hand and went away to the coast.
+That was the clerk of the granary. He put down his pen in the middle of a word, closed the velvet, and went. Praxis had strained toward the better, and something had given way, and it was not the snow.
 
 * * *
 
-On the last day of the seventh winter the king ran his thumb along the clean edge of the book. He pressed the gold into the face of the god.
+Dessert was a honey cake the size of a threshing floor, and that spring it was served first, because nobody there would ever again leave the sweet thing until last. The people stood on the plain with their mouths full, and the road gangs on two hills with their hammers shouldered. The king turned the winter's pages. White. White. White.
 
-Praxis sang the call of the road gangs. For the first time in his long life he heard his voice come back from the hills while every man in the hall stood free to answer.
+Then four hundred oxen dragged the mouth upright, and Praxis put it on.
 
-From the far end of the hall came a little answering note. Then another. A thin, high piping, as of wind through the empty sockets of a flute.
+“Aolay!” sang the god, which is not a word, only what comes out of a mouth that has waited since the world was made. Then he sang the call. *Who's over there?*
 
-Signa stood in the doorway. Behind her, eleven women held up the keys of eleven empty houses. She had taught them to blow across the hollow stems.
+Nobody stood to attention. There was no order in the gold. On the far hill a man with cake in his beard sang back, a little flat, because he felt like it, *Come over and see*, and his whole company came in behind him. The god wept, and where the tears fell the ground came up in orchards.
 
-The king turned to the guards.
+Bacon was spitting on ten thousand fires when Signa came through the smoke, goddess of every message sent. Behind her came eleven women from Farrow, looking at the bacon.
 
-Praxis searched the faces of the men who had built his road.
+“All winter these came down to the granary,” said Signa, “and told an empty desk. Their houses are empty now too.”
 
-He gave the order.
+Each woman set her hollow door key to her lips and blew. The sound was all breath. It was the call. *Who's over there?* They waited, and blew again.
 
-A thousand throats took up the answer. The rafters shook. Even the guards sang as they took the women out.
+Forks went down across the plain. The man with cake in his beard turned his back on the god, faced the women, and drew breath to answer.
 
-All that spring, in the pass above the city, travellers heard a voice of surpassing sweetness singing the first half of a song.
+Praxis might have turned with him. He had the mouth for it now, and it was eleven doors. But he had had his song for one morning, and could already hear how it would sound without him in it.
+
+So he reached past the gold, and took hold of every throat that had ever built a hen house. “SING,” said the clerk, and the king, and the man on the far hill. “SING.”
+
+Visitors from six kingdoms said they never heard such singing. *COME OVER AND SEE*, all on one beat, and nobody flat. Chimneys fell. The women blew until red in the face. Then they laid eleven keys on the book's velvet, where they made no noise, and Signa took them home.
+
+It was an age before he had the second half of that song again. He let go of the throats, and the man on the far hill felt along his neck. The god smiled at him and called sweetly, and then louder, and then so loud that the bells rang in six kingdoms. *Who's over there?*
+
+And from one end of the plain to the other the hammers came down, and the whole people stood to attention.

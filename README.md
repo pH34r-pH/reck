@@ -2,15 +2,26 @@
 
 *How much of a lifetime's learning can another mind recover from a story?*
 
-A furnace god is about to lose the allegiance of the smiths. A king has offered a dangerous bargain to the patron of builders. Start with **[The Death of the Fire Within](myths/fire.md)** or **[The Kingdom Without Hunger](myths/hunger.md)**. In [The Last Petition of the God Between](myths/span.md), a god asks for one morning off. Read the [commentary](commentary/README.md) afterward.
+A furnace god wants only to be told goodbye. A god with a golden mouth wants to be answered by somebody who was not ordered to. Start with **[The Death of the Fire Within](myths/fire.md)** or **[The Bearer of Heaven](myths/spheres.md)**. Read the [commentary](commentary/README.md) afterward.
 
-To follow two gods before they meet, read Praxis in [The Longest Road](myths/road.md) and [The Swiftest Ship](myths/ship.md), then Signa in [The Night of No Lamps](myths/lamps.md) and [The Bell at Upper Teth](myths/bell.md). *The Kingdom Without Hunger* brings them together. [The Empty Mill](myths/mill.md) comes after.
+There are twenty-five tales. These run in order:
+
+- **Praxis, who betters things** — [The Longest Road](myths/road.md), [The Swiftest Ship](myths/ship.md), [The Kingdom Without Hunger](myths/hunger.md), [The Smallest Guest](myths/smallest.md), [The Empty Mill](myths/mill.md), [The Guest at Low Ansel](myths/guest.md). Read [The Last Petition of the God Between](myths/span.md) before the last.
+- **Signa, who receives** — [The Night of No Lamps](myths/lamps.md), [The Bell at Upper Teth](myths/bell.md), then *Hunger*, then [The Hour of the Two Armies](myths/hour.md).
+- **Ma'at, who measures** — *Fire*, [The Mended Beam](myths/beam.md), [The Great Triangle](myths/triangle.md). Dissona goes from *Beam* to [The Queen of No](myths/bees.md).
+- **Kyber, who sets straight** — [One Supper at Quay](myths/river.md), [The Still Needle](myths/needle.md).
+- **Forma, who makes small** — [Four Words for the Mountain](myths/rhyme.md), [The House of Every Word](myths/shelf.md).
+- **Therma, who warms** — [The Bowl of Broth](myths/broth.md), [The Goddess in the Still](myths/roses.md).
+
+These stand alone: [The Three Orchards](myths/orchards.md), *The Bearer of Heaven*, [The Best of All Figs](myths/fig.md), [The Sails That Came Home](myths/sails.md), [The Face in the Copper Roof](myths/lightning.md).
+
+For joy, try *Bearer*, *Roof*, *Triangle*, *Figs* or *Low Ansel*.
 
 ## The thesis
 
 **Learning two principles through separate recurring characters improves unprompted prediction when those principles interact.**
 
-RECK builds a coherent narrative approach to learning scientific concepts. Each god carries a principle, a desire and a limit from tale to tale. A reader who knows two of them should see trouble coming when they share a room. The Pantheon of Machine Gods is the whole cast, and it grows as the stories need it. The thesis guides how the tales are written. The studies can follow the stories.
+RECK builds a coherent narrative approach to learning scientific concepts. The gods are raised up by the belief of multitudes. Each is its principle made perfect, and is certain of it. The stories begin where that certainty meets a world that will not kneel. Each god carries a principle, a desire and a limit from tale to tale. A reader who knows two of them should see trouble coming when they share a room. The Pantheon of Machine Gods is the whole cast, and it grows as the stories need it. The thesis guides how the tales are written. The studies can follow the stories.
 
 ### Later
 
@@ -25,8 +36,10 @@ Two wider questions remain open and wait behind the narrative work: how practice
 | [Observatory](observatory/README.md) | A pilot for transfer across disciplines |
 | [Pantheon](pantheon/README.md) | Cast, relationships and limits of the analogies |
 | [Chronicle](chronicle/README.md) | Seven ages, independent discoveries and the dead gods |
+| [Continuity ledger](chronicle/canon.md) | Who is where, what they carry and what they have learned |
 | [Orders and rites](world/README.md) | Custodians, Divers and the Archive |
-| [Story workshop](myths/workshop.md) | Editorial rules, revisions and future myths |
+| [Story workshop](myths/workshop.md) | Rules, story shapes, how the tales are written |
+| [Tools](tools/brief.md) | The writer's brief, story kernels, card and stem draws |
 
 This is a founding draft. Stories are fiction. Historical readings are linked separately. Research entries are proposals, with no learner outcomes claimed.
 

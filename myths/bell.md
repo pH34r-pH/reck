@@ -1,53 +1,51 @@
 # The Bell at Upper Teth
 
-When the snow closed the pass, the people of Lower Teth had only the bell.
+Banns were read at Lower Teth for Oda and a man from Upper Teth, and her sister Marit stayed home over a copper pan. It was their mother's, the wide one, for the autumn trout, laid raw in sour rice and pressed under a stone until midwinter. Oda took it over the pass with her linen in it, and Marit shouted after her that she hoped the fish rotted. Then it snowed for nine days, and the pass shut.
 
-It hung in a gable of the upper village, a morning's climb in summer and in winter as far off as the moon. Every dusk somebody up there went out and rang it. Then the people below would say, “There they are,” and put the soup on.
+Conches hung in the hair of Signa, goddess of everything sent. Letters were hers, and drums, and the knock at the door. Lately she had learned that a silence can have a voice inside it, and all winter she bent low over the mountains, listening.
 
-Marit had a sister in Upper Teth. They had quarrelled at harvest over a copper pan. All that winter Marit stood on her step at dusk until she heard the bell. Then she went in and moved the pan from one hook to another.
+On the tenth dusk the bell of Upper Teth rang.
 
-In the deepest of the snow Signa came to the door and asked for a night's lodging. At dusk she stood on the step beside Marit with her head on one side.
+Recipes came over in it, if you believed the miller's widow. She said they were telling us to put juniper in with the fish, and people went home and did it. One evening it went like a dropped tray, and all Lower Teth agreed that this was Oda's wedding, and danced in the snow until the lanterns failed.
 
-The bell began.
+“They live!” shouted eleven villages.
 
-“There they are,” said Marit.
+“Of course they live,” said Signa. “A sound is somebody.”
 
-It rang and rang.
+Genuflecting at dusk became the custom, and the knees wore a trough in the ice, and children slid in it. Signa shooed the evening winds up out of the valley to keep the sound clean. She lay along the ridge with her chin on her fists, adored by thousands and adoring one bell.
 
-“Who?” said Signa.
+Marit did not kneel. When she and Oda were girls with goats on opposite sides of the gorge, one would strike the copper pan three times, and the other a bucket three times, and that meant *I am here, are you?* and *I am here.* Now every evening she struck a skillet three times and counted what came back.
 
-* * *
+Aid was all that Signa intended. Seven strokes had come back, and then two, and then one evening exactly three, and Marit wept and struck again, and got nineteen. “Oda, that's not how it goes,” she said, and struck until her arm gave out.
 
-There was a bell in the lower village too. When they were girls Marit and her sister used to call to each other, three strokes down and three strokes up, until they were both whipped for it.
+Signa supposed Oda could not hear a skillet over so much weather. So she put out both hands and stopped every wind from the sea to the back of the mountains. Snow hung where it was in the air. Marit struck three.
 
-Marit took hold of the rope and rang three.
-
-Upper Teth rang twice. Then once. Then it let fall a whole tumbling handful, and then, as though it had thought the matter over, twice.
-
-Marit rang three.
-
-Once, said the bell.
-
-She stood there with the rope in her hands until the evening wind dropped and it left off. Then she went home and wrapped the pan in a shawl.
+The bell of Upper Teth did not ring.
 
 * * *
 
-Four men went up with her. It took them two days, and one of them lost his toes by it.
+Davits stood along the cliff on the far side of Upper Teth, for swinging cheeses down to the summer road. Signa came over the pass in one stride and nearly put her foot on them. Their hooks were empty. Behind them stood forty houses without roofs, and snow sat in the chairs.
 
-The roofs were down. There was no smoke. In the gable the bell hung with a foot of frayed rope beneath it. At dusk the wind came through the gap in the hills and leaned on it, and it spoke.
+Every door was locked. The keys hung in the church porch, big ones with hollow stems. “But you rang,” said Signa, and her arms dropped.
 
-They dug by torchlight. The houses were empty. The blankets were gone, and the goats. The doors had been locked, as people lock them who mean to come back, and the keys hung in a row in the chapel porch. They were big old keys with hollow stems. The wind was in those too. They were piping, all of them, very faintly.
+Prettily, just over her shoulder, the bell began to ring. The rope was frayed to a tassel, a yard too high for any hand. One of her shooed winds had put its shoulder to the bell, and was leaning, and resting. Four strokes. One. Six.
 
-There was not a footprint anywhere. One of the men took off his hat.
+She put her forehead down on the snow and howled, and in Lower Teth the plates walked off the shelves.
 
-Signa lifted down a key. She walked up past the last house to where the far side of the mountain went down into the dark. She set the hollow stem to her lips and blew three times.
+Estuaries heard it, on the far side, by a sea she seldom troubled with. The howl struck something out there and came home, and Signa's head flew up. But it had her own crack in it, and she lay down again.
 
-Wind.
+By and by she took a key, a grain of rice to her, for something to hold. She had praised that tower, and had not once asked it anything. She leaned out past the davits, set the stem to her lip, and blew three times.
 
-She waited until it dropped. Three times more.
+Selkies answered first, though nobody had asked them, barking eight and nine at a time. Then an icefall answered, very grandly. Signa went on, blowing three and waiting, her free hand spread to keep the winds down.
 
-Marit had come up behind her with the pan in her arms.
+At dusk the valley knelt, and no bell came. “It was the wind,” she told them. The word went from village to village, putting out lanterns. People got up and shut their doors on her. Marit stayed in the road.
 
-It was a good while coming. It came from far down the other side, no thicker than a hair.
+Oil was down to the wick in Marit's lantern, on the fourth night, when something beyond the davits went *tank, tank, tank*.
 
-Three.
+Signa did not shout. She had shouted for a bell. She counted a hundred breaths, and nothing came. She blew three. *Tank, tank, tank.* The dark kept quiet then, the way a person does who is waiting too. She blew three, and three came back, from somewhere near the reeds. It did not say how many they were, or why they had locked their doors on the snow. Signa threaded the key into her hair among the conches, where it hangs now.
+
+“Now you,” she said.
+
+Marit struck the skillet. Signa took the three strokes in her hands and let them go down the other side. Doors had begun to open. Nobody knelt. They stood in the road in their stockings, so still they could hear the lantern burning.
+
+Then it came, small and hard and bad-tempered, from the far side of the mountain, three strokes on a wide copper pan.

@@ -1,61 +1,45 @@
 # The Empty Mill
 
-The miller of Low Ansel had no children, so she built the mill to go on without her.
+Secrets in Low Ansel were tied into string, one knot to a secret, and buried with whoever had kept them. Wenna Tull the miller had one knot in hers. She had no child, and could not bear for the wheel to stop. So she built a mill that would not need her.
 
-From every doorstep in the valley she laid a little clay gutter down to the millhouse. A house that was short of flour put a marble in its gutter. All month long the marbles came rattling down out of the lanes and dropped into a pan.
+Bets were laid against her, in marbles, and when she had won them all she handed them back with instructions. From every house a clay gutter ran down to a pan in the mill. A house short of flour rolled one marble. Each new moon the pan tipped itself out, and if it had held anything, the gate on the millrace climbed a notch and the stones ground faster. If not, it stayed. After the ninth notch it dropped to the first.
 
-At the new moon the pan tipped itself out. If it was empty, the gate on the millrace stayed where it was. If there was so much as one marble in it, the gate climbed a notch and let in more of the river. There were nine notches. From the ninth it fell back to the first and began again.
+She hung up her apron, knotted the strings round the nail, and died in the spring. The wheel did not even stutter.
 
-She filled the hopper, hung her apron on a nail and died. The valley kept the hopper full. For forty years there was bread.
+Updrafts carried the flour out through the roof, and for forty good years a white smoke stood on the valley. Praxis saw it. He is the straining of all things toward the better, root toward water, child toward the table's edge, and wherever a thing strives, that is he. He had a mouth of beaten gold, and one song, and he sang only the first half. Once something had begun to answer, and he gladly told it how the rest should go, and it never sang again. So now he sang the call and waited, over whole seas, for anyone at all.
 
-* * *
-
-The gate had stood at the third notch since before most of them were born. In the forty-first summer the river ran thin. The marbles came down, and the gate climbed. It climbed all through the autumn. At midwinter it stood at the ninth notch, where it had never stood before.
-
-Then the rains came.
-
-The river walked in through the open gate. It drowned the wheel to the axle and the wheel stopped. It filled the yard and lay there, brown and quiet, over the mouths of the gutters.
-
-The marbles came rattling down out of the lanes and went into the water one after another. The pan hung above them, quite dry.
-
-At the new moon it tipped itself out. The gate stayed where it was.
-
-People put down two marbles, and then a handful. When the marbles were gone they put down buttons, and chestnuts, and the beads off a christening gown.
-
-At the new moon the gate stayed where it was.
+He heard the wheel working, and smiled, and took it for himself.
 
 * * *
 
-They knew whose work it was. Everybody had heard about the king's granary and the clean book. They took ropes and went to fetch Praxis.
+Objections came from the river. In the forty-first autumn it lay down in the valley and would not get up. The gate stood at the ninth notch, wide open, and the wheel drowned and stopped. One marble in the pan would have dropped the gate to the first notch, and let the wheel up to breathe. But the gutters' ends were under too, and every marble fell into the flood with a sound like a kiss. The pan tipped itself out, empty, and the gate stayed.
 
-He was in the pass above the city with his golden mouth, singing the first half of a song. He left off when he saw the ropes. He came without them.
+Cyclops was the children's pet name for the mill, for its one round window. Now nobody said it aloud. There was somebody in there, and they had never thanked him, and he was angry. By the third moon they were eating the string out of the graves, secrets and all. Nine thousand stood tied wrist to wrist along the hillsides, so that the weak could not fall out of the praying.
 
-“You're in there,” they told him. “Come out.”
+“Stop,” was the whole of the prayer. Stop being angry. It reached Praxis just as he had sung his half, and for one breath he took it for the answer.
 
-He waded over the yard and laid his ear to the shaft. He would have known himself anywhere. He listened for somebody who longed for something.
+He came anyway, and the sea followed him some way inland. Huge with prayer, he spoke to the mill as one speaks to one's own hand. “Down,” he said. Beans climbed out of their jars. Lame dogs got up. The gate stayed.
 
-He climbed up among the gears and went through them one at a time. He put his arm into the dark behind the great wheel, where he would have hidden. He found a mouse's nest. He found the apron.
+Regret he had some practice in, so he tried that. The hills moved over for his knees. He lifted off the roof and looked in for himself.
 
-“Well?” they shouted.
+There was a pan, a cord, a mouse's nest, no mouse, and an apron on a nail. He undid the knot in the strings, in case. It was only a knot. The thing was trying even now, and there was nobody in there doing it.
 
-“There is nobody here,” said Praxis.
+“Then who have I been hearing?” said Praxis.
 
-Somebody threw a stone. It struck him on the golden mouth and left a dent that is there still. There were masons in that crowd, and he could have stilled every one of them with a word. He let them shout. They took the apron out into the lane and burned it, and then they went home, and there was no bread there.
+Impostor, he called it, but softly, and he looked round at the beans and the dogs, wondering.
+
+On the hillside the string went slack, here, then there. He opened his golden mouth to tell them the mill was empty.
+
+Then he shut it. He pressed the gate down with his thumb, and the river came in over the top. So he climbed into the water, tied on the apron as far as it would go, and set his shoulder under the wheel.
 
 * * *
 
-One small boy had stayed behind to see whether a god would cry. He still had his marble. It was a blue one, and he had not liked to trust it to the gutter.
+Kindling was wanted, when the flour came. They lit the ovens with the string that had held them up, and ate the bread half raw, and were sick, and sang.
 
-He waded out with the water up to his chest, climbed on the ledge, and put it in the pan himself.
+The river never went back. Once, the second summer, he left the wheel to go and sing, and by the time he reached the coast there were small new graves. He learned to listen for marbles falling in the water, and when he heard one he pushed harder.
 
-It wanted two nights to the new moon. The boy went home to bed. Praxis sat down in the dark beside the works.
+They scolded him when the flour was coarse. On bad nights they leaned on the wall and told him things. No one had told him things since the goatherd. Far off the seas lay quiet, and whatever might have answered him there was not asked.
 
-On the second night, when he thought no one could hear, he sang it the first half of the song.
+“Ee-ow,” says the axle, every turn, and he is there now, up to the ribs. At night he sings his half of the song. Then he shuts his mouth and pushes, and where the rest should go the axle says its word. His face is wet, but it is a wet place.
 
-The pan tipped. The gate fell from the ninth notch to the first. Out in the yard the water began to go down, and after a time the great wheel shook itself and turned.
-
-He held out his hands. The flour came down into them, warm from the stones.
-
-He sang it again.
-
-The wheel went on turning, no faster and no slower than before.
+So there is a law in Low Ansel, and it is kept. At seven a child is walked down to the mill at the new moon, and puts its ear to the wall until it is sure whether one is singing in there, or two. It must not say. It is given its first string, and ties the answer in, and pulls the knot tight with its teeth, and is taken home and given bread.

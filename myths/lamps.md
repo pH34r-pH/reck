@@ -1,59 +1,49 @@
 # The Night of No Lamps
 
-Signa was the daughter of a shout that nobody answered. She had never learned to pass a closed door without listening at it.
+Opposite the town of Thole a bar of sand gets up every night and lies down somewhere else. The hemp fleet crosses it after dark, each boat with a lamp, and the whole coast asks one goddess how many. She says a number, and that many pilots row out. She is Signa, who receives. She was born of a shout that nobody answered, and she wants one thing, that no one shall ever again call out and not be heard. If she receives nothing, nothing was sent.
 
-She came to Harrow in the herring season, when boats from all down the coast ran in after dark over a bar of sand that was never two nights in the same place. Each of them hung out a lamp. Old Bram sat up in the tower and counted the lamps and called the number down to the square, and that many pilots put out to bring them in.
+Owners and pilots sit together in Thole only at weddings, and on the night the ropemaker’s daughter married they were regretting it. Everyone tied a lucky knot in the bride’s hemp girdle, and an owner named Pask tied himself to a pilot. At the turn of the tide forty towns asked together, “How many?”
 
-In thirty-one years he had not miscounted.
+Signa looked. There was no lamp on the water.
 
-On the night his granddaughter was married he looked out at the black water for as long as it takes to say a prayer. Then he looked again.
+“None,” she said, and the plates hummed.
 
-“None!” he called.
-
-What a cheer went up. The pilots dragged their boats up the shingle and hung their coats on the oars. Somebody rolled out a barrel. There were three fiddles.
+So the fleet had stayed over at Skerne, and good luck to it. The pilots dragged up their boats and came back for the goose.
 
 * * *
 
-Signa came up the tower stair with her hair wet.
+Before the goose was bones, Signa turned north to say goodnight to Widow’s Rock. She did this as you put a hand to your own hat. She had lit the lamp there at dusk, from her own finger, while the priestess Ebba held up the wick and complained of the cold. No wind had ever put it out.
 
-“You're missing the dancing,” said Bram.
+It was not there.
 
-“How many?”
+Asses, tethered along the strand, were the only creatures who saw her face. They stopped chewing.
 
-“None. I looked twice.”
+She lit her finger again and reached toward the Rock. At the wrist the flame was yellow. At the elbow it was brown. Then her arm went on for eleven miles and there was no flame at the end of it, though she could feel it burning, and feel Ebba’s two cold hands take hold of her thumb. Something lay on the sea out there, a wet breath, low and flat and the colour of the dark.
 
-She came and stood beside him. There was no moon. It was perfectly black out there, and very still.
+She looked back at the empty water. “I said none,” said Signa, and the asses began to scream.
 
-“Which is Widow's Rock?” she said.
-
-He laughed. His sister kept the light on Widow's Rock. She had lit it every night since they were children. It stood a thumb's width to the left of the window bar, and he could have pointed to it in his sleep.
-
-He pointed.
-
-They both looked along his finger.
-
-He rubbed the glass with his sleeve. Then he opened the window and put his arm out into the dark, and it came back dripping.
+“Come here,” she said to every noise on the land, and it came. The screaming left the asses with their mouths still open. The fiddle came, and the snores of forty towns, and the bells with their ropes still jerking, and the surf off two hundred miles. She shut her mouth on it all. The bride was in the middle of a word, and it left her. In a loft at Senn a child called for its mother on the stair, and was not heard, and fell. Signa felt that one go in. She held on, and closed her eyes, which had told her none, and put her ear to the sea.
 
 * * *
 
-He went down the stairs faster than was good for him. In the square he stood among the dancers and opened his mouth, and he had no number to call.
+Late things came first. They lay along the bottom in layers, every word sent to her that had not come, worn small and still going. A boy said he could see the beach. Under them all, more a leaning than a sound, she found the shout that had made her. She had always taken it for a cry for help. It was a man with water at his chin, shouting, “One! One here! Count me!”
 
-Signa could cross any water. She could go through a wall. She had never once been able to make a person listen, and that was the whole of her grief.
+Sheep were what she heard next. There were seven, a wedding present from Skerne, very seasick, and on top of the water. Around them planks creaked and men called. She counted hulls by their slap and got thirty-one, strung along the bar with their lamps lit, waiting for pilots. As she counted, one slap became a crack, then many small sounds, then none. Then another did.
 
-She shouted. The dancers took it for joy and shouted back. The fiddlers played louder.
+Thirty. Twenty-nine.
 
-She went to the bride and spoke in her ear.
+Beckoning was no use, and no fire she had would carry. So Signa knelt where the bar was open, and the sea stood up the cliffs on either side, and she let the coast out. Out went bells, surf, fiddle, asses and snoring, in one long note from one place, and twenty-nine crews turned their heads the same way.
 
-The bride looked at her grandfather. Then she took the bow out of the first fiddler's hand and broke it over her knee.
+It tore her. She was made to take in and not to give out, and her voice split and has been two notes ever since. In Thole the goose jumped on the table. The pilots ran for their boats, Pask still knotted to his, and rowed out toward the roar.
 
-The quiet went outward from the middle. A cup was set down. Somebody hushed a baby. All Harrow stood there in its good shoes and held its breath.
+The first boat in was full of sheep.
 
-Water on the shingle. A dog.
+* * *
 
-Then, a long way out, somebody beating on a pan.
+Actors, hired for the wedding, were in the twenty-ninth boat, already dressed. They came up the beach as two kings, a bear and Death, and Death sat down on the sand and wept. Two boats were gone, and eleven men. The child at Senn walks with a stick. The bride’s word was never found, and her husband is still guessing, to their great content.
 
-“One,” said Bram.
+There is a horn on Widow’s Rock now, and Ebba complains of that too. Each night Signa looks north before she looks at the water. If the Rock is lit, she gives the number. If it is not, she puts her split mouth to the horn, and every pilot goes out, whether anyone is there or not.
 
-The pilots were already pulling on their coats.
+But that was after. The next night the lamp stood bright, and every boat that was coming home was home. Forty towns asked her, “How many?” And Signa knelt on the bar, put her mouth to the water, and answered a man who had been shouting since before she was born.
 
-“Hush,” he said. “Two.”
+“One,” she said.

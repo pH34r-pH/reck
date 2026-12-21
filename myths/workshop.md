@@ -1,5 +1,19 @@
 # Story workshop
 
+## Where gods come from
+
+The gods are made by belief, and by belief in the mass. A creed held by a million people stands up and walks. No one person makes a god, and no one person can unmake, wound, trick or instruct one.
+
+- **They are vast.** A god is a concept perfected and given a body. Beside one, a person or a village is very small. When a god acts, coasts move.
+- **They are certain.** Each knows its dominion absolutely. *Whatever strays, I set right. If I hear nothing, nobody spoke. What I leave out never mattered.* The certainty is nearly always deserved.
+- **Reality does not kneel.** The story starts where that certainty meets a delay, a limit or an exception. Often the god meets it with more power, and more power makes it worse.
+- **They need us in general.** Prayer in the mass is strength. It can swell a god in the very hour that it is wrong. When a whole people stops believing, a god can weaken and die.
+- **Mortals ask.** They kneel, burn, bring and beg. They may suffer, misread, praise and starve. A mortal does not calmly solve a god's problem. A god can be answered by another god, by the world, or by the slow turning of a whole people.
+
+- **They can learn.** The turn belongs to the god: a choice, a discovery, or the one act that is hardest for it. A god that only repeats its mistake is half a story.
+
+Three tests for a draft. State the god's certainty in one sentence. Name the fact that refuses it. Then remove every mortal's good idea and see whether the story still stands.
+
 ## Rules of the world
 
 Inside a tale the gods are alive. Give each a private desire, something they remember, someone whose loyalty matters and a choice they cannot take back. A domain constrains what a god can do. It does not dictate every choice. Keep their names out of explanatory subtitles.
@@ -21,25 +35,130 @@ Two useful shapes for a divine life:
 
 A slain god needs a rebirth to return. A fulfilled god can appear as a guest at a feast a thousand years later. The office stays closed. Never borrow the fear, injuries or desertion of a dethronement to supply drama for fulfillment.
 
-## Review of the first cycle
+## The cycle
 
-- [The Death of the Fire Within](fire.md). The earlier version let Phlogiston retire after a lecture. Here he has a real gift for finding experimental errors. His apprentice carries it into the next reign. His suppression of the glasshouses arrives only after years of resistance. Watch whether readers mistake the acclamation for the decisive evidence.
-- [The Kingdom Without Hunger](hunger.md). The old ending had the court explain the proxy. The two bargains rhyme. An empty book wins a mouth and an obedient chorus costs him the answer he wanted. Signa has a second channel and no speech. Check whether readers infer an empty book means vanished reporting, and whether they notice what remains unknown about the eleven houses.
-- [The Last Petition of the God Between](span.md). The god gets his morning. Track how a method enters bridge building and shipbuilding. Test whether readers distinguish the fate of the office from the reliability of the method.
-- **The Three Orchards**. Keep as a teaching control. For the myth, Tyche returns from an orchard with fruit inside her cloak. A hungry council must choose a road before she opens it. Change the season in the second telling. Test whether readers notice when old yields stop being reliable.
-- **The Children of the Crucible**. Give rival workshops distinct inheritances after Alchemy's realm fractures. A descendant makes gold at ruinous cost. Ask who owns the old seal. Avoid a single universal alchemical tradition.
-- **The Narrow Kingdom**. An old ruler loses the stars but still sets the course of the ferries. A navigator must decide where his warrants expire. This is restricted jurisdiction, not a death.
-- **The Second Thunder**. Two distant courts hear the same storm. Preserve separate histories and voices. Shared physics cannot establish that two sacred traditions are interchangeable.
+All twenty-five tales were written afresh on 21 December 2026. The last column shows what two readers called each shape without being told the plan.
 
-## The road to Hunger
+| Tale | The god is certain that | What refuses | Planned shape | Read as |
+| --- | --- | --- | --- | --- |
+| [The Death of the Fire Within](fire.md) | When a thing burns, he goes out of it and it is less | Burned tin is heavier | Old Testament | Old Testament |
+| [The Last Petition of the God Between](span.md) | Every two things have a middle, and it is his to give | It was there before him, and anyone can find it | Creation Story | Creation Story / Cinderella |
+| [The Longest Road](road.md) | What can be counted can be made the most of | The most road is not the best road | Boy Meets Girl | Boy Meets Girl |
+| [The Swiftest Ship](ship.md) | Name it, and you shall have the most of it | What was not named | Which Way Is Up | Which Way Is Up |
+| [The Night of No Lamps](lamps.md) | If she receives nothing, nothing was sent | A lamp she lit herself is missing | Man in Hole | Man in Hole |
+| [The Bell at Upper Teth](bell.md) | A sound is somebody | The wind | Boy Meets Girl | Boy Meets Girl |
+| [The Kingdom Without Hunger](hunger.md) | Give him a mark and he will hit it | An empty book is not a full plate | Old Testament | Old Testament |
+| [The Smallest Guest](smallest.md) | A thread's weight is its worth. One cut can only help. | The otter | New Testament | Man in Hole |
+| [The Empty Mill](mill.md) | Wherever a thing strives, that is he | Nobody is in there | Which Way Is Up | From Bad to Worse / Which Way Is Up |
+| [The Guest at Low Ansel](guest.md) | There is a best way, even to sing | A gift with the wrong words | Boy Meets Girl | Boy Meets Girl |
+| [One Supper at Quay](river.md) | Every prayer should be answered at once | Barges nobody can see | From Bad to Worse | From Bad to Worse |
+| [The Still Needle](needle.md) | Whatever strays, he can set right at once | The ship answers late | Man in Hole | Man in Hole |
+| [Four Words for the Mountain](rhyme.md) | What she leaves out never mattered | Skell | Creation Story | Which Way Is Up |
+| [The House of Every Word](shelf.md) | Nothing kept is lost. Forty hands cannot be wrong. | One sleepy monk | From Bad to Worse | Icarus |
+| [The Bowl of Broth](broth.md) | What she gives is felt | Melting | Old Testament | Old Testament |
+| [The Goddess in the Still](roses.md) | Whatever she touches is spoiled | She need not do it alone | Man in Hole | Man in Hole |
+| [The Mended Beam](beam.md) | Her balance is true | One arm is longer | Old Testament | Old Testament |
+| [The Queen of No](bees.md) | Where there are two answers, somebody must be stopped | This time it is herself | Boy Meets Girl | Boy Meets Girl |
+| [The Great Triangle](triangle.md) | Any fault she finds is her own | It stays with the world | New Testament | New Testament |
+| [The Hour of the Two Armies](hour.md) | He can make any two perfectly sure of each other | The last answer never comes | Man in Hole | Man in Hole |
+| [The Three Orchards](orchards.md) | Nobody can know what is coming | Three equal heaps | Which Way Is Up | Which Way Is Up |
+| [The Bearer of Heaven](spheres.md) | If he lets go, it will all come down | It was never held | Cinderella | Cinderella |
+| [The Best of All Figs](fig.md) | The best should be all there is | The rust is being improved as well | Boy Meets Girl | Man in Hole |
+| [The Sails That Came Home](sails.md) | What is before her is enough | What never came back | Man in Hole | Man in Hole |
+| [The Face in the Copper Roof](lightning.md) | The world runs from her or falls down | Something comes to meet her | Cinderella | Boy Meets Girl |
 
-Four tales introduce Praxis and Signa separately. *Hunger* brings them together. *The Empty Mill* follows it. Praxis has no mouth of his own in the first two. Keep measurement failures out of his early tales and rewards out of hers, so that the meeting in *Hunger* is new.
+Still to come: **The Children of the Crucible** (Alchemy's rival heirs), **The Narrow Kingdom** (a ruler who loses the stars and keeps the ferries), **The Second Thunder** (two courts, one storm, separate histories). Praxis is still at the wheel in Low Ansel. A later tale may get him out.
 
-- [The Longest Road](road.md). The cord is honest and the road is good. Praxis wants an answer from a far slope, and the short pass has none. Check whether readers blame the sisters or the bargain.
-- [The Swiftest Ship](ship.md). Praxis spends whatever Ilvane leaves out, and then finds he has spent his own voice. Stop at “Nothing else?” in the last scene and ask what will happen to the house.
-- [The Night of No Lamps](lamps.md). Silence with somebody behind it. Signa's shout only adds to the noise. Stop when Bram points and ask what his count is worth.
-- [The Bell at Upper Teth](bell.md). A sound with nobody behind it. Pair with the lamps and ask what the two tests have in common. The hollow keys return in *Hunger*.
-- [The Empty Mill](mill.md). The failure from *Hunger* with nobody wanting it. Praxis could silence the crowd and does not. Check whether readers think his song started the wheel.
+## The shape of a story
+
+Kurt Vonnegut [drew stories on a blackboard](https://languagelog.ldc.upenn.edu/myl/VonnegutLessonInCreativeWriting.pdf). Up is good fortune, down is ill fortune, and the line runs from beginning to end.
+
+- **Man in Hole** — trouble, then out of it, a little higher than before.
+- **Boy Meets Girl** — finds something wonderful, loses it, gets it back.
+- **Cinderella** — gifts in steps, a fall that is not all the way down, then joy off the scale.
+- **From Bad to Worse** — Kafka's cockroach.
+- **Which Way Is Up** — *Hamlet*. We are never sure what the good news is and what the bad news is, and he thought that was the truth.
+- **Creation Story**, **Old Testament** and **New Testament** — gift upon gift, gifts and a fall for good, and gifts, a fall and then bliss. These names come from later accounts of his idea.
+
+Keep the shapes mixed. In the version before this one, eight tales of twenty rose and then fell for good. A triumph should be paid for, and a disaster should have real joy in it.
+
+A tale is complete when all five of these are on the page:
+
+1. Somebody wants something particular.
+2. Something real opposes it.
+3. A choice or a discovery changes the direction.
+4. Something is different for good.
+5. The ending answers the opening.
+
+Each reader graphed every tale and checked the five points. They matched the planned shape in 19 and 19 tales of twenty-five, and agreed with each other in 23. Each marked two tales incomplete. Both chose *The Swiftest Ship*, whose question is left open on purpose. One added *The Empty Mill*, for the same reason, and the other *Four Words for the Mountain*, where Forma has her chance to turn and refuses it. Readers here were language models. Try the tales on people.
+
+## Steering by chance
+
+Left alone, one writer goes down one path. The remedy is adapted from Recoding-Decoding, by [Luo, King, Puett and Smith](https://arxiv.org/abs/2603.19519). They put a random noun on the prompt and a random three-letter stem at the start of each sentence, and so push a language model off its likeliest path.
+
+Knowing the stems in advance spoils it, because the writer plans around them. So each tale had a separate writer who saw none of the others, and a program, `tools/editor.py`, that gave out one stem at a time and would not give the next until the last passage was in. Here the unit is a passage and not a sentence.
+
+A small check: six writers were asked for six premises each. The three without steering produced 18 premises on 11 different principles. All three chose the heat of forgetting, and set it in a city of ice. The three with steering produced 18 premises on 18 principles. The sample is small, but the difference was plain.
+
+To write a new tale:
+
+1. Write a kernel like those in [`tools/kernels`](../tools/kernels/). It needs the god, the certainty, the fact, the shape, the kind of ending, and any fixed facts from the [ledger](../chronicle/canon.md).
+2. For the arc, draw cards with `python tools/draw.py --cards 1`. It deals three from [the tarot reader](https://tarot.ph34r.dev). Read them as beginning, turn and end. Keep the first draw.
+3. Give a fresh writer the [brief](../tools/brief.md) and the kernel, and nothing else.
+4. Afterward, check the new tale against the others for contradictions and wrong science. Isolated writers will invent the same name twice.
+5. Have readers who do not know the plan draw the curve.
+
+### Seeds of the cycle
+
+| Tale | Noun | Stems |
+| --- | --- | --- |
+| *The Death of the Fire Within* | coil | sou ski for por kel lab int lit ena |
+| *The Last Petition of the God Between* | turret | end top rem pay ite dod law aud vin ask |
+| *The Longest Road* | ash | con blo cen iri ban sch did lif fun |
+| *The Swiftest Ship* | opinion | bra del sic wee ope med vec vot gal bru |
+| *The Night of No Lamps* | hemp | opp own bef ass com lat she bec act |
+| *The Bell at Upper Teth* | sushi | ban con rec gen aid dav pre est sel oil |
+| *The Kingdom Without Hunger* | velvet | var joy vol mag min des aol bac for vis |
+| *The Smallest Guest* | key | whe jos sho ini ant ceo ele pro ess pos |
+| *The Empty Mill* | tie | sec bet upd obj cyc sto reg imp kin iow |
+| *The Guest at Low Ansel* | washer | ass rem wal cha cha bab inf acc lbs cra que |
+| *One Supper at Quay* | bank | swi con mer evi kee dig pla def vie |
+| *The Still Needle* | oxygen | dev vis car lan win suc ama und pov clu nuc |
+| *Four Words for the Mountain* | richard | alb dis fix fac car ref las con auc mea |
+| *The House of Every Word* | drill | pol spr que log sto pro ins fig con |
+| *The Bowl of Broth* | tractor | alb com shi cvs des siz bot app wal mir |
+| *The Goddess in the Still* | zipper | gal cen riv ric sup rid kis dir gri avg def |
+| *The Mended Beam* | aftermath | fot che cal sub mot tif dri can net cul |
+| *The Queen of No* | cherry | fle can wis whe man pla lis fea pur sel |
+| *The Great Triangle* | alarm | dru inc bla fel adv pho dat man bud fac ass |
+| *The Hour of the Two Armies* | governor | dom exp bas ele sup vie pol ico cre amo |
+| *The Three Orchards* | thursday | mer ron all typ cor sui mon inf nud cor |
+| *The Bearer of Heaven* | gauge | pre pet cau gul may tel aut saf mor son |
+| *The Best of All Figs* | kick | mer tur ken str old nan sho fav pro med |
+| *The Sails That Came Home* | hubcap | sha cha con tue hou gen opt doo con per |
+| *The Face in the Copper Roof* | pull | coa ver aud con est sub alo lin gov ass |
+
+A few stem words were changed in editing, where they read as slips.
+
+| Tale | Cards |
+| --- | --- |
+| *The Goddess in the Still* | Four of Chalices, King of Chalices reversed, The Sun reversed (The Courtesy of Knives) |
+| *The Hour of the Two Armies* | Justice reversed, Seven of Bottles reversed, Five of Bottles (The Kill Fee) |
+| *The Face in the Copper Roof* | Death reversed, Six of Rays reversed, The High Priestess reversed (The Far Orchard) |
+| *The Great Triangle* | Two of Nibs, Three of Lamps, Justice reversed (The Borrowed Light) |
+| *The Queen of No* | Ten of Lenses, King of Sparks reversed, King of Stones (The Morning Meridian) |
+
+*Spheres*, *Fig*, *Sails*, *Broth* and *Smallest Guest* keep the plots that five earlier draws suggested.
+
+## Habits to break
+
+Readers named these as the most repeated moves in this cycle:
+
+- **The cure is to hold back.** Hands off, mouth shut, let go. It turns up in at least six tales. Find other turns.
+- **The call that waits for an answer.** It belongs to Praxis and Signa. Keep it there.
+- **The last beat is one small sound, or one great roar.** Try something else.
+- **Joy moves the tide.** Let a god be glad without geography.
+- **A paragraph opens on a bare noun.** That is the stems showing. Vary the grammar, and use verbs.
 
 ## Before publication
 

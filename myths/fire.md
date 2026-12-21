@@ -1,103 +1,71 @@
 # The Death of the Fire Within
 
-In the days when the smiths still gave their first breath of the morning to Phlogiston, the god could hear a bell being cast anywhere in the world.
+Soup was the first thing he gave them. Phlogiston, the fire within all things, lay coiled in every log and lump of tin, and when he saw people chewing raw roots he uncoiled from a pine and boiled their supper. Then he gave them bronze, and the smiths of the whole world loved him. When a thing burned, he was going out of it, and what he left was less than before. So at every forge, when the flame stood up, the smith took off his cap and said, “Go well.”
 
-He loved the little ones best. The bells that hung from the necks of goats, the bells sewn into the hems of bridal gowns. He would slip out of the great furnace beneath his throne and come up through a charcoal pit to hear them tested.
+That was all he wanted, to be told goodbye.
 
-It was for the sake of such a bell that he spared the girl who brought him the first bad weighing.
-
-She wore it in her hair. It rang against the paving stones when she put her forehead to the ground.
-
-“Show me,” he said.
-
-She laid a little boat of tin upon the balance. In the other pan she set the weights her mother had sworn to before the firing. The grey ash in the boat drew the beam down hard.
-
-Phlogiston bent close. There was a hairline crack in the boat.
-
-“Again,” he said, and gave her a vessel from his own table.
-
-By morning she was back.
-
-For nine years he kept her in his house. He taught her how to draw glass fine as a vein in a leaf, how to hear a flaw in a crucible, how to weigh a thing so small that the warmth of a hand beneath the pan would send it soaring. In the evenings they went down to the pits together. He knew the names of all her mother's goats.
-
-In the tenth year Ma'at came to claim the girl for the House of Weights.
-
-“Ask her what she has learned,” said the god.
-
-Ma'at asked.
-
-“That I shall need a larger balance.”
+Skin was the price, and the smiths compared burns at weddings. A bell-maker's girl named Teshet got hers at two, reaching into the furnace to pat him. He drew back so fast that a mountain split. After that she belonged to his house, and wore a bell the size of a plum so that she could be found in the smoke. When it rang, every furnace on earth burned yellower.
 
 * * *
 
-They built it on the dry bed of a river. Upon one pan stood a glass house full of air, a dish of tin and a little brass gate sealed with the rings of seven kings. Upon the other stood seven kings' ransom in stone.
+Forgery was the charge. Tinsmiths had burned ten pounds of tin to white powder and brought back twelve. The assessors said it was chalk, and cut off their thumbs. So many cried out to Ma'at, who is measure, that she rose from the House of Weights with the great balance on her shoulder.
 
-Phlogiston himself called down the sun through a lens.
+She burned a hill of tin under the open sky, and the pan went down.
 
-The tin flowered grey. When the house was cold again the beam lay level as the horizon.
+“Something has gone out of it,” said Phlogiston.
 
-A cheer went up from the smiths. Their lord rose to receive it.
+“Then why is it heavier?”
 
-Then the girl broke the seals.
+“Because it misses me,” he said, and believed it, and the smiths cheered.
 
-The gate whistled. Her little bell lifted toward the opening, and the glass house sank.
+Porcelain does not need thumbs, if it is built in coils. The maimed men rolled clay under their palms until a jar stood on the dry bed of the Hathe and clouds broke against it. Ma'at sealed a hill of tin inside, hung the jar against a mountain, and shaved it until the beam lay level. Then she held the jar until the tin burned.
 
-“Wind,” said Phlogiston.
+Phlogiston felt himself go out, and waited for the jar to rise.
 
-Ma'at stood beside him, her bare feet white with river dust. “How much?”
+The beam lay level all night, over two hundred thousand smiths holding their caps.
 
-The girl had written a number on the inside of her wrist before the seals were broken. She washed it off that night without showing anyone. It had been wrong.
-
-The next summer she came closer.
-
-By the fifth summer the children on the riverbank were laying wagers on the weights she would need.
+Inside, the tin had eaten the air. At dawn Ma'at broke the seal, and the jar drew one breath, so hard that the caps flew in, and the pan came down and cracked the river bed to the sea.
 
 * * *
 
-Phlogiston sent for his captains.
+Kelp came up the crack with the tide, and smiths walking home hatless took armfuls. If metal drank air, they said, keep the air off. They banked charred kelp over their crucibles until no flame showed, and their bells rang longer than a man could hold his breath.
 
-He bade them shutter the glasshouses and break the great lens. He gave the charcoal burners the right to take a thumb from anyone who carried a balance across the river.
+But there was no flame to take a cap off to. Nobody said goodbye.
 
-For a season he slept well.
+Phlogiston asked them to lift the lids. He asked gently, and only the harbors boiled. They wept, and rang him a bell. It was the loveliest thing he had ever heard. He melted it, and every bell on that coast, and the towns under them.
 
-Then the bells began to go missing.
+Labor came on Teshet in the eleventh year of the lids. By then tens of thousands of smiths in thirty countries were pouring in cellars, and he was burning them. He put out every volcano for an hour so her daughter could sleep.
 
-First the little ones in the hill country. Then the harbour bells. In the south a whole city of bronze founders took down his image in a single night. They melted him into a thousand sets of weights.
+Teshet's father went to cast the child a bell. He wanted a good one, and shut the lid.
 
-Across the sea, in workshops where no one had heard of the girl, smiths were writing numbers on their wrists. They weighed the metal and the air apart. What the one gained the other yielded, grain for grain. They learned to draw the captive breath back out of the red ash of another metal. A dying wick leapt high in it.
-
-The first foundry to swear by that breath won the winter casting. The second won the spring.
-
-By midsummer his captains had sold the gates of his palace.
+The god heard it ring once. His sorrow went through the city before he could catch it, and then there was only Teshet on the hill road with the child in her coat, and the old bell going *tink, tink* as she walked away.
 
 * * *
 
-On the last night he came down to the river in the full armour of his youth. The soles of his feet ran molten over the sand. In his right hand he carried the hammer with which he had beaten out the vault of his hall.
+Intestines of fire lay under the mountains, and he hauled them up. He called himself out of every stove, and soup went cold and people died in their beds. Millions still shouted his name into black hearths. He took that too, made it all one hammer, and came down to the Hathe.
 
-The girl was an old woman now. She had brought the balance down to the water in pieces, for the river had returned.
+Ma'at stood before her balance. “Get on the pan,” she said. “Whatever you are, I will weigh you fairly.”
 
-“Come home,” he said.
+He wanted to. But the smiths stood along the banks with their caps on. He swung.
 
-She took the bell from her hair.
+Little as it was, he heard it. Behind Ma'at, under the falling hammer, the plum-sized bell went *tink*. He wrenched the blow aside. It split the great beam, and the pans rolled out to sea and drowned the islands.
 
-For a moment he thought she meant to give it to him.
+Ma'at had half the beam in her hand. She put it through him.
 
-She dropped it into the pan.
+He sat down in the river. It boiled for forty days and cooked the smiths who had not run. She held his head above water, and her arms burned to the shoulder.
 
-From the high banks came the sound of ten thousand smiths striking their anvils once, with the faces of their hammers turned away from him.
+“What I'm leaving,” he asked at the end. “Is it less than before?”
 
-Phlogiston swung for her head.
+Ma'at looked at the piece of wood. She had nothing to weigh it with.
 
-Ma'at caught the haft in the crook of the beam. The wood split. Before he could wrench the iron free she drove the broken end up under his breastplate and through his heart.
-
-He fell burning into the river. For three days the fish came up white-eyed among the reeds.
+“I don't know,” she said, and he went out.
 
 * * *
 
-In the first winter of the new reign the roof of the House of Weights began to leak.
+Enamel basins stand all over the House of Weights now, white with burnt tin, because the roof leaks and nobody is left to mend it. The stoves lit again within the week, and burn without him. The bells everywhere are better than they were. The smiths keep their caps on.
 
-A young smith climbed up into the rafters. There, high above the pans, someone had hung a little bell on a length of blackened wire.
+Teshet came once, old, and hung something in the rafters.
 
-He rang it once.
+Ma'at sits below with the half beam across her knees. Rain drops into the basins, *tock, tock*, and she counts it. Now and then a drop finds a different hole. Then she lifts one scarred hand to her head, where a cap would be.
 
-Far below, the old woman looked up.
+*Tink.*
