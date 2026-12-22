@@ -4,7 +4,13 @@
 
 A furnace god wants only to be told goodbye. A god with a golden mouth wants to be answered by somebody who was not ordered to. Start with **[The Death of the Fire Within](myths/fire.md)** or **[The Bearer of Heaven](myths/spheres.md)**. Read the [commentary](commentary/README.md) afterward.
 
-There are thirty tales. These run in order:
+There are forty-two tales. Twelve of them make three series, each by one writer, and each with a question that only the last tale answers. Read them in order. By the fourth you may see the trouble before the gods do.
+
+- **Why Not Me**, an epic — [The Seven Ferries of Gala](myths/ferries.md), [Nine Hundred Steps](myths/stair.md), [The Thirty-Ninth Drawer](myths/drawer.md), [The Boy Who Must Not Scratch](myths/itch.md). Everybody on the ship took the sickness but one child, and she would like to know why.
+- **The Bride Water**, a tragedy — [Everybody's Uncle](myths/inlaws.md), [The Ferry at the Foot of the Stairs](myths/drawsteps.md), [A Road for One Night](myths/borrowcut.md), [Rilla's Crossing](myths/bridewater.md). A ferryman's little girl asks if there will be enough water left for her own wedding.
+- **The Kept Warmth**, quiet — [The Wall of Dry Ash](myths/mortar.md), [Six Blue Chips](myths/glaze.md), [The Stone in the Iron Box](myths/pebble.md), [The Circle in the Frost](myths/pane.md). A stove-setter paints rings on false eggs, and three gods try to save her some heat.
+
+The other thirty can be read in any order, but these belong together:
 
 - **Praxis, who betters things** — [The Longest Road](myths/road.md), [The Swiftest Ship](myths/ship.md), [The Kingdom Without Hunger](myths/hunger.md), [The Smallest Guest](myths/smallest.md), [The Empty Mill](myths/mill.md), [The Guest at Low Ansel](myths/guest.md), [The Whole Road There](myths/hill.md). Read [The Last Petition of the God Between](myths/span.md) before *Low Ansel*, and [The Three Orchards](myths/orchards.md), where Tyche comes from, before *Whole Road*.
 - **Signa, who receives** — [The Night of No Lamps](myths/lamps.md), [The Bell at Upper Teth](myths/bell.md), then *Hunger*, then [The Hour of the Two Armies](myths/hour.md).
@@ -13,11 +19,11 @@ There are thirty tales. These run in order:
 - **Forma, who makes small** — [Four Words for the Mountain](myths/rhyme.md), [The House of Every Word](myths/shelf.md).
 - **Therma, who warms** — [The Bowl of Broth](myths/broth.md), [The Goddess in the Still](myths/roses.md).
 
-These stand alone: *The Three Orchards*, *The Bearer of Heaven*, [The Best of All Figs](myths/fig.md), [The Sails That Came Home](myths/sails.md), [The Face in the Copper Roof](myths/lightning.md), [The Second Thunder](myths/thunder.md), [The Children of the Crucible](myths/crucible.md). [The Four Keys of Ananke](myths/locks.md) and [The Narrow Kingdom](myths/narrow.md) follow *Bearer*.
+Of the thirty, these stand alone: *The Three Orchards*, *The Bearer of Heaven*, [The Best of All Figs](myths/fig.md), [The Sails That Came Home](myths/sails.md), [The Face in the Copper Roof](myths/lightning.md), [The Second Thunder](myths/thunder.md), [The Children of the Crucible](myths/crucible.md). [The Four Keys of Ananke](myths/locks.md) and [The Narrow Kingdom](myths/narrow.md) follow *Bearer*.
 
-Ten of them have [another telling](myths/alternates/README.md), by a different writer.
+Ten of them have [another telling](myths/alternates/README.md), by a different writer. There are also thirty short [studies](myths/studies/README.md), ten tales each told three ways.
 
-For joy, try *Whole Road*, *Crucible*, *Bearer*, *Roof*, *Triangle* or *Low Ansel*.
+For joy, try *Boy Who Must Not Scratch*, *Whole Road*, *Crucible*, *Bearer*, *Roof*, *Triangle* or *Low Ansel*.
 
 ## The thesis
 
@@ -38,6 +44,7 @@ Two wider questions remain open and wait behind the narrative work: how practice
 | [Observatory](observatory/README.md) | A pilot for transfer across disciplines |
 | [Pantheon](pantheon/README.md) | Cast, relationships and limits of the analogies |
 | [Chronicle](chronicle/README.md) | Seven ages, independent discoveries and the dead gods |
+| [Knowledge map](chronicle/map.md) | Which concepts have been told, which are open, and which are ready to meet |
 | [Continuity ledger](chronicle/canon.md) | Who is where, what they carry and what they have learned |
 | [Orders and rites](world/README.md) | Custodians, Divers and the Archive |
 | [Story workshop](myths/workshop.md) | Rules, story shapes, how the tales are written |

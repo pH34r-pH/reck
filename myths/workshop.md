@@ -37,7 +37,7 @@ A slain god needs a rebirth to return. A fulfilled god can appear as a guest at 
 
 ## The cycle
 
-Thirty tales. The last column shows what two readers called each shape without being told the plan. One name means they agreed.
+Forty-two tales. The last column shows what two readers called each shape without being told the plan. One name means they agreed.
 
 | Tale | The god is certain that | What refuses | Planned shape | Read as |
 | --- | --- | --- | --- | --- |
@@ -71,6 +71,18 @@ Thirty tales. The last column shows what two readers called each shape without b
 | [The Narrow Kingdom](narrow.md) | One rule moves everything there is | The nearest bend of the little star's loop | Man in Hole | — |
 | [The Whole Road There](hill.md) | Take the better footing every time and you must come to the best | From here every step is a worse one | Cinderella | — |
 | [The Second Thunder](thunder.md) | The storm is his, and so is every clap | Six on one side of the mountain and nine on the other | New Testament | — |
+| [Everybody's Uncle](inlaws.md) | Whoever marries one of us gets the lot | Four uncles come back leading the same man | Creation Story | — |
+| [The Ferry at the Foot of the Stairs](drawsteps.md) | What is truly written down is truly kept | Every oath is kept, and the water still falls | From Bad to Worse | — |
+| [A Road for One Night](borrowcut.md) | Give back the very thing you borrowed and nobody is worse off | The road she borrowed is a river now | Man in Hole | — |
+| [Rilla's Crossing](bridewater.md) | The family can lift a river for a wedding | Fifteen jars are coming and there is room for twelve | Old Testament | — |
+| [The Seven Ferries of Gala](ferries.md) | Nobody was ever the worse for company | The slow bells ring the order the ferries sailed in | Old Testament | — |
+| [Nine Hundred Steps](stair.md) | Whoever walks out of his house well was made well in it | The ones he carries up die as they would have in the plain | Man in Hole | — |
+| [The Thirty-Ninth Drawer](drawer.md) | The beans cannot lie | Somebody has to win at pennies | Boy Meets Girl | — |
+| [The Boy Who Must Not Scratch](itch.md) | The strongest people alive have not a mark on them | The old tune, slow | New Testament | — |
+| [The Wall of Dry Ash](mortar.md) | What is shut away untouched stays as it was laid down | Warmth walks through a whole wall by itself | Man in Hole | — |
+| [Six Blue Chips](glaze.md) | Warmth that has not left the room can be gathered up again | There is one way to be sorted and a world of ways to be mixed | Which Way Is Up | — |
+| [The Stone in the Iron Box](pebble.md) | A gift locked away untouched will wait | The untouched half has halved too | Old Testament | — |
+| [The Circle in the Frost](pane.md) | Every spark can be turned to work, with nothing spilled | Seal out the cold and the wheel stops | Boy Meets Girl | — |
 
 Praxis is out from under the wheel and on the road to the harbour. What is sung to him there has not been told.
 
@@ -116,6 +128,46 @@ The ten that did not go in are kept as [other tellings](alternates/README.md).
 
 All the short versions were Claude's, and one of the readers was too. Both readers were machines. Treat this as a strong hint and not a finding.
 
+## Which writer for which story
+
+GPT, Claude and Gemini wrote the same ten short tales, two in each of five styles, and three readers ranked them blind. The tales and the tables are in [the studies](studies/README.md).
+
+**No style belonged to a different writer.** The average order was Claude, GPT, Gemini in comedy, tragedy, mystery, quiet and epic alike. The differences inside each writer are small, and they are what the series were given out by:
+
+| Writer | Strongest | Lean on it for | Ask it for |
+| --- | --- | --- | --- |
+| Claude | Epic, then tragedy | Structure, a mechanism that is also the plot, the second meaning of a detail | Fewer things. It fills a tale to the brim |
+| GPT | Tragedy, then quiet | Voice, comedy, images nobody else would find | Clearness. Show how the thing works once, plainly and in order |
+| Gemini | Quiet, then tragedy | Making a mechanism easy to follow | Particular people, feeling shown by an act, no stock phrases, and a second draft |
+
+The outlines were Claude's, and so was one reader. The sample is two tales to a style.
+
+## A series
+
+A series is four tales by one writer, with one question running through them. The last puts what the others taught in one room, so that a listener can see the trouble coming. The writer plans it first from the [knowledge map](../chronicle/map.md), and the plan is checked for wrong science and for clashes before a word is written. The method is in [the series brief](../tools/series.md).
+
+There are three, each on a cluster of open concepts and each in its writer's strongest style.
+
+| Series | Writer | Style | What the last tale puts together |
+| --- | --- | --- | --- |
+| Why Not Me | Claude | Epic | An island that was spared has nothing to remember, and one boat finds all of it at once |
+| The Bride Water | GPT | Tragedy | A thing that doubles, seen late, with more on the way than there is room for |
+| The Kept Warmth | Gemini | Quiet | An engine, a stone that halves, and a room with no cold side |
+
+**A cold reading.** Before revision, one reader of another family heard the first three tales of each series and then the fourth up to its crisis, and wrote down what would happen before reading on. A second reader, of the same family as the first, was given only the start of the fourth.
+
+| Series | After three tales | Without them |
+| --- | --- | --- |
+| Why Not Me | Right about the danger, 98 sure, and that a mare's sore had guarded Ditte, 80 sure | Right about the danger, 93 sure. No idea what had guarded her |
+| The Bride Water | Right to the jar, 90 sure | Right to the jar, 85 sure |
+| The Kept Warmth | Right, 95 sure | Right, 93 sure |
+
+**This does not show that the earlier tales taught anything.** The fourth tales are clear enough to foresee alone, at least for a language model that already knows the science. The one thing only the prepared reader saw was the mare. It is one reader each. What it does show is that the trouble is in plain sight before the gods see it. People who do not know the science are the test that matters, and that is [RECK-33](../observatory/README.md).
+
+GPT and Gemini revised their own series. Claude's was revised by several hands, and GPT did most of the last tale.
+
+What the notes changed is worth keeping: a town that a flood would have swept away and that a later flood forgot, a wall whose own arithmetic missed April by two months, and a child who was asked why for sixty years and never asked where she got the dent. A series needs a reader who has all of it in mind at once.
+
 ## The shape of a story
 
 Kurt Vonnegut [drew stories on a blackboard](https://languagelog.ldc.upenn.edu/myl/VonnegutLessonInCreativeWriting.pdf). Up is good fortune, down is ill fortune, and the line runs from beginning to end.
@@ -149,13 +201,14 @@ A small check: six writers were asked for six premises each. The three without s
 
 To write a new tale:
 
-1. Add it to [`canon.json`](../chronicle/canon.json) with `"planned": true`, giving its gods, its shape, its kind of ending and what it comes after. Write the plot into `tools/kernels/SLUG.md`: the certainty, the fact, and what must happen.
-2. For the arc, draw cards with `python tools/draw.py --cards 1`. It deals three from [the tarot reader](https://tarot.ph34r.dev). Read them as beginning, turn and end. Keep the first draw.
-3. Build the full kernel with `python tools/canon.py kernel SLUG`. Give a fresh writer that and the [brief](../tools/brief.md), and nothing else.
-4. Mix the writers. Different model families bring different voices. GPT's drafts read like ballads, with more comedy and more detours. Claude's hold the plot tighter. Gemini's are full of people, props and talk, and make a mechanism very plain, but tell a beat twice unless told not to.
-5. Have a different model audit the tale against the canon, for contradictions, wrong science and lost listeners.
-6. Move it into `myths/`, add its facts and names to the canon, and run `python tools/canon.py ledger` and `python tools/canon.py check`.
-7. Have readers who do not know the plan draw the curve and say where they were lost. Give the writer their notes for one second draft.
+1. Look at the [knowledge map](../chronicle/map.md) for what is open, or run `python tools/atlas.py open`. Best of all is a *pair* that is ready: two concepts the cycle has told apart and never together. Put the tale's slug beside what it teaches in [`concepts.json`](../chronicle/concepts.json), and the map will show it as claimed.
+2. Add it to [`canon.json`](../chronicle/canon.json) with `"planned": true`, giving its gods, its shape, its kind of ending and what it comes after. Write the plot into `tools/kernels/SLUG.md`: the certainty, the fact, and what must happen.
+3. For the arc, draw cards with `python tools/draw.py --cards 1`. It deals three from [the tarot reader](https://tarot.ph34r.dev). Read them as beginning, turn and end. Keep the first draw.
+4. Build the full kernel with `python tools/canon.py kernel SLUG`. Give a fresh writer that and the [brief](../tools/brief.md), and nothing else.
+5. Mix the writers. Different model families bring different voices. GPT's drafts read like ballads, with more comedy and more detours. Claude's hold the plot tighter. Gemini's are full of people, props and talk, and make a mechanism very plain, but tell a beat twice unless told not to.
+6. Have a different model audit the tale against the canon, for contradictions, wrong science and lost listeners.
+7. Move it into `myths/`, add its facts and names to the canon, and run `python tools/canon.py ledger`, `python tools/atlas.py map` and `python tools/canon.py check`. The check fails if a tale teaches nothing on the map.
+8. Have readers who do not know the plan draw the curve and say where they were lost. Give the writer their notes for one second draft.
 
 ### Seeds of the cycle
 
@@ -191,6 +244,18 @@ To write a new tale:
 | *The Narrow Kingdom* | dime | add rec fin tem inc rus kin per int peo who equ wit |
 | *The Whole Road There* | dorothy | ema cal tra act per arm dra des mes pho min adm ton chr dev |
 | *The Second Thunder* | hardhat | ret tre con col par clo tri oak cen con chi pat eno com |
+| *Everybody's Uncle* | throat | inc wil tru sub str pai coo wik dus out not men sta lat |
+| *The Ferry at the Foot of the Stairs* | coat | boa pos far sam tel app fli bec rap rec kin sou are ded |
+| *A Road for One Night* | cd | sha hap occ als for war sep bel mea cha sep liv doc jew |
+| *Rilla's Crossing* | gun | pro mis ana mil bri arc sor pen rep inc exa tow fac rev |
+| *The Seven Ferries of Gala* | hub | fir sor obj pat ang lin bow rec cal occ ven pin des aud |
+| *Nine Hundred Steps* | hook | com not gar eye def roo con net swi sto wel com sci ter |
+| *The Thirty-Ninth Drawer* | toad | sea att rat don not ann reg ris dia sta ope nec mar fre res cra lee |
+| *The Boy Who Must Not Scratch* | prosecution | goa rel cou pro htt com foc mat ind sit win dep goa log for bec ang |
+| *The Wall of Dry Ash* | look | ret you sma tur dem fee age tho gam jam hap pic rat mai |
+| *Six Blue Chips* | ketchup | bir nor sce sig dyn pho rel rel sin fee wow lis col dyn bir spa pat |
+| *The Stone in the Iron Box* | craftsman | dom par pre del day lin car qua qua mik sli ver com ran |
+| *The Circle in the Frost* | recorder | fea ski ton fin esp aff dad use cha env med sco les new per pub dut |
 
 A few stem words were changed in editing, where they read as slips.
 
@@ -206,6 +271,8 @@ A few stem words were changed in editing, where they read as slips.
 | *The Whole Road There* | King of Sparks, Ace of Sparks, Queen of Sparks reversed (The Morning Meridian) |
 | *The Second Thunder* | Page of Knives, Nine of Seals, Wheel of Fortune (The First Listener) |
 | *The Queen of No* | Ten of Lenses, King of Sparks reversed, King of Stones (The Morning Meridian) |
+
+The three series were planned without cards.
 
 *Spheres*, *Fig*, *Sails*, *Broth* and *Smallest Guest* keep the plots that five earlier draws suggested.
 

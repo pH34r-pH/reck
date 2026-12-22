@@ -6,6 +6,7 @@
 """
 import argparse, json, pathlib, re, sys
 from collections import defaultdict
+import atlas
 from spine import BEATS, LENGTH, TRACKS, describe
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -22,12 +23,19 @@ def before(slug, seen=None):
     return seen
 
 
+def teaches(slug):
+    """What the tale must carry, from the knowledge map."""
+    said = [c["says"] for c in atlas.MAP["concepts"] if slug in c["tales"]]
+    together = [p["says"] for p in atlas.MAP["pairs"] if slug in p["tales"]]
+    return "**It teaches:** " + " ".join(said) + (" **And together:** " + " ".join(together) if together else "")
+
+
 def kernel(slug):
     tale, earlier = TALES[slug], before(slug)
     low, high = LENGTH[tale["shape"]]
     body = (ROOT / "tools" / "kernels" / f"{slug}.md").read_text(encoding="utf-8").strip()
     out = [f"# Kernel: {tale['title']}", f"**Shape:** {tale['shape']}. **Length:** {low} to {high} words. "
-           f"**The last beat is:** {tale['end']}.", body, "## The spine of this tale", describe(tale["shape"]),
+           f"**The last beat is:** {tale['end']}.", teaches(slug), body, "## The spine of this tale", describe(tale["shape"]),
            "## Canon that touches this tale", "This is settled. Use it where it helps. Never contradict it."]
     for name in tale["gods"]:
         god = CANON["gods"][name]
@@ -51,7 +59,7 @@ def kernel(slug):
             out.append("- Names that belong to this tale, to keep if you use what they name: " + ", ".join(mine) + ".")
     out.append("- Names already used for something else, so do not use them: " + ", ".join(taken) + ".")
     out += ["- " + rule for rule in CANON["rules"]]
-    return "\n\n".join(out[:7]) + "\n" + "\n".join(out[7:]) + "\n"
+    return "\n\n".join(out[:8]) + "\n" + "\n".join(out[8:]) + "\n"
 
 
 def ledger():
@@ -132,6 +140,9 @@ def check():
         found = set(re.findall(r"(?<=[a-z,] )[A-Z][a-z]{2,}", text)) - known
         if found:
             notes.append(f"{slug}: names not in the canon: {', '.join(sorted(found))}")
+    wrong += atlas.problems()
+    if not wrong and (ROOT / "chronicle" / "map.md").read_text(encoding="utf-8") != atlas.render():
+        wrong.append("the knowledge map is out of date: run python tools/atlas.py map")
     print("\n".join(["BREAKS"] + (wrong or ["none"]) + ["", "TO LOOK AT"] + (notes or ["nothing"])))
     return bool(wrong)
 

@@ -85,8 +85,8 @@
    "pronoun": "she",
    "certain": "what she gives is felt",
    "wants": "to feel them feel it",
-   "carries": "an old wooden bowl, split",
-   "now": "No taller than a woman. Out of her cave, asleep by a water tank in the valley of roses, and touching things again."
+   "carries": "her split wooden bowl, and Runa's wool scarf draped across her shoulders",
+   "now": "In Wold beside Runa's unshuttered north pane, holding back her own fire so outside snow stays hard in her split bowl against the brass drum's cold foot."
   },
   "Oum": {
    "is": "a river-god, and what dissolves in him",
@@ -199,6 +199,62 @@
    "wants": "a trestle tall enough to brush her skirt without a beam taking fire",
    "carries": "",
    "now": "Keeping the west slope, over a new trestle."
+  },
+  "Gala": {
+   "is": "goddess of fairs, ferries and full tables, made by every crowd that ever felt itself one body",
+   "pronoun": "she",
+   "certain": "nobody was ever the worse for company",
+   "wants": "a table long enough for everyone alive, with herself at it",
+   "carries": "a new cup with one old handle",
+   "now": "At the table again, on the quay at Hindmost. Before anyone drinks she says the names of those who died of her company, and then she pours and sits down."
+  },
+  "Theriac": {
+   "is": "god of cures, made by the thanks of everyone who ever got better",
+   "pronoun": "he",
+   "certain": "whoever walks out of his house well was made well in it",
+   "wants": "one cure that is truly his",
+   "carries": "a sack of black and white beans",
+   "now": "On the road with the beans, asking everything twice. The chest is no longer his pride, and the sore is not his cure, and he does not mind."
+  },
+  "Dovren": {
+   "is": "the god of in-laws, born of the belief of marrying peoples that whoever marries one of us gets the lot",
+   "pronoun": "he",
+   "certain": "every marriage adds to the number of people you can put to work",
+   "wants": "to be claimed by the very last relation, the one nobody can quite place",
+   "carries": "A spoon long enough to reach anybody's plate from his seat.",
+   "now": "His hall belongs to every family driven out by the salt. He carries the bride's end of the ferry."
+  },
+  "Veyle": {
+   "is": "the goddess of loans, risen wherever whole nations live on the faith that a thing can be had for a while",
+   "pronoun": "she",
+   "certain": "if she returns the very thing she borrowed, the lender is as well off as before",
+   "wants": "to borrow a road for a river for one night",
+   "carries": "She used to carry a smooth thumb ring as a pledge. It lies on the sea floor.",
+   "now": "She bought the road outright for the river with every pledge ever forfeited to her."
+  },
+  "Nisaba": {
+   "is": "keeper of accounts and of the first copy of every oath",
+   "pronoun": "she",
+   "certain": "what is truly written down is truly kept",
+   "wants": "an account that comes out even, and stays so",
+   "carries": "Her tablets and two rows of great account jars.",
+   "now": "At the top stair she once promised the ferryman. She counted the water right and never asked how many jars were coming."
+  },
+  "Serva": {
+   "is": "goddess of the put-by thing, raised by every winter cellar, salt-crock, cedar chest and sealed loft",
+   "pronoun": "she",
+   "certain": "what is shut away untouched stays as it was laid down",
+   "wants": "one winter cellar opened in April with every apple still smelling of October",
+   "carries": "a bunch of dry lavender tied in beeswaxed twine",
+   "now": "Her iron key hangs on a nail outside Runa's larder in Wold, and her iron box sits open on the workbench. She chalks dates on brick walls when she builds them and knows a clock that will not pause."
+  },
+  "Ergon": {
+   "is": "god of honest work, raised by every stoker, rower, miller and weaver who ever grudged a wasted stroke",
+   "pronoun": "he",
+   "certain": "every spark paid in can be turned into honest work, with nothing spilled",
+   "wants": "to see one shovelful of coal turn a wheel until the coal is ash and the chimney above it is stone-cold",
+   "carries": "a bent-spout copper oil-can and a scorched leather drive-strap",
+   "now": "In Wold with his oil-can. He left his six blue glaze-chips and a chalk ring at Runa's north window and never shutters a cold pane while a wheel is turning."
   }
  },
  "tales": [
@@ -685,6 +741,260 @@
     "There is a thread of easy water up the river to Low Ansel, and a child can tow a boat on it.",
     "Three sisters in one coat keep the night watch at the harbour. The old mill roof burned with most of a winter's flour."
    ]
+  },
+  {
+   "slug": "ferries",
+   "title": "The Seven Ferries of Gala",
+   "series": "Why Not Me",
+   "gods": [
+    "Gala"
+   ],
+   "after": [],
+   "shape": "Old Testament",
+   "end": "a clean-faced child asks a question nobody can answer",
+   "facts": [
+    "Gala broke the welcome cup on Broadholm quay, and every cup filled from it cracked. She kept one handle.",
+    "She burned six ferries and held the seventh off Hindmost for seventy nights. Of 412 aboard, 206 lived, and only Ditte never took the thimble.",
+    "Ditte's father and brothers were riders and died on that ship. Her mother milked mares and was not aboard.",
+    "The bells' tune is boom (Great Marl), ting-ting (Pellow), a cracked clank (Gant), up, up, up (Hask, Ossery, Long Lantern) and a goat bell (Hindmost)."
+   ],
+   "by": "Claude"
+  },
+  {
+   "slug": "stair",
+   "title": "Nine Hundred Steps",
+   "series": "Why Not Me",
+   "gods": [
+    "Theriac",
+    "Ma'at"
+   ],
+   "after": [
+    "ferries",
+    "beam",
+    "triangle"
+   ],
+   "shape": "Man in Hole",
+   "end": "a god carries water down his own stair",
+   "facts": [
+    "In Theriac's trial five hundred of a thousand died with his cup and three hundred of a thousand with honey, salt and water.",
+    "Perrin, aged four, drew white, and Theriac gave him the real cup and killed him.",
+    "Theriac tore down all eighty thousand crutches. The white cup went down every road, though its cups were blue.",
+    "Ditte, eleven, said in public that she and Theriac had never met before he called her dent his seal."
+   ],
+   "by": "Claude"
+  },
+  {
+   "slug": "drawer",
+   "title": "The Thirty-Ninth Drawer",
+   "series": "Why Not Me",
+   "gods": [
+    "Theriac",
+    "Sophia"
+   ],
+   "after": [
+    "stair",
+    "sails"
+   ],
+   "shape": "Boy Meets Girl",
+   "end": "a woman walks out of one more sick house",
+   "facts": [
+    "The thirty-ninth drawer was toad, held in the left hand. It won sixteen to thirty-one at Mossop, and lost when asked again, 302 to 299.",
+    "Six thousand of the twenty thousand people of Ambry died in Carrabee trusting it.",
+    "All sixty-four counts are nailed to the harbour wall at Mossop.",
+    "Ditte at twenty-nine was told it was only luck, and then nursed in a hundred houses unharmed. Sophia watched and had no answer."
+   ],
+   "by": "Claude"
+  },
+  {
+   "slug": "itch",
+   "title": "The Boy Who Must Not Scratch",
+   "series": "Why Not Me",
+   "gods": [
+    "Gala",
+    "Theriac"
+   ],
+   "after": [
+    "ferries",
+    "drawer"
+   ],
+   "shape": "New Testament",
+   "end": "an old woman remembers the name of a mare",
+   "facts": [
+    "Sixty years after the ferries Gala laid the table again. Hindmost caught the thimble there, and seventeen hundred died.",
+    "Gala knocked down her own wall round Hindmost for good.",
+    "The mares' sore crossed on the arm of Odo, aged six, and then went arm to arm along the whole coast.",
+    "What guarded Ditte was a sore from a mare named Puddle, which her brothers would not milk."
+   ],
+   "by": "Claude"
+  },
+  {
+   "slug": "inlaws",
+   "title": "Everybody's Uncle",
+   "series": "The Bride Water",
+   "gods": [
+    "Dovren"
+   ],
+   "after": [],
+   "shape": "Creation Story",
+   "end": "A child asks for her own crossing",
+   "facts": [
+    "The ferryman had two daughters. Dessa married on the garden shore and Rilla rode under her dress.",
+    "Wik took Dovren's window seat, now reserved for the last arrival.",
+    "Summer marriages count for kinship and kin may dip from either shore.",
+    "The four verses filled a fifteen-pail tun before Rilla asked her father for a crossing of her own."
+   ],
+   "by": "GPT"
+  },
+  {
+   "slug": "drawsteps",
+   "title": "The Ferry at the Foot of the Stairs",
+   "series": "The Bride Water",
+   "gods": [
+    "Nisaba",
+    "Dovren"
+   ],
+   "after": [
+    "inlaws",
+    "ship"
+   ],
+   "shape": "From Bad to Worse",
+   "end": "A ferry fare for a journey on foot",
+   "facts": [
+    "Nisaba promised the ferryman the top stair. Though every house kept the oath, the mere fell twelve stairs, one great jar per stair, and stayed down.",
+    "Nisaba divided each day's river water among the lower gardens on both shores.",
+    "Dessa lost her orchard. The family ferried the dead wood across to sell and cut the early peach tree last."
+   ],
+   "by": "GPT"
+  },
+  {
+   "slug": "borrowcut",
+   "title": "A Road for One Night",
+   "series": "The Bride Water",
+   "gods": [
+    "Veyle",
+    "Nisaba"
+   ],
+   "after": [
+    "drawsteps",
+    "mill"
+   ],
+   "shape": "Man in Hole",
+   "end": "Two shores count their living together",
+   "facts": [
+    "The low shore's houses stand inside the high, sheltered end of the bank. The low seaward end is empty. When the water touched the top stair in spring the lifts took the whole river.",
+    "The mere had room for twelve jars. The flood would have filled it twice and gone over the whole bank.",
+    "Veyle bought the cart road for the river with all her forfeited pledges. The sea kept her ring.",
+    "The old bed is dry. The river runs a bank's height below its entrance.",
+    "Both shores survived with everyone alive, including Rilla's carter."
+   ],
+   "by": "GPT"
+  },
+  {
+   "slug": "bridewater",
+   "title": "Rilla's Crossing",
+   "series": "The Bride Water",
+   "gods": [
+    "Dovren",
+    "Nisaba"
+   ],
+   "after": [
+    "borrowcut",
+    "needle"
+   ],
+   "shape": "Old Testament",
+   "end": "Her father rows her over on the first tide",
+   "facts": [
+    "A week after the flood, fifteen great jars reached the mere with room for twelve. Three spilled at the low seaward end and cut the bank open far from the houses.",
+    "The sea brought back the cart wheel and kept Veyle's ring. The houses still stood, but both shores left for Dovren's hall because there was no sweet water to drink.",
+    "Dovren carried the bride's end of the ferry and her father rowed Rilla across to her wedding on the first tide."
+   ],
+   "by": "GPT"
+  },
+  {
+   "slug": "mortar",
+   "title": "The Wall of Dry Ash",
+   "series": "The Kept Warmth",
+   "gods": [
+    "Serva",
+    "Therma"
+   ],
+   "after": [
+    "roses",
+    "orchards"
+   ],
+   "shape": "Man in Hole",
+   "end": "a date chalked on brick and a key turned",
+   "facts": [
+    "Runa's stove-shop in Wold has an inside wall of brick and packed wood-ash, thirteen hands thick, dividing her warm workbench from her shrunken cold apple-larder.",
+    "Runa uses her father's brass wheel to paint one thin cobalt ring on clay nest-eggs for broody hens so farmwives do not crack them on a skillet.",
+    "On the seventeenth of October Serva chalked THE FOURTH OF APRIL on Runa's larder brick, waited a hundred and sixty-nine days for the wall to answer, unlocked the larder on that date, and bit into a crisp russet herself."
+   ],
+   "by": "Gemini"
+  },
+  {
+   "slug": "glaze",
+   "title": "Six Blue Chips",
+   "series": "The Kept Warmth",
+   "gods": [
+    "Ergon",
+    "Tyche"
+   ],
+   "after": [
+    "mortar",
+    "orchards"
+   ],
+   "shape": "Which Way Is Up",
+   "end": "mixed tiles mortared into a warm step",
+   "facts": [
+    "Ergon mortared Runa's mixed cobalt-and-clay glaze-chips into a mottled hearth-step in her stove-shop in Wold.",
+    "Ergon kept six blue glaze-chips in his coat pocket and vowed to find a warmth tighter than any chimney that never pays a drop to the cold.",
+    "Ergon oiled Runa's brass glaze-wheel with his copper oil-can and scorched his leather drive-strap squeezing trapped air in her clay-press to heat one hearth-brick."
+   ],
+   "by": "Gemini"
+  },
+  {
+   "slug": "pebble",
+   "title": "The Stone in the Iron Box",
+   "series": "The Kept Warmth",
+   "gods": [
+    "Serva",
+    "Chrysopoe"
+   ],
+   "after": [
+    "glaze",
+    "crucible"
+   ],
+   "shape": "Old Testament",
+   "end": "an iron box left open on a workbench",
+   "facts": [
+    "At seventy-two, Runa received a plum-sized grey slag-pebble from Chrysopoe's children (who once made one grain of gold from lead) that warms hands, soup, and well-water without fire or chimney and halves in strength every sixty days, untouched by ice, beeswax, salt, or kiln-fire.",
+    "Serva split the pebble into two grey halves, watched both halve on the same sixty-day clock, rubbed out JANUARY on the larder brick, hung her iron key on a nail outside the larder door, and left her iron box open on Runa's workbench.",
+    "After Chrysopoe burned Runa's January birch in the kiln, both halves together warmed only four cupfuls of well-water before noon by early February; Runa split her old spruce apple-crates for fuel, painted one crooked blue ring freehand on a clay egg, and set it in the open iron box."
+   ],
+   "by": "Gemini"
+  },
+  {
+   "slug": "pane",
+   "title": "The Circle in the Frost",
+   "series": "The Kept Warmth",
+   "gods": [
+    "Ergon",
+    "Therma"
+   ],
+   "after": [
+    "pebble",
+    "broth",
+    "roses"
+   ],
+   "shape": "Boy Meets Girl",
+   "end": "a chalk ring drawn around thawed frost",
+   "facts": [
+    "In late February of the same winter, Ergon set a sealed brass hot-air drum with one foot on the faint halving pebble (now down to three cupfuls) and one against Runa's frosty north pane in the outside wall to turn her brass glaze-wheel for her stiff hands.",
+    "When Ergon drew the cold foot back from the glass and bricked it up in ash, and Therma warmed the room evenly, the wheel stalled dead while the pebble kept halving underneath.",
+    "Ergon broke his brick seal bare-handed, left his six blue glaze-chips along the north sill, chalked a ring on the dry frosted glass around the thawed circle, and left the north pane unshuttered for good.",
+    "Therma pressed her split wooden bowl filled with squeaking outside snow against the cold foot to speed the wheel, and Runa draped her wool scarf over Therma's cold shoulders as she went back to striping clay eggs."
+   ],
+   "by": "Gemini"
   }
  ],
  "names": {
@@ -734,7 +1044,24 @@
    "Wick",
    "Ironback",
    "Old Horn",
-   "Goat-Step"
+   "Goat-Step",
+   "Broadholm",
+   "Great Marl",
+   "Hindmost",
+   "Sorrel Cove",
+   "Hask",
+   "Ossery",
+   "Pellow",
+   "Gant",
+   "Long Lantern",
+   "Skarrow",
+   "Little Thaw",
+   "Bray",
+   "Long Grass",
+   "Mossop",
+   "Ambry",
+   "Carrabee",
+   "Wold"
   ],
   "people": [
    "Teshet",
@@ -786,7 +1113,22 @@
    "Dorothy",
    "Fisk",
    "Mina",
-   "Tov"
+   "Tov",
+   "Rilla",
+   "Dessa",
+   "Wik",
+   "Ana",
+   "Ditte",
+   "Venn Oddy",
+   "Brid Oddy",
+   "Grice",
+   "Perrin",
+   "Hob Carrow",
+   "Focko Oddy",
+   "Mattie Crewe",
+   "Odo",
+   "Runa",
+   "Mika"
   ]
  },
  "open": [

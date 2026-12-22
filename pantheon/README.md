@@ -11,7 +11,7 @@ A god is a concept perfected and given a body by the belief of multitudes. Each 
 | Being | Gift | Desire and limit |
 | --- | --- | --- |
 | Ma'at | Measurement, balance and correspondence | Wants a verdict even when the instrument cannot resolve the difference. |
-| Nisaba | Accounting and external memory | Keeps the first copy of every oath. She cannot keep the context in which it was sworn. |
+| Nisaba | Accounting and external memory | Keeps the first copy of every oath. She cannot keep the context in which it was sworn. Every oath was kept, and the water still fell. |
 | Vāc | Speech and shared symbols | Wants the dead to be heard. Every listener supplies something of their own. |
 | Ṛta | Regularity and invariance | Seeks what survives a transformation. The choice of transformation matters. |
 | Ananke | Constraints | Can close a road, cannot choose the destination. |
@@ -41,6 +41,12 @@ A god is a concept perfected and given a body by the belief of multitudes. Each 
 | Chrysopoe | The crucible, and all that came of it by accident | Swore that lead could be gold, and was right, at a ruinous price. |
 | Kinetos | Everything that moves, by one rule | Lost the stars by a hair. Drew his own border, and is wholly to be trusted inside it. |
 | Grald and Kelm | One storm on one mountain, for two peoples who had never met | Each knew that every clap was its own. Both peoples counted true, and the counts differed. |
+| Gala | Company, and whatever travels with it | Nobody was ever the worse for company. Her ferries carried more than the cup. |
+| Theriac | Cures | Whoever left his house well was made well in it. The stair had done the choosing. Now he asks everything twice. |
+| Dovren | Marriage, and how many it brings | Whoever marries one of us gets the lot. Each one fetches another, and the last to come outnumber all the rest. |
+| Veyle | Loans | Gave back the very thing she borrowed. A road that has become a river cannot be given back. |
+| Serva | What is put by | What is shut away untouched stays as it was. Warmth and time walk through the wall. |
+| Ergon | Work without waste | Every spark can be turned to work. Nothing turns unless some is paid to the cold. |
 | Oum | A river, and what dissolves in it | Carries away the dead and keeps what the rose loses. |
 
 ## Recurring desires and finite offices

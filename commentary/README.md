@@ -239,3 +239,99 @@
 **Transfer prompt** — Two ships anchored apart in fog see one flare at once, then hear its signal gun four and nine seconds later. Why are both crews right, and what can they learn by sharing their counts?
 
 **Boundary** — Two distance rings normally cross at two points, so open-ground location needs a third station. Human heartbeats also drift under stress, and wind or temperature shifts sound's speed.
+
+## Everybody's Uncle
+
+[Story](../myths/inlaws.md) · Each worker stays and recruits one more, so the crew doubles each round. Each contributes one pail. The four rounds bring 1, 2, 4 and 8 pails. The last round alone brings more than the first three together. The straight sides let Rilla judge the share still empty by eye. The wedding custom and summer kinship are inventions.
+
+**Transfer prompt** — One person copies a letter on Monday. Each day every copier makes one copy and recruits a new copier to start tomorrow. When will a supply of 31 blank sheets run out?
+
+**Boundary** — This needs enough new workers, equipment and space. Four men fetching the same recruit would break the pattern.
+
+## The Ferry at the Foot of the Stairs
+
+[Story](../myths/drawsteps.md) · A shared resource can shrink even as everyone cuts back. Each gardener keeps the fruit of extra watering while the lower water level costs everyone. Nisaba's two rows show daily flows. The stairs show the remaining stock. With two jars coming in and eight, six, four and two going out, the daily losses are six, four, two and zero. A common limit stops the decline. Who gets the water matters.
+
+**Transfer prompt** — A shelter gets 20 blankets each morning. Its branches issue 35, 30, 25 and 20 on successive days. How many fewer blankets are on the shelf after four days? Who benefits if one branch takes an extra blanket?
+
+**Boundary** — The divine jars and straight walls make every step equal. Real lakes change area with depth and can lose water to evaporation and seepage.
+
+## A Road for One Night
+
+[Story](../myths/borrowcut.md) · Erosion can reinforce itself. A small flow cuts a deeper path, the deeper path carries more water, and the extra flow cuts faster. The wheel ruts show the process in miniature. The mere has room for twelve jars. A flood of twice that would overtop the whole bank, even at the houses. Instead it cuts the road deep enough to leave the old entrance high and dry. The river stays diverted when the flood ends. Veyle's hands, the purchase and the speed of the cut belong to the tale.
+
+**Transfer prompt** — On a hillside two trails lead to the same village. Each walker clears brush along the easier trail. A fallen tree blocks one trail for a month. Why might almost everyone still use the other after the tree is gone?
+
+**Boundary** — A steep shortcut needn't capture a river. Resistant rock can halt erosion, sediment can refill the cut, and later floods can reopen an old channel.
+
+## Rilla's Crossing
+
+[Story](../myths/bridewater.md) · The trial spoonful takes three verses and never enters the mere. Loads of 1, 2, 4 and 8 jars leave at the ends of verses one through four and arrive at the ends of four through seven. When the first arrives, fourteen are travelling and eleven spaces remain. Three jars spill at the low end of the bank, far from the houses. Overflow deepens a breach, which draws more water through it. The returning tide makes the change lasting.
+
+**Transfer prompt** — A warehouse has twelve free bays. A depot dispatches one, two, four and eight trucks on successive hours. The journey takes three hours. If dispatch stops when the first truck arrives and none can leave, how many will need to park outside?
+
+**Boundary** — Dovren guarantees identical travel times and no losses. Real flows spread out. A resistant bank might survive overflow, and a breach admits tides only if it connects to the sea at the right elevation.
+
+## The Seven Ferries of Gala
+
+[Story](../myths/ferries.md) · A few long links make a big world small. When each harbour deals only with its neighbours, a cup or an illness creeps. Add seven ferries and everybody is a few steps from everybody, though nobody's neighbours have changed. An illness that hides for twelve days can cross in nine and land looking well. The bells let us hear that it follows the ferries and not the cup. The thimble is invented and behaves much like smallpox, which killed about three in ten.
+
+**Transfer prompt** — A rumour takes months to cross a school, until six pupils start sharing a bus with pupils from other years. Nobody has more friends than before. What changes, and what would you watch to find out whether the bus is the road?
+
+**Boundary** — Real networks are messier than a line with seven links, and closing links slows an outbreak without ending it. Holding a ship offshore protects the shore at a cruel cost to those aboard.
+
+## Nine Hundred Steps
+
+[Story](../myths/stair.md) · Pilgrims who reached the house lived more often than people in the plain, and the cure got the credit. But the stair let through only the strong, who would mostly have lived anyway. A third thing, strength, moved both. To judge the cup you need two crowds alike in everything else, and blind drawing makes them so. Then the cup turned out to kill, by drying out people who needed water. The thimble, the numbers and the house are invented. Randomised trials, and purges that did harm, are real.
+
+**Transfer prompt** — Children who take music lessons get better marks. A school buys everyone a violin and the marks do not move. What was the stair, and how would you find out what violins do?
+
+**Boundary** — Chance makes two crowds alike only roughly, and small crowds can differ by luck. Theriac's hundred saved is a comparison with the plain and not with a court, which is why Ma'at says only “It may be.”
+
+## The Thirty-Ninth Drawer
+
+[Story](../myths/drawer.md) · Sixty-four useless cures are each tested fairly in sixty-four cities. Luck alone scatters the results, and one is bound to look splendid. The penny game shows the same thing with nobody fooled. Only the winner is carried to our door, so the slope it came from is hidden. Hunting for the small group in whom it works is the same mistake again. The remedy is to ask the winner once more, with fresh people. The figures are the sort chance gives. The thimble is invented. Sophia, who once counted only ships that came home, asks for the missing ones.
+
+**Transfer prompt** — A newspaper finds that of fifty foods, one is linked to good exam results. What would you ask the newspaper, and what would you do next?
+
+**Boundary** — One surprising result can be real. Testing it again tells you, though a small second test may miss a small true effect. Not every long run is luck.
+
+## The Boy Who Must Not Scratch
+
+[Story](../myths/itch.md) · A body that has met a sickness knows it again, and a mild relation can do the teaching. Coast adults are safe because they had the thimble young. The seven boats bring the thimble home to an island where nobody has had it. Milkers were taught by a small pox from their mares. In the tale, only those who have had neither pox can carry the mare's sore. The thimble and the figures are invented, but milkers did catch cowpox and escape smallpox, and orphan children really carried the vaccine across the Atlantic in 1803, arm to arm.
+
+**Transfer prompt** — An island's trees have never met a mould that mainland trees shrug off. A shipment of saplings arrives, looking healthy. What do you fear, and why would the mainland growers not think to warn you?
+
+**Boundary** — Only a close relation teaches the body, and protection can fade. Ditte's was probably renewed by the houses she nursed in. Modern vaccines are tested for safety and never passed from arm to arm.
+
+## The Wall of Dry Ash
+
+[Story](../myths/mortar.md) · Random walks and diffusion. Blind steps with no memory wander unpredictably one by one, yet a crowd spreads outward by the square root of the steps—so twice the distance takes four times as long, three times takes nine, and thirteen takes a hundred and sixty-nine. The tale shows this through wooden buttons flipped left or right on a chalked shelf, walnut-stain climbing still rainwater by finger-widths, and gentle heat crossing brick and packed ash by hand-breadths. Serva, Wold, Runa's clay nest-eggs, and the day-per-hand-breadth pace are invented to make slow spread visible over one winter.
+
+**Transfer prompt** — Why does a roast twice as thick take roughly four times as long to cook through in the same oven?
+
+**Boundary** — Real warmth crosses a brick in hours and stain creeps much more slowly. Only the square-root pattern is true, and only in still air, water, or solid walls before drafts or currents stir them.
+
+## Six Blue Chips
+
+[Story](../myths/glaze.md) · Entropy and the law of large numbers. Nothing forbids mixed things from unmixing. It fails by counting. Four two-sided glaze-chips shaken at random return all-blue about once in sixteen tries, six once in sixty-four, twenty once in more than a million, and a roomful of warmth-motes never in the world's life. A large crowd settles overwhelmingly near half-and-half, while squeezing trapped air in a press makes new heat out of work instead of fetching old heat home, leaving the closed room hotter than before. Ergon, Wold, the glaze-chips, and Runa's clay nest-eggs are invented to show irreversibility by counting alone.
+
+**Transfer prompt** — Why does leaving a refrigerator door open make a closed kitchen warmer rather than cooler?
+
+**Boundary** — Counting probabilities breaks down for very small systems. A handful of molecules—like four or six glaze-chips—really can wander back into order on its own.
+
+## The Stone in the Iron Box
+
+[Story](../myths/pebble.md) · Radioactive half-life. An unstable element transforms grain by grain on its own, releasing steady warmth without fire, air, or a chimney. No grain wears out or remembers how long it waited, and nobody can tell which will go next, yet across vast numbers of grains half of what remains turns in the same fixed span—here sixty days, dropping from sixteen cups of warmed water to eight, then four. Ice, beeswax, salt, kiln-fire, and splitting the stone cannot hurry or pause that clock. Serva, Wold, Runa's clay eggs, and the sixty-day slag-pebble are invented to make half-life visible within one winter.
+
+**Transfer prompt** — If a medical sample loses half its strength every six hours, how much remains after one full day, and can freezing it save any for next week?
+
+**Boundary** — A real stone hot from inside is deadly to handle, split, or bake, and cooks nobody's soup. Half-life is also exact only across huge numbers of atoms.
+
+## The Circle in the Frost
+
+[Story](../myths/pane.md) · Heat engines, Carnot's limit, and stalling a decaying source. No engine turns all its heat into work. Work comes only from heat flowing from hot to cold, paying a fixed share to the cold. Across a modest gap—like bathwater sixty degrees above freezing—even a perfect engine turns under one-fifth into work and pays more than four-fifths to the cold. Bricking the cold foot up in ash lets heat cross the brass drum (diffusion), leaving an evenly warm room that cannot unmix (entropy) while the stone keeps halving underneath (half-life). Cold snow widens the gap and speeds the wheel. Ergon, Wold, the drum, and Runa's clay eggs are invented.
+
+**Transfer prompt** — Why do power stations sit beside cold rivers or build cooling towers instead of trapping all their steam's heat inside?
+
+**Boundary** — Real engines convert even less than the theoretical ceiling because of friction and leaks. Only ideal reversible cycles approach the limit.
