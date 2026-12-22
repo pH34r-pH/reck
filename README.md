@@ -37,7 +37,7 @@ Two wider questions remain open and wait behind the narrative work: how practice
 
 ## The reader
 
-The tales can be read as a website, which presents them as the study of a people who were never hidden and never noticed. `python site/build.py` makes it from the files in this repository, and every push to `main` publishes it. A new tale needs two lines in [`site/field.json`](site/field.json): where it was heard, and which stories it is kept with.
+The tales can be read as a website, which presents them as the study of a people who were never hidden and never noticed. `python site/build.py` makes it from the files in this repository, and every push to `main` publishes it. Every page treats the Reck as real except [About](https://reck.ph34r.dev/about/), which says plainly what is invented. A new tale needs three things in [`site/field.json`](site/field.json): where it was heard, what the fieldworkers could not find, and which stories it is kept with. It is at [reck.ph34r.dev](https://reck.ph34r.dev).
 
 ## Finding your way
 

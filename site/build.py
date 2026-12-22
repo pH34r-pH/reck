@@ -1,8 +1,12 @@
 """Build the reader: python site/build.py writes site/dist.
 
 The tales, commentary, canon and knowledge map are read from where they live in the repository.
-Only the fieldwork (site/field.json) belongs to the site. A new tale needs a line in "heard" and
-a place in one of the "groups", and the build stops and says so if it has neither.
+Only the fieldwork (site/field.json) belongs to the site. A new tale needs a line in "heard", a line
+in "unfound" and a place in one of the "groups", and the build stops and says so if one is missing.
+
+Every page but /about/ speaks as the fieldworkers do, to whom the Reck are real. The commentary says
+which parts of a tale are invented. Here that sentence is replaced by the "unfound" line, which says
+the same thing as somebody who went to look. The build stops if a page slips out of character.
 """
 import html, json, pathlib, re, shutil, sys
 
@@ -103,6 +107,7 @@ def page(path, title, description, body, here="", cls=""):
 <meta name="description" content="{esc(description)}">
 <meta property="og:title" content="{esc(full)}">
 <meta property="og:description" content="{esc(description)}">
+<link rel="canonical" href="https://reck.ph34r.dev/{path + "/" if path and not path.endswith(".html") else ""}">
 <meta property="og:type" content="{"article" if "tale" in cls else "website"}">
 <link rel="icon" href="/icon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/brygada.woff2" as="font" type="font/woff2" crossorigin>
@@ -116,7 +121,7 @@ def page(path, title, description, body, here="", cls=""):
 <main id="main">
 {body.replace("'", "’")}
 </main>
-<footer><p>The Reck are invented, and so is the study of them. The science is real. <a href="/study/#colophon">How this was made</a></p></footer>
+<footer><a href="/about/">About</a></footer>
 </body>
 </html>
 """
@@ -133,6 +138,12 @@ def load():
         parts = {"knows": re.sub(r"^\[Story\]\([^)]*\) · ", "", body.split("\n\n")[0])}
         for key, label in (("ask", "Transfer prompt"), ("ends", "Boundary")):
             parts[key] = re.search(rf"\*\*{label}\*\* — (.+?)(?=\n\n|\Z)", body, re.S)[1].strip()
+        # Which parts are invented, said as somebody would who had gone to look for them.
+        plain = r"[^.?!]*\b(?:invented|inventions)\b[^.?!]*[.?!]"
+        parts["knows"], n = re.subn(plain, lambda m: " " + FIELD["unfound"].get(slug, m[0]), parts["knows"], count=1)
+        if not n:
+            parts["knows"] += " " + FIELD["unfound"].get(slug, "")
+        parts = {k: re.sub(r"  +", " ", v).strip() for k, v in parts.items()}
         notes[slug] = parts
     wrong = []
     for slug, tale in TALES.items():
@@ -142,6 +153,8 @@ def load():
         tale["other"] = split_title(other.read_text(encoding="utf-8").replace("\r\n", "\n")) if other.exists() else None
         if slug not in FIELD["heard"]:
             wrong.append(f"{slug}: field.json does not say where it was heard")
+        if slug not in FIELD["unfound"]:
+            wrong.append(f"{slug}: field.json does not say what could not be found")
         if slug not in GROUP:
             wrong.append(f"{slug}: not in any group in field.json")
         if not tale["note"]:
@@ -353,7 +366,7 @@ def fragments():
 
 def study_page():
     rules = "".join(f'<li><h3>{esc(r["rule"])}</h3><p>{esc(r["why"])} We had this from {a_tale(r["tale"])}.</p></li>' for r in FIELD["rules"])
-    page("study", "The study", "How the stories are collected, the rules we keep, and how this was made.", f"""
+    page("study", "The study", "How the stories are collected, and the rules we keep.", f"""
 <h1>The study</h1>
 <p class="lead">It is easy to go looking for a lost people and come home with your own reflection. These are the rules we try to keep. We thought we had brought them with us, and then found every one of them in the stories.</p>
 <ol class="rules">{rules}</ol>
@@ -362,12 +375,31 @@ def study_page():
 <p>We do not know why nobody noticed. Our best guess is that each person who ever heard one of these took it for a family story, and thought that it was only theirs.</p></section>
 <section><h2>If you know one</h2>
 <p>You may. Think of something odd and exact that you were told as a child about bread, or bees, or how to tell when a storm is leaving. If it had a god in it, write it down before you decide that it is nothing.</p></section>
-<section id="colophon"><h2>How this was made</h2>
-<p>This is a work of fiction. There are no Reck, no fieldworkers and no night nurse. Nobody in these pages is a real person. A few of the gods have borrowed an old name, among them Ma'at, Nisaba, Tyche, Ananke and Sophia. What they do here is made up, and describes nobody's beliefs.</p>
-<p>The science is real. Every story carries something true about the world, and the notes after it say what that is and where it stops being true. The aim is to find out whether a story can teach a person to see trouble coming.</p>
-<p>The stories were written by language models, GPT, Claude and Gemini, working apart from each other, and checked against one another for mistakes. A person decided what this should be and kept it going. Some mistakes will be left. If a story and a physics book disagree, believe the book.</p>
-<p>The text is set in Brygada 1918, a typeface that was made in Poland, lost, and found again in a museum many years later. The rest is in Familjen Grotesk. Both are free to use under the Open Font License.</p></section>
 """, here="/study/", cls="study")
+
+
+def about_page():
+    """The one page that speaks plainly."""
+    page("about", "About", "What this site really is, how it was made, and which parts of it are true.", f"""
+<h1>About</h1>
+<p class="lead">The Reck are invented. There is no such people, no fieldwork, no ferry pilot and no night nurse. Every other page on this site is written as if there were. This one is not.</p>
+<section><h2>What is true</h2>
+<p>The science. Each of the {words(len(TALES))} stories is built on something real, such as why a delay makes a steering wheel dangerous, how bees settle a tie, or why some endless things are larger than others. The notes after each story say what that is, and where the story stops being a good guide to it.</p>
+<p>In those notes, real people, dates and experiments are real. When a note says that something could not be found, that is the part that was made up. When a story and a science book disagree, believe the book. If anything here makes you want to stand out in a storm, look at the sun through glass, or treat an illness, please don't.</p></section>
+<section><h2>What it is for</h2>
+<p>RECK stands for Reverse Engineering Cultural Knowledge. People have always passed on hard-won knowledge as stories, often without knowing that they were doing it. This project runs that backwards. It starts from the knowledge and writes the stories that might have carried it.</p>
+<p>The question behind it is whether somebody who has met two ideas as characters will see trouble coming when the two meet, without being told. That has not been tested on people yet, so nothing here claims to teach better than a good lesson would.</p>
+<p>The study of a lost people is a way of showing the stories. It lets each one arrive the way such things do, from a person in the middle of doing something else.</p></section>
+<section><h2>Who wrote it</h2>
+<p>A person had the idea, set the direction and decided what stayed. The stories were written by language models, GPT, Claude and Gemini, mostly working without seeing one another's work, then read cold and corrected by each other. Each model wrote most of the notes to its own stories. The fieldwork and this page are Claude's. Some mistakes will have got through.</p>
+<p>The ten stories <a href="/fragments/">told three ways</a> were a trial. All three models were given the same outlines, to see how differently they would tell them. The three tellers who had never met are the three models.</p>
+<p>The cords are real in one sense. Each was plotted from the outline its story was written to, eight points of rising and falling fortune, after an idea of Kurt Vonnegut's.</p></section>
+<section><h2>Borrowed names</h2>
+<p>Most of the gods are new. A few have old names, among them Ma'at from Egypt, Nisaba from Sumer, and Tyche, Ananke and Sophia from Greece. What they do here is made up. It is not a description of what anybody believed.</p></section>
+<section><h2>The rest</h2>
+<p>The site remembers which stories you have finished and whether you chose the night page. That is kept in your own browser and sent nowhere. There are no cookies, no accounts and no counters.</p>
+<p>The text is set in Brygada 1918, a typeface that was made in Poland, lost, and found again in a museum many years later. That part is true. The rest is in Familjen Grotesk. Both are free to use under the Open Font License.</p></section>
+""", cls="study")
 
 
 def main():
@@ -376,7 +408,7 @@ def main():
     for name in ("style.css", "reck.js", "early.js", "icon.svg", "staticwebapp.config.json"):
         shutil.copy(SITE / name, DIST / name)
     shutil.copytree(SITE / "fonts", DIST / "fonts", dirs_exist_ok=True)
-    home(), tales_index(), gods_page(), knowledge_page(), study_page(), fragments()
+    home(), tales_index(), gods_page(), knowledge_page(), study_page(), about_page(), fragments()
     for slug in TALES:
         tale_page(slug)
     page("404.html", "Nobody here", "There is no page here.", """
@@ -384,6 +416,10 @@ def main():
 <p class="lead">There is no page here. It may have been moved, or it may never have been written down.</p>
 <p><a href="/tales/">See the stories we do have</a></p>
 """, cls="list")
+    slips = [f"{f.relative_to(DIST)}: {m[0]}" for f in DIST.rglob("*.html") if f.parent.name != "about"
+             for m in re.finditer(r"\b(?:GPT|Claude|Gemini|language models?|fiction\w*|are invented|is invented|inventions)\b", f.read_text(encoding="utf-8"))]
+    if slips:
+        sys.exit("Out of character:\n" + "\n".join(slips))
     broken = set()
     for f in DIST.rglob("*.html"):
         for link in re.findall(r'(?:href|src)="(/[^"#]*)(?:#([^"]*))?"', f.read_text(encoding="utf-8")):

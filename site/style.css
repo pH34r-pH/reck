@@ -48,6 +48,7 @@ main { padding-block: 2.5rem 5rem; display: grid; gap: 2rem }
 main > * { min-width: 0 }
 main > p, main > section > p, .account, .lead { max-width: 38rem }
 .lead { font-size: 1.35rem; line-height: 1.5 }
+footer a { color: inherit }
 footer { border-top: 1px solid var(--thread); padding-block: 1.5rem 3rem; color: var(--faded); font: 400 1rem/1.5 var(--label) }
 
 /* The cord */
