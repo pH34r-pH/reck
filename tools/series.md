@@ -23,7 +23,7 @@ Avoid what this cycle has worn out: the cure being only to hold back, a call tha
 
 Do not contradict the canon. Do not finish its open questions unless your instructions say so. New gods come from belief in the mass, and take nothing from a real religion.
 
-Write the plan as JSON, in the form your instructions give. Make each kernel say, in plain words, what the science is and how the listener will **see** it work before it goes wrong. Leave the plot loose, because the writing will be steered by chance. Say what must happen and what must not, and leave the rest open.
+Write the plan as JSON, in the form at the foot of [`own.md`](own.md). Make each kernel say, in plain words, what the science is and how the listener will **see** it work before it goes wrong. Leave the plot loose, because the writing will be steered by chance. Say what must happen and what must not, and leave the rest open.
 
 ## Step two: the tales
 

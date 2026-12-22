@@ -37,7 +37,7 @@ A slain god needs a rebirth to return. A fulfilled god can appear as a guest at 
 
 ## The cycle
 
-Forty-two tales. The last column shows what two readers called each shape without being told the plan. One name means they agreed.
+Forty-six tales. The last column shows what two readers called each shape without being told the plan. One name means they agreed.
 
 | Tale | The god is certain that | What refuses | Planned shape | Read as |
 | --- | --- | --- | --- | --- |
@@ -83,6 +83,10 @@ Forty-two tales. The last column shows what two readers called each shape withou
 | [Six Blue Chips](glaze.md) | Warmth that has not left the room can be gathered up again | There is one way to be sorted and a world of ways to be mixed | Which Way Is Up | — |
 | [The Stone in the Iron Box](pebble.md) | A gift locked away untouched will wait | The untouched half has halved too | Old Testament | — |
 | [The Circle in the Frost](pane.md) | Every spark can be turned to work, with nothing spilled | Seal out the cold and the wheel stops | Boy Meets Girl | — |
+| [Three Tails for a Head](tails.md) | Whatever he can do quicker himself is best taken out of another's hands | Do everything for everybody and there is no time left to dance | Boy Meets Girl | — |
+| [The Last Hound](hound.md) | With hounds enough she can bring anyone home | However she numbers them, there is a road that every hound will miss | Which Way Is Up | — |
+| [The Fourth Boom](booms.md) | Nothing made for work should stand idle | Sixty beats fifty-nine, and the line on the beach grows all the same | Boy Meets Girl | — |
+| [The Salt in the Sun](slit.md) | What shines in the sky is cleaner than anything on earth | The dark scratch in the sun is the salt on an old man's hands | Which Way Is Up | — |
 
 Praxis is out from under the wheel and on the road to the harbour. What is sung to him there has not been told.
 
@@ -140,7 +144,23 @@ GPT, Claude and Gemini wrote the same ten short tales, two in each of five style
 | GPT | Tragedy, then quiet | Voice, comedy, images nobody else would find | Clearness. Show how the thing works once, plainly and in order |
 | Gemini | Quiet, then tragedy | Making a mechanism easy to follow | Particular people, feeling shown by an act, no stock phrases, and a second draft |
 
-The outlines were Claude's, and so was one reader. The sample is two tales to a style.
+The outlines were Claude's, which matters more than we thought. See below. The sample is two tales to a style.
+
+## Whose outline
+
+Until the forty-second tale nearly every kernel was Claude's, except in the series. The suspicion was that this favoured Claude. So GPT and Gemini each wrote two tales from outlines of their own, given only what holds the cycle together: the brief, the spine, the canon and the map. Ten first drafts then went to three blind readers, one of each family.
+
+| Writer | Outline | Tales | Average place, of ten | Idea | Telling | Felt |
+| --- | --- | --- | --- | --- | --- | --- |
+| GPT | its own | *Three Tails for a Head*, *The Last Hound* | 2.3 | 9.8 | 8.5 | 8.8 |
+| Claude | its own | *The Children of the Crucible*, *The House of Every Word* | 3.2 | 8.8 | 8.8 | 9.0 |
+| GPT | Claude's | *The Whole Road There*, *The Four Keys of Ananke* | 5.0 | 8.3 | 6.7 | 7.3 |
+| Gemini | its own | *The Fourth Boom*, *The Salt in the Sun* | 7.7 | 7.2 | 4.8 | 4.8 |
+| Gemini | Claude's | *The Second Thunder*, *The Narrow Kingdom* | 9.3 | 4.3 | 3.0 | 2.7 |
+
+**The suspicion was right, as far as this goes.** Both writers did better with their own outline, and all three readers said so of both. GPT, on its own ideas, was placed above Claude. The gain was largest in the idea, but the telling rose with it. Every ranking of the models made from shared outlines, the studies included, should be read with this in mind.
+
+Two tales in each group is few, the subjects differ, and the later writers were also told to throw away their first ideas and to polish freely. Any of those may have helped. All of them are worth keeping. **From now on, whoever writes a tale also outlines it.** The brief for that is [`tools/own.md`](../tools/own.md).
 
 ## A series
 
@@ -202,7 +222,7 @@ A small check: six writers were asked for six premises each. The three without s
 To write a new tale:
 
 1. Look at the [knowledge map](../chronicle/map.md) for what is open, or run `python tools/atlas.py open`. Best of all is a *pair* that is ready: two concepts the cycle has told apart and never together. Put the tale's slug beside what it teaches in [`concepts.json`](../chronicle/concepts.json), and the map will show it as claimed.
-2. Add it to [`canon.json`](../chronicle/canon.json) with `"planned": true`, giving its gods, its shape, its kind of ending and what it comes after. Write the plot into `tools/kernels/SLUG.md`: the certainty, the fact, and what must happen.
+2. Add it to [`canon.json`](../chronicle/canon.json) with `"planned": true`, giving its gods, its shape, its kind of ending and what it comes after. The writer's own outline goes in `tools/kernels/SLUG.md`: the certainty, the fact, and what must happen.
 3. For the arc, draw cards with `python tools/draw.py --cards 1`. It deals three from [the tarot reader](https://tarot.ph34r.dev). Read them as beginning, turn and end. Keep the first draw.
 4. Build the full kernel with `python tools/canon.py kernel SLUG`. Give a fresh writer that and the [brief](../tools/brief.md), and nothing else.
 5. Mix the writers. Different model families bring different voices. GPT's drafts read like ballads, with more comedy and more detours. Claude's hold the plot tighter. Gemini's are full of people, props and talk, and make a mechanism very plain, but tell a beat twice unless told not to.
@@ -256,6 +276,10 @@ To write a new tale:
 | *Six Blue Chips* | ketchup | bir nor sce sig dyn pho rel rel sin fee wow lis col dyn bir spa pat |
 | *The Stone in the Iron Box* | craftsman | dom par pre del day lin car qua qua mik sli ver com ran |
 | *The Circle in the Frost* | recorder | fea ski ton fin esp aff dad use cha env med sco les new per pub dut |
+| *Three Tails for a Head* | drum | wed vac bit cir mon pre arr sur rel sam rec neb rel woo phi har |
+| *The Last Hound* | denim | not wor rat cer ter pro ele pre vid age ent lea aut etc nic inf |
+| *The Fourth Boom* | manicure | lol jen ide bed inf str did ser wer fil ass edt res leg per ask |
+| *The Salt in the Sun* | penalty | str pur nud che gas can inv cla mea res gue pen sum too |
 
 A few stem words were changed in editing, where they read as slips.
 

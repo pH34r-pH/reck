@@ -47,6 +47,10 @@ A god is a concept perfected and given a body by the belief of multitudes. Each 
 | Veyle | Loans | Gave back the very thing she borrowed. A road that has become a river cannot be given back. |
 | Serva | What is put by | What is shut away untouched stays as it was. Warmth and time walk through the wall. |
 | Ergon | Work without waste | Every spark can be turned to work. Nothing turns unless some is paid to the cold. |
+| Bragget | Doing it yourself | He is quicker than anybody at everything, and still gains by letting an old man do his tails. |
+| Ossary | Finding the lost | With hounds enough she can bring anyone home. No numbering of them covers every road. |
+| Lade | Full loads | Nothing made for work should stand idle. The idle hook was where the next five boats would land. |
+| Serein | The unsoiled sky | What shines up there is cleaner than anything on earth. The sun had an old man's salt in it. |
 | Oum | A river, and what dissolves in it | Carries away the dead and keeps what the rose loses. |
 
 ## Recurring desires and finite offices

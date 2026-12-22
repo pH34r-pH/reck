@@ -20,7 +20,7 @@ But the world was dying three in ten, and he was in a hurry. One drawer at a tim
 
 “So we'll use sixty-four cities,” he said, “and do it on a Tuesday.”
 
-Donkeys took the drawers out, sixty-four trains of them, down every road there was. Garlic went to Hask. Gold leaf went to Ossery. Thunder in a jar went to Long Lantern, held at arm's length. Rust went, and badger, and mare's milk, which Ditte's people drank in the Long Grass. The thirty-ninth drawer was toad, and that went to a port called Mossop.
+Donkeys took the drawers out, sixty-four trains of them, down every road there was. Garlic went to Hask. Gold leaf went to Merrow. Thunder in a jar went to Long Lantern, held at arm's length. Rust went, and badger, and mare's milk, which Ditte's people drank in the Long Grass. The thirty-ninth drawer was toad, and that went to a port called Mossop.
 
 You did not eat it. You held it in your left hand till it was warm. The other room, to be fair, held frogs. Everyone had the white cup.
 
@@ -46,7 +46,7 @@ Frogs, thirty-one dead. Toads, sixteen.
 
 In Mossop they took the first toad there was, and put it on a door, and carried it round the town with trumpets. It was the same door. Nobody laughed at all.
 
-Then it went round the world. The whole coast of Ossery was turned over for toads, every ditch and drain and flowerpot, by regiments of children with lanterns. Fleets sailed low, croaking. Three kings in velvet stood in line, each with his left hand out. Babies were christened Toad. People who had not slept for years lay down with something small and cold in the palm of one hand, and felt it come slowly warm, and were not afraid.
+Then it went round the world. The whole coast of Merrow was turned over for toads, every ditch and drain and flowerpot, by regiments of children with lanterns. Fleets sailed low, croaking. Three kings in velvet stood in line, each with his left hand out. Babies were christened Toad. People who had not slept for years lay down with something small and cold in the palm of one hand, and felt it come slowly warm, and were not afraid.
 
 Theriac danced. The cliff has not been straight since.
 

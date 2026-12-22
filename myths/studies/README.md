@@ -42,7 +42,7 @@ Average place out of three, over two tales and three readers. Then the average o
 - **Gemini was as clear as GPT**, and well behind on feeling and voice. Readers said it explained what it had already shown, and used stock phrases. In tragedy and quiet it did its best work.
 - **Readers may favour their own family, and the order survives that.** All five of GPT's first places came from the GPT reader, and the Claude reader put Claude first every time. But the Gemini reader also put Claude first and Gemini last, all ten times.
 
-Reasons for care. There were two tales in each style and one draft of each. The readers were machines. **The outlines and rules were written by Claude**, which may suit Claude. And this tested one short draft: in the cycle, GPT and Gemini have done much better with room, chance and a second draft, in *The Whole Road There* and *The Second Thunder*.
+Reasons for care. There were two tales in each style and one draft of each. The readers were machines. **The outlines and rules were written by Claude**, which may suit Claude. A [later trial](../workshop.md#whose-outline) found that it does. And this tested one short draft: in the cycle, GPT and Gemini have done much better with room, chance and a second draft, in *The Whole Road There* and *The Second Thunder*.
 
 ## Where the science slips
 

@@ -2,7 +2,7 @@
 
 Written by `python tools/atlas.py map` from [concepts.json](concepts.json). Change the data, not this page.
 
-The cycle has told **51 of 122 concepts** on this map, and **18 of 58 pairs**. The map is a chosen list and not all of science. Add to it freely.
+The cycle has told **55 of 122 concepts** on this map, and **19 of 58 pairs**. The map is a chosen list and not all of science. Add to it freely.
 
 ● told, a tale is built on it · ◐ claimed by a planned tale · ◌ touched in passing, or sketched in a [study](../myths/studies/README.md) · ○ open
 
@@ -11,14 +11,14 @@ The cycle has told **51 of 122 concepts** on this map, and **18 of 58 pairs**. T
 | [Evidence](#evidence) | 9 | 0 | 1 | 1 | ●●●●●●●●●◌○ |
 | [Chance](#chance) | 3 | 0 | 2 | 2 | ●●●◌◌○○ |
 | [Signals](#signals) | 4 | 0 | 0 | 5 | ●●●●○○○○○ |
-| [Systems](#systems) | 7 | 0 | 0 | 2 | ●●●●●●●○○ |
-| [Choosing](#choosing) | 4 | 0 | 1 | 4 | ●●●●◌○○○○ |
+| [Systems](#systems) | 8 | 0 | 0 | 1 | ●●●●●●●●○ |
+| [Choosing](#choosing) | 5 | 0 | 1 | 3 | ●●●●●◌○○○ |
 | [Many together](#many-together) | 4 | 0 | 2 | 3 | ●●●●◌◌○○○ |
 | [Matter and heat](#matter-and-heat) | 9 | 0 | 0 | 4 | ●●●●●●●●●○○○○ |
-| [Motion and light](#motion-and-light) | 2 | 0 | 7 | 7 | ●●◌◌◌◌◌◌◌○○○○○○○ |
+| [Motion and light](#motion-and-light) | 3 | 0 | 7 | 6 | ●●●◌◌◌◌◌◌◌○○○○○○ |
 | [Earth and sky](#earth-and-sky) | 3 | 0 | 1 | 7 | ●●●◌○○○○○○○ |
 | [Life](#life) | 5 | 0 | 2 | 6 | ●●●●●◌◌○○○○○○ |
-| [Number and proof](#number-and-proof) | 1 | 0 | 0 | 7 | ●○○○○○○○ |
+| [Number and proof](#number-and-proof) | 2 | 0 | 0 | 6 | ●●○○○○○○ |
 | [Minds and machines](#minds-and-machines) | 0 | 0 | 1 | 6 | ◌○○○○○○ |
 
 ## Pairs ready to be told
@@ -65,10 +65,8 @@ Everything these need has been told already, or they need nothing. Those that op
 - **The one-way lock** (Signals) — Some things are easy to do and hard to undo, so strangers can share a secret in the open.
 - **Looking too seldom** (Signals) — Looks spaced too far apart show a slow motion that is not there.
 - **The copy of the copy** (Signals) — Small faithful errors add up over generations until the message says something new.
-- **The waiting line** (Systems) — Near full use, a little more work makes a great deal more waiting.
 - **Try or keep** (Choosing) — Time spent on the best thing you know is time not spent finding a better.
 - **Shake, then settle** (Choosing) — Large random moves early and small ones later find what careful climbing misses.
-- **Trade between unequals** (Choosing) — Both can gain from trade even when one is better at everything.
 - **Too many ways to try** (Choosing) — Some questions have answers that are quick to check and hopeless to search for one by one.
 - **Meeting again** (Many together) — Kindness between strangers can pay when they expect to meet again.
 - **Traitors in the council** (Many together) — Agreement is possible with liars present, if there are few enough of them.
@@ -81,7 +79,6 @@ Everything these need has been told already, or they need nothing. Those that op
 - **Too big to stand** (Motion and light) — Make a thing ten times taller and its strength grows a hundredfold, its weight a thousandfold.
 - **The passing horn** (Motion and light) — A thing coming toward you sounds higher than the same thing leaving.
 - **The dance of two forces** (Motion and light) — A changing magnet makes a current, and a current makes a magnet.
-- **What the colours say** (Motion and light) — Each element leaves its own dark lines in light, so a star can be read.
 - **The leaning world** (Earth and sky) — Summer comes from the tilt and not from nearness to the sun.
 - **The blanket** (Earth and sky) — Some airs let sunlight in and slow the heat going out.
 - **The river that climbs** (Earth and sky) — The sea goes up as cloud, comes down as rain and leaves its salt behind.
@@ -211,7 +208,7 @@ flowchart LR
   limits["○ The curve that bends"]:::open
   runaway["● What feeds itself"]:::told
   tipping["● The point of no return"]:::told
-  queue["○ The waiting line"]:::open
+  queue["● The waiting line"]:::told
   delay --> bullwhip
   doubling --> limits
   delay --> limits
@@ -234,7 +231,7 @@ flowchart LR
 | ○ | The curve that bends | Growth slows as it nears what the place can hold, or overshoots and falls. |  |
 | ● | What feeds itself | When the result of a change makes more of the change, small becomes large by itself. | [A Road for One Night](../myths/borrowcut.md) |
 | ● | The point of no return | Some changes do not reverse when their cause is taken away. | [A Road for One Night](../myths/borrowcut.md), [Rilla's Crossing](../myths/bridewater.md) |
-| ○ | The waiting line | Near full use, a little more work makes a great deal more waiting. |  |
+| ● | The waiting line | Near full use, a little more work makes a great deal more waiting. | [The Fourth Boom](../myths/booms.md) |
 | ● | The bath and the tap | A store keeps rising while inflow beats outflow, even after the inflow starts to fall. | [The Ferry at the Foot of the Stairs](../myths/drawsteps.md), [Rilla's Crossing](../myths/bridewater.md) |
 
 ### Choosing
@@ -249,7 +246,7 @@ flowchart LR
   explore["○ Try or keep"]:::open
   annealing["◌ Shake, then settle"]:::touched
   overfit["○ Learning the lesson too well"]:::open
-  trade["○ Trade between unequals"]:::open
+  trade["● Trade between unequals"]:::told
   combinations["○ Too many ways to try"]:::open
   local_best --> explore
   large_numbers --> explore
@@ -274,7 +271,7 @@ flowchart LR
 | ○ | Try or keep | Time spent on the best thing you know is time not spent finding a better. |  |
 | ◌ | Shake, then settle | Large random moves early and small ones later find what careful climbing misses. | touched in [The Whole Road There](../myths/hill.md) |
 | ○ | Learning the lesson too well | An account that fits every accident of the past fits the future badly. |  |
-| ○ | Trade between unequals | Both can gain from trade even when one is better at everything. |  |
+| ● | Trade between unequals | Both can gain from trade even when one is better at everything. | [Three Tails for a Head](../myths/tails.md) |
 | ○ | Too many ways to try | Some questions have answers that are quick to check and hopeless to search for one by one. |  |
 
 ### Many together
@@ -386,7 +383,7 @@ flowchart LR
   doppler["○ The passing horn"]:::open
   light_speed["◌ Old light"]:::touched
   field["○ The dance of two forces"]:::open
-  spectrum["○ What the colours say"]:::open
+  spectrum["● What the colours say"]:::told
   clocks["○ Two honest clocks"]:::open
   quantum["○ Seen, it changes"]:::open
   inertia --> spin
@@ -421,7 +418,7 @@ flowchart LR
 | ○ | The passing horn | A thing coming toward you sounds higher than the same thing leaving. |  |
 | ◌ | Old light | Light takes time, so to look far is to look back. | [study](../myths/studies/quiet2-claude.md) |
 | ○ | The dance of two forces | A changing magnet makes a current, and a current makes a magnet. |  |
-| ○ | What the colours say | Each element leaves its own dark lines in light, so a star can be read. |  |
+| ● | What the colours say | Each element leaves its own dark lines in light, so a star can be read. | [The Salt in the Sun](../myths/slit.md) |
 | ○ | Two honest clocks | Travellers can measure different times and both be right. |  |
 | ○ | Seen, it changes | At the smallest scale, some things have no settled answer until they are asked. |  |
 
@@ -546,7 +543,7 @@ flowchart LR
   equidistance["● The middle of a span"]:::told
   zero["○ The sign for nothing"]:::open
   irrational["○ The length with no fraction"]:::open
-  infinities["○ More than endless"]:::open
+  infinities["● More than endless"]:::told
   invariance["○ What the turning leaves alone"]:::open
   undecidable["○ The question that eats itself"]:::open
   limit["○ Nearer forever"]:::open
@@ -567,7 +564,7 @@ flowchart LR
 | ● | The middle of a span | Every point equally far from two posts lies on one straight line. | [The Last Petition of the God Between](../myths/span.md) |
 | ○ | The sign for nothing | A mark for an empty place lets a few signs write any number. |  |
 | ○ | The length with no fraction | The diagonal of a square cannot be written with whole numbers. |  |
-| ○ | More than endless | Some endless things are larger than others. |  |
+| ● | More than endless | Some endless things are larger than others. | [The Last Hound](../myths/hound.md) |
 | ○ | What the turning leaves alone | To know a thing, find what stays when it is moved, turned or renamed. |  |
 | ○ | The bridges that cannot be walked | Some questions depend only on what is joined to what. |  |
 | ○ | The question that eats itself | Any rich enough set of honest rules leaves true things it cannot prove. |  |
@@ -669,7 +666,7 @@ flowchart LR
 | ○ | The push in time + A machine that seems to want | A keeper who corrects in time with the sway will shake the bridge down. |  |
 | ○ | Too big to stand + The nearest hill | The best mouse cannot be enlarged into the best elephant. |  |
 | ○ | Two eyes on the sky + Old light | Know how far the lamp is and you know how old its light is. |  |
-| ○ | What fire cannot change + What the colours say | The same fire colours in the sun and in the kitchen mean the same stuff. |  |
+| ● | What fire cannot change + What the colours say | The same fire colours in the sun and in the kitchen mean the same stuff. | [The Salt in the Sun](../myths/slit.md) |
 | ○ | The heart of the grain + How a star dies | The gold in the ring was made in the ruin of a star. |  |
 | ○ | One rule for apples and moons + Twice a day | The rule that drops the apple lifts the harbour twice a day. |  |
 | ○ | Reading the layers + Descent with change | Give a small advantage enough mornings and it makes an eye. |  |

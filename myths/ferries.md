@@ -12,7 +12,7 @@ Everybody knew the thimble. You caught it from the person next to you, and for t
 
 In spring the next cove would shout across the headland to ask how many were left. That was all the company Sorrel Cove had, a shout, and it prayed for more.
 
-Objections to Gala never lasted long. Once the kings of Hask and Ossery had nine thousand men apiece drawn up in one field, and she laid a table down the middle of it, between the spears, and asked if somebody would pass the mustard. It had to go by way of the enemy. By midnight the archers were teaching each other rude songs, and the kings had fallen asleep on one shoulder, and neither would ever say whose.
+Objections to Gala never lasted long. Once the kings of Hask and Merrow had nine thousand men apiece drawn up in one field, and she laid a table down the middle of it, between the spears, and asked if somebody would pass the mustard. It had to go by way of the enemy. By midnight the archers were teaching each other rude songs, and the kings had fallen asleep on one shoulder, and neither would ever say whose.
 
 “Nobody,” said Gala, “was ever the worse for company.”
 
@@ -24,7 +24,7 @@ Patience was the trouble. Her welcome cup had two handles, each as wide as a bar
 
 Anglers saw them first, seven great ferries coming out of Broadholm like spokes out of a hub, with four hundred and more to a deck and a band on every one. Nobody's neighbours had changed. Each harbour still had the same one on its left, and the same one on its right, and the same quarrel about the wall. But now nowhere was more than nine days from anywhere. Each of the seven filled a cup from Gala's and set it down in a far place, and sailed on and set it down in another, and it ran both ways from every one, and it was round the world in forty days.
 
-And the bells made a tune. *Boom* went Great Marl, down in your boots. *Ting-ting*, Pellow. *Clank*, Gant, whose bell was cracked. Then Hask and Ossery and Long Lantern, *up, up, up*, like a child on the stairs. And last, tiny, Hindmost, which used the bell off a goat.
+And the bells made a tune. *Boom* went Great Marl, down in your boots. *Ting-ting*, Pellow. *Clank*, Gant, whose bell was cracked. Then Hask and Merrow and Long Lantern, *up, up, up*, like a child on the stairs. And last, tiny, Hindmost, which used the bell off a goat.
 
 Linen for the table took the sails of two navies. It ran eleven miles down Broadholm strand, and they came to it from everywhere, the cheesemakers of Hask, the divers of Long Lantern, a whole boatload from Hindmost in its good boots, and nobody could stop humming. You hummed *boom, ting-ting*, and thirty thousand people stamped for the *clank*.
 

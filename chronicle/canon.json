@@ -255,6 +255,38 @@
    "wants": "to see one shovelful of coal turn a wheel until the coal is ash and the chimney above it is stone-cold",
    "carries": "a bent-spout copper oil-can and a scorched leather drive-strap",
    "now": "In Wold with his oil-can. He left his six blue glaze-chips and a chalk ring at Runa's north window and never shutters a cold pane while a wheel is turning."
+  },
+  "Bragget": {
+   "is": "the god of doing it yourself",
+   "pronoun": "he",
+   "certain": "any task he can do quicker himself is best taken out of another's hands",
+   "wants": "to dance in the horse",
+   "carries": "a willow horse head with a red tongue",
+   "now": "Married to Phinnie. His hands dance on the counters at the fair."
+  },
+  "Ossary": {
+   "is": "the finder of the lost",
+   "pronoun": "she",
+   "certain": "with hounds enough she can bring anyone home",
+   "wants": "her own hound to fetch her from the wood of the dead",
+   "carries": "a little knife with Viddy running on the blade",
+   "now": "On the sand beyond the wood of the dead, a hand's breadth from Viddy."
+  },
+  "Lade": {
+   "is": "the god of full loads and unwasted hours, born from multitudes who curse idle gear and half-filled measures",
+   "pronoun": "she",
+   "certain": "nothing made for work should stand idle, and a full load is the honest load",
+   "wants": "every boom, hand, and hour earning its keep with no empty turns left dangling",
+   "carries": "a brass sling-hook and the two halves of a snapped oak tally-rod",
+   "now": "Sitting on the chalk parapet at Chine beside the fourth boom, keeping its empty hook swinging clear for the sea's clumps."
+  },
+  "Serein": {
+   "is": "the god of the unsoiled sky, born from multitudes in salt, rust, and grime who pray that heaven is made of cleaner stuff than earth",
+   "pronoun": "he",
+   "certain": "what shines in the sky is made of a higher, cleaner stuff than anything swept off a floor or scraped from a kettle",
+   "wants": "the sky's light seen sharp and spotless, untouched by earthly dirt",
+   "carries": "Petra's three-sided bar of clear dune-crystal and a white wool cloak crusted grey with brine at the hem",
+   "now": "Walking the estuary salt-flats of Brack at a man's height, neither fallen nor exalted, while the boilers still argue whether heaven came down or earth went up."
   }
  },
  "tales": [
@@ -756,7 +788,7 @@
     "Gala broke the welcome cup on Broadholm quay, and every cup filled from it cracked. She kept one handle.",
     "She burned six ferries and held the seventh off Hindmost for seventy nights. Of 412 aboard, 206 lived, and only Ditte never took the thimble.",
     "Ditte's father and brothers were riders and died on that ship. Her mother milked mares and was not aboard.",
-    "The bells' tune is boom (Great Marl), ting-ting (Pellow), a cracked clank (Gant), up, up, up (Hask, Ossery, Long Lantern) and a goat bell (Hindmost)."
+    "The bells' tune is boom (Great Marl), ting-ting (Pellow), a cracked clank (Gant), up, up, up (Hask, Merrow, Long Lantern) and a goat bell (Hindmost)."
    ],
    "by": "Claude"
   },
@@ -995,6 +1027,72 @@
     "Therma pressed her split wooden bowl filled with squeaking outside snow against the cold foot to speed the wheel, and Runa draped her wool scarf over Therma's cold shoulders as she went back to striping clay eggs."
    ],
    "by": "Gemini"
+  },
+  {
+   "slug": "tails",
+   "title": "Three Tails for a Head",
+   "by": "GPT",
+   "gods": [
+    "Bragget"
+   ],
+   "after": [],
+   "shape": "Boy Meets Girl",
+   "end": "Two dances at a fair",
+   "facts": [
+    "Bragget married Phinnie after dancing on his hands with her at the fair.",
+    "Neb made six tails while Bragget made two heads, and they traded three tails for a head.",
+    "At the makers' dance the young men pull the corks and Bragget's hands walk between the mugs."
+   ]
+  },
+  {
+   "slug": "hound",
+   "title": "The Last Hound",
+   "by": "GPT",
+   "gods": [
+    "Ossary"
+   ],
+   "after": [],
+   "shape": "Which Way Is Up",
+   "end": "A homecoming heard from the other side",
+   "facts": [
+    "The wood of the dead forks forever, and only a hound that took every turn with you can bring you home.",
+    "Ossary made a road that every hound in her numbered pack missed.",
+    "Viddy reached the boy who always went left.",
+    "On the sand Viddy and Ossary could see each other but could not touch."
+   ]
+  },
+  {
+   "slug": "booms",
+   "title": "The Fourth Boom",
+   "by": "Gemini",
+   "gods": [
+    "Lade"
+   ],
+   "after": [],
+   "shape": "Boy Meets Girl",
+   "end": "An idle boom kept deliberately hanging clear on the cliff",
+   "facts": [
+    "Chine keeps four timber treadwheel booms on its chalk cliff, with the fourth hook left deliberately empty a quarter of the day to soak up clumps of landing boats.",
+    "Naze Cove keeps the two booms Lade moved from Chine, and sends Chine two baskets of pickled cockles an hour.",
+    "Lade's shrine-house above Chine stands roofless because she took its oak ridge-beam to rebuild the fourth boom, and eighty baskets of Friday herring were lost to the spring tide.",
+    "Lade snapped her notched oak tally-rod over her knee and sits beside the fourth boom on Chine's parapet."
+   ]
+  },
+  {
+   "slug": "slit",
+   "title": "The Salt in the Sun",
+   "by": "Gemini",
+   "gods": [
+    "Serein"
+   ],
+   "after": [],
+   "shape": "Which Way Is Up",
+   "end": "Glass bars hung in shutters, unsettled whether heaven fell or rose",
+   "facts": [
+    "Three-sided bars of clear dune-crystal are made for every south shutter in Brack, and folk line the yellow of pan-salt up against the sun's black scratch.",
+    "Bera and many other salt-boilers pulled down Serein's white wool pennants. Rolf and Bera still argue whether the sky fell or the brine-pan rose.",
+    "Serein stepped into Rolf's brine-pan, shrank to a tall man's height, and never got the salt out of his hem."
+   ]
   }
  ],
  "names": {
@@ -1050,7 +1148,7 @@
    "Hindmost",
    "Sorrel Cove",
    "Hask",
-   "Ossery",
+   "Merrow",
    "Pellow",
    "Gant",
    "Long Lantern",
@@ -1061,7 +1159,10 @@
    "Mossop",
    "Ambry",
    "Carrabee",
-   "Wold"
+   "Wold",
+   "Chine",
+   "Naze",
+   "Brack"
   ],
   "people": [
    "Teshet",
@@ -1128,7 +1229,15 @@
    "Mattie Crewe",
    "Odo",
    "Runa",
-   "Mika"
+   "Mika",
+   "Neb",
+   "Phinnie",
+   "Viddy",
+   "Daven",
+   "Edtrid",
+   "Petra",
+   "Rolf",
+   "Bera"
   ]
  },
  "open": [

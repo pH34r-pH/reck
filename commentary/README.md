@@ -335,3 +335,35 @@
 **Transfer prompt** — Why do power stations sit beside cold rivers or build cooling towers instead of trapping all their steam's heat inside?
 
 **Boundary** — Real engines convert even less than the theoretical ceiling because of friction and leaks. Only ideal reversible cycles approach the limit.
+
+## Three Tails for a Head
+
+[Story](../myths/tails.md) · Bragget has an absolute advantage at both jobs. Comparative advantage depends on what each maker gives up. A head costs Bragget two tails and Neb four. At a price of three tails both gain. Making his own outfit would take Bragget five verses. Making two heads takes four. Neb's fourteen verses become twelve when he makes six tails. Bragget delivers in verse eleven and Neb in verse twelve. The fair, its rules and the god's many hands are invented.
+
+**Transfer prompt** — A gardener can plant a bed in the time she takes to prune two trees. Her much slower neighbour can plant one in the time he takes to prune five. Who should offer whom three prunings for a planted bed?
+
+**Boundary** — The heads and tails must be interchangeable. If arranging the exchange costs Bragget a whole verse, his gain is gone.
+
+## The Last Hound
+
+[Story](../myths/hound.md) · Cantor's diagonal argument shows that infinite sequences of two choices outnumber the counting numbers. Four hounds cover two forks. A numbered pack can cover every finite beginning, even with infinitely many hounds to spare at each turn. Yet whatever their orders, Ossary can make a route that differs from dog one at turn one, dog two at turn two, and so on. Every possible escort has a particular turn at which it fails her. The cloth, the hunt and the shore are inventions.
+
+**Transfer prompt** — A musician numbers an endless collection of scores for a single drum, each prescribing a beat or a rest every second forever. How could you play a score the collection lacks?
+
+**Boundary** — Each hound must have one fixed route. A dog free to follow a scent can choose as it goes. Mathematics supplies no shore after infinitely many turns.
+
+## The Fourth Boom
+
+[Story](../myths/booms.md) · Queuing theory: near full capacity, random variation in arrivals makes waiting lines explode even when average capacity still exceeds average demand. Sixty lifts an hour exceed fifty-seven baskets an hour, yet trimming spare capacity from twenty-three lifts to three—and then, with two extra baskets an hour, from three to one—lets the line grow until a clump, a squall and a tide can meet. Even so, the booms sometimes hang idle in a lull. Lade, Chine, Naze, and the cliff-booms are invented.
+
+**Transfer prompt** — A hospital keeps nineteen of its twenty beds full on average and wonders why ambulances wait hours in the street even though a bed is empty part of every morning. What is missing?
+
+**Boundary** — The blow-up comes from unevenness in arrivals or service times. When both arrive and finish on a strict, unvarying clock, a server can run near full capacity with almost no line at all.
+
+## The Salt in the Sun
+
+[Story](../myths/slit.md) · Every element gives out, and takes in, its own fixed colours of light. Spread by a prism behind a knife-thin slit, sunlight shows dark lines, and a salted flame shines a yellow bar exactly where one of them lies. Hold that flame in the sunbeam and the line grows darker, because a cooler vapour takes from a hotter light the very colours it would give out. So the sun has around it something that is also in salt. Kirchhoff and Bunsen did this in 1859. Serein, Brack and its people are invented.
+
+**Transfer prompt** — A faint star's light has dark lines exactly where hot iron vapour shines in a laboratory. What can you say about the star without visiting it?
+
+**Boundary** — What the sun and the pan share is sodium, which is one part of salt, and not salt itself. With a finer instrument the yellow bar is two. The strength of a stuff's lines, and which ones show, changes with heat, though their places do not. Never look at the sun through glass.
