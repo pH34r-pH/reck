@@ -35,6 +35,10 @@ RECK builds a coherent narrative approach to learning scientific concepts. The g
 
 Two wider questions remain open and wait behind the narrative work: how practices survive disruption, and how language transmits experience. Their notes and roadmap entries stay in place.
 
+## The reader
+
+The tales can be read as a website, which presents them as the study of a people who were never hidden and never noticed. `python site/build.py` makes it from the files in this repository, and every push to `main` publishes it. A new tale needs two lines in [`site/field.json`](site/field.json): where it was heard, and which stories it is kept with.
+
 ## Finding your way
 
 | Where to go | What's inside |

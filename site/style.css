@@ -1,0 +1,151 @@
+/* Layout: one reading column, with the story's knotted cord hung beside it.
+   Colour is dyed cloth: blue on one side, nearly white on the other. The one bright thing is a salted flame. */
+@font-face { font-family: "Brygada 1918"; src: url(/fonts/brygada.woff2) format("woff2"); font-weight: 400 700; font-style: normal; font-display: swap }
+@font-face { font-family: "Brygada 1918"; src: url(/fonts/brygada-italic.woff2) format("woff2"); font-weight: 400 700; font-style: italic; font-display: swap }
+@font-face { font-family: "Familjen Grotesk"; src: url(/fonts/familjen.woff2) format("woff2"); font-weight: 400 700; font-display: swap }
+
+:root {
+  --cloth: #e9eef5; --fold: #dbe3ee; --ink: #17233f; --faded: #50607f; --dye: #2b4c8c; --flame: #b86e00; --thread: #a9b8d0;
+  --text: "Brygada 1918", "Iowan Old Style", Georgia, serif;
+  --label: "Familjen Grotesk", "Segoe UI", system-ui, sans-serif;
+  --gutter: max(20px, env(safe-area-inset-left, 0px));
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --cloth: #111a30; --fold: #1a2642; --ink: #e3e9f4; --faded: #9dadcb; --dye: #9dbcf5; --flame: #f3b63a; --thread: #41547d; color-scheme: dark }
+}
+:root[data-theme="dark"] { --cloth: #111a30; --fold: #1a2642; --ink: #e3e9f4; --faded: #9dadcb; --dye: #9dbcf5; --flame: #f3b63a; --thread: #41547d; color-scheme: dark }
+
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+html { scroll-padding-top: 2rem; -webkit-text-size-adjust: 100% }
+body { margin: 0; background: var(--cloth); color: var(--ink); font: 400 1.1875rem/1.6 var(--text) }
+a { color: var(--dye); text-decoration-thickness: 1px; text-underline-offset: .18em }
+a:hover { text-decoration-thickness: 2px }
+:focus-visible { outline: 3px solid var(--flame); outline-offset: 3px }
+h1, h2, h3 { font-weight: 600; line-height: 1.15; text-wrap: balance; margin: 0 }
+h1 { font-size: clamp(2.2rem, 6vw, 3.6rem); letter-spacing: -.015em }
+h2 { font-size: 1.6rem }
+h3 { font-size: 1.2rem }
+p, ul, ol, dl { margin: 0 }
+ul, ol { padding: 0; list-style: none }
+dl { display: grid; grid-template-columns: 7.5rem 1fr; gap: .35rem 1rem }
+dt { color: var(--faded); font: 500 .9rem/1.9 var(--label) }
+dd { margin: 0; min-width: 0 }
+summary { cursor: pointer; font: 500 .95rem/1.5 var(--label); color: var(--dye) }
+.skip { position: absolute; left: -999px }
+.skip:focus { left: var(--gutter); top: .5rem; background: var(--fold); padding: .5rem 1rem; z-index: 2 }
+
+.top, main, footer { width: 100%; max-width: 68rem; margin-inline: auto; padding-inline: var(--gutter) }
+.top { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem 1.6rem; padding-block: 1.4rem; font: 500 1rem/1.4 var(--label) }
+.top .name { font: 700 1.35rem/1 var(--text); color: var(--ink); text-decoration: none; margin-right: auto }
+.top nav { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem }
+.top nav a { text-decoration: none; padding-block: .3rem }
+.top nav a:hover, .top nav [aria-current] { text-decoration: underline; text-decoration-thickness: 2px }
+#light { font: inherit; color: var(--faded); background: none; border: 0; padding: .3rem 0; cursor: pointer; min-width: 3rem; text-align: right }
+#light:hover { color: var(--ink) }
+main { padding-block: 2.5rem 5rem; display: grid; gap: 2rem }
+main > * { min-width: 0 }
+main > p, main > section > p, .account, .lead { max-width: 38rem }
+.lead { font-size: 1.35rem; line-height: 1.5 }
+footer { border-top: 1px solid var(--thread); padding-block: 1.5rem 3rem; color: var(--faded); font: 400 1rem/1.5 var(--label) }
+
+/* The cord */
+.cord { display: block; overflow: visible }
+.cord path { fill: none; stroke: var(--dye); stroke-width: 1.6 }
+.cord circle { fill: var(--dye); stroke: var(--dye); stroke-width: 1.4 }
+.cord.open circle { fill: var(--cloth) }
+
+/* Home */
+.home main { gap: 4.5rem }
+.opening { display: grid; gap: 1.6rem; padding-top: 1.5rem }
+.opening h1 { font-size: clamp(2.6rem, 8vw, 5.2rem); line-height: 1.02; max-width: 13ch }
+.wall { display: grid; gap: 1rem }
+.wall .cap { color: var(--faded) }
+.cords { display: grid; grid-template-columns: repeat(auto-fill, minmax(38px, 1fr)); row-gap: 1.6rem; margin-top: .6rem }
+.cords li { border-top: 5px solid var(--ink) }
+.cords a { display: grid; place-items: start center; padding-bottom: .4rem }
+.cords a:hover path, .cords a:focus-visible path { stroke-width: 3 }
+.cords a:hover, .cords a:focus-visible { background: var(--fold) }
+[data-read] .cord path, [data-read] .cord circle { stroke: var(--flame) }
+[data-read] .cord:not(.open) circle { fill: var(--flame) }
+.which { font-size: 1.35rem; min-height: 2.2rem }
+.account { display: grid; gap: 1rem }
+.account h2:not(:first-child) { margin-top: 1.6rem }
+.begin, .runs { display: grid; gap: 1.4rem }
+.picks { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr)); gap: 2rem 3rem }
+.picks li { display: grid; grid-template-columns: 40px 1fr; gap: 1.2rem; align-items: start }
+.picks h3, .runs h3 { font-size: 1.5rem; margin-bottom: .4rem }
+.runs ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 2rem }
+
+/* Lists */
+.find { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; font: 500 1rem/1.4 var(--label) }
+.find input { flex: 1 1 14rem; max-width: 24rem; font: 400 1.05rem/1.4 var(--label); color: var(--ink); background: var(--fold); border: 1px solid var(--thread); border-radius: 3px; padding: .6rem .8rem }
+.group { display: grid; gap: .8rem; padding-top: 1.6rem }
+.group > p { color: var(--faded) }
+.group li { display: grid; grid-template-columns: 26px minmax(0, 1fr) auto; gap: 0 1.2rem; padding-block: 1rem; border-top: 1px solid var(--thread) }
+.group h3, .plain h3 { font-size: 1.3rem }
+.group li p { max-width: 38rem }
+.long { color: var(--faded); font: 400 .95rem/1.7 var(--label); white-space: nowrap; font-variant-numeric: tabular-nums }
+.plain { display: grid; gap: 1.2rem; max-width: 38rem }
+.plain p { color: var(--faded) }
+
+/* A story */
+.tale article { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.4rem; max-width: 38rem; margin-inline: auto; width: 100%; position: relative }
+.tale article header { display: grid; gap: 1rem }
+.in { font: 500 1rem/1.4 var(--label) }
+.heard { color: var(--faded); font-style: italic; font-size: 1.15rem }
+.laid { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.4rem; color: var(--faded); font: 400 .95rem/1.4 var(--label) }
+.laid svg { max-width: 100%; height: auto }
+.story { font-size: 1.25rem; line-height: 1.68; hanging-punctuation: first }
+.story p + p { margin-top: 1.05em }
+.turn { border: 0; height: 1.6em; margin: 1.4em 0; background: radial-gradient(circle, var(--dye) 0 3px, transparent 3.5px) center / 1.8em 100% no-repeat, linear-gradient(var(--thread), var(--thread)) center / 6em 1px no-repeat }
+.follow { display: none }
+.next { display: grid; gap: .2rem; padding: 1.3rem 1.5rem; background: var(--ink); color: var(--cloth); text-decoration: none; font-size: 1.5rem; font-weight: 600; line-height: 1.2; border-radius: 3px }
+.next span { font: 500 1rem/1.4 var(--label); opacity: .75 }
+.next:hover { text-decoration: underline }
+.notes { display: grid; gap: .7rem; font-size: 1.08rem }
+.notes h2 { margin-bottom: .3rem }
+.notes h3 { font: 600 1rem/1.4 var(--label); margin-top: .9rem }
+.notes dl { margin-top: 1rem }
+.jump { display: grid; gap: .3rem }
+.three .story h2 { margin-bottom: 1.1rem }
+.three .story + .story { border-top: 5px solid var(--ink); padding-top: 1.6rem }
+
+@media (min-width: 60rem) {
+  .follow { display: block; position: absolute; inset: 0 auto 0 -7.5rem; width: 48px }
+  .follow svg { position: sticky; top: max(2rem, calc(50vh - 230px)) }
+  .follow-cord path { stroke: var(--thread) }
+  .follow-cord circle { stroke: var(--thread); fill: var(--cloth); transition: fill .4s, stroke .4s }
+  .follow-cord circle.past { stroke: var(--dye); fill: var(--dye) }
+  .follow-cord.open circle.past { fill: var(--cloth) }
+  .follow-cord circle.at { stroke: var(--flame); fill: var(--flame) }
+}
+
+/* Gods, knowledge, study */
+.gods { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr)); gap: 3rem 3.5rem; padding-top: 1rem }
+.gods li { display: grid; gap: .7rem; align-content: start }
+.gods li:target h2 { color: var(--flame) }
+.gods details p { margin-top: .5rem }
+.field { display: grid; gap: .9rem; padding-top: 1.6rem }
+.tally { display: flex; flex-wrap: wrap; gap: 6px }
+.tally i { width: 12px; height: 12px; border-radius: 50%; border: 1.5px solid var(--dye) }
+.tally .k { background: var(--dye) }
+.known { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: 1.4rem 3rem }
+.known .from { font: 400 1rem/1.5 var(--label) }
+.lack { display: grid; gap: .6rem; max-width: 38rem; padding-top: .8rem; color: var(--faded) }
+.rules { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr)); gap: 2rem 3.5rem }
+.rules h3 { font-size: 1.4rem; margin-bottom: .4rem }
+.study section { display: grid; gap: .9rem; max-width: 38rem; padding-top: 1.2rem }
+
+@media (max-width: 34rem) {
+  body { font-size: 1.125rem }
+  .story { font-size: 1.2rem; line-height: 1.62 }
+  .top nav { order: 3; width: 100%; justify-content: space-between; gap: .3rem .6rem; font-size: .95rem }
+  .group li { grid-template-columns: 26px minmax(0, 1fr) }
+  .long { grid-column: 2 }
+  dl { grid-template-columns: 1fr; gap: 0 }
+  dd { margin-bottom: .6rem }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important } }
+@media print { .top, footer, .follow, .done { display: none } body { background: none; color: #000 } }
