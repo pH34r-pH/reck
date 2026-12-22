@@ -1,13 +1,3 @@
-# Kernel: The Best of All Figs
-
-SLUG = fig
-N = 10
-D = .drafts
-C = .drafts/commentary
-
-**Shape:** Boy Meets Girl
-**The last beat is:** a god doing something he has never done. It should not be a calm irony.
-
 Gods: Selektos, who with a silver knife keeps the best and ends the rest, and made the horse. Tamaris, who makes things grow, and loves every seedling and cannot say which is which.
 Certainty: the best should be all there is.
 The fact: forty miles of figs cut from one bough are one tree, with one weakness. One blight has the key to all of them. And his knife improves the blight as well, for each stroke leaves the part of it that can stand the knife.

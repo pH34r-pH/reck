@@ -1,13 +1,3 @@
-# Kernel: The Mended Beam
-
-SLUG = beam
-N = 10
-D = .drafts
-C = .drafts/commentary
-
-**Shape:** Old Testament
-**The last beat is:** a list. It should not be a calm irony.
-
 Gods: Ma'at, goddess of measure, whose balance was split at the river when she killed the fire-god with it, and has been beautifully mended with silver wire. And Dissona, who can always tell that two things cannot both be true and can never tell which is false, and is always asked “Which?” and laughed at.
 Certainty: her balance is true. She has never sent anyone away without an answer.
 The fact: the mended beam has one arm a very little longer. It gives the same wrong answer every time, steadily. Only changing the loads from pan to pan would show it.

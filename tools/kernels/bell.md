@@ -1,13 +1,3 @@
-# Kernel: The Bell at Upper Teth
-
-SLUG = bell
-N = 10
-D = .drafts
-C = .drafts/commentary
-
-**Shape:** Boy Meets Girl
-**The last beat is:** an answer from far off. It should not be a calm irony.
-
 God: Signa, goddess of everything sent. She has lately learned that silence can hide a voice. She has not yet learned the opposite.
 Certainty: a sound means somebody.
 The fact: wind can ring a bell. A ringer who knows you can answer a pattern, and wind cannot, except by luck.

@@ -1,13 +1,3 @@
-# Kernel: The Queen of No
-
-SLUG = bees
-N = 10
-D = .drafts
-C = .drafts/commentary
-
-**Shape:** Boy Meets Girl
-**The last beat is:** a noise of thousands. It should not be a calm irony.
-
 God: Dissona, who always knows that two things cannot both be so, and can never tell which is wrong. She is laughed out of every hall. She wants one creature to hear her out.
 Certainty: that where there are two answers, somebody must be stopped, and that nobody will ever thank her for saying it.
 The science: a swarm without a home hangs in a tree, and its scouts dance for the hollows they have found. With two equally good hollows it would hang there dancing until it died. What saves it is that scouts butt and shush the dancers for the OTHER hollow. Dissent breaks the tie, and the swarm goes whole to one home.

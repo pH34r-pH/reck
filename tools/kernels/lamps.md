@@ -1,13 +1,3 @@
-# Kernel: The Night of No Lamps
-
-SLUG = lamps
-N = 9
-D = .drafts
-C = .drafts/commentary
-
-**Shape:** Man in Hole
-**The last beat is:** a number spoken aloud. It should not be a calm irony.
-
 God: Signa, goddess of everything sent, born of a shout that nobody answered.
 Certainty: whatever is sent, she receives. If she hears nothing, nobody has spoken.
 The fact: silence has two causes. Nobody sent, or it did not arrive. A light that is always there, and is missing, tells you which.

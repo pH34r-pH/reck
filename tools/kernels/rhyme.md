@@ -1,13 +1,3 @@
-# Kernel: Four Words for the Mountain
-
-SLUG = rhyme
-N = 10
-D = .drafts
-C = .drafts/commentary
-
-**Shape:** Creation Story
-**The last beat is:** an inscription. It should not be a calm irony.
-
 God: Forma, who makes things small enough to carry. She has a very little knife, and once stood behind a runner who drowned with his warning half told.
 Certainty: what she leaves out never mattered.
 The fact: ninety villages lie under an ice lake. When the wells turn sweet, climb. But at one village, Skell, the only path up, the east path, is the bed the flood comes down. What is true for eighty-nine kills the ninetieth.

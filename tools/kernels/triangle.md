@@ -1,13 +1,3 @@
-# Kernel: The Great Triangle
-
-SLUG = triangle
-N = 11
-D = .drafts
-C = .drafts/commentary
-
-**Shape:** New Testament
-**The last beat is:** a view. It should not be a calm irony.
-
 God: Ma'at, goddess of measure. Her balance was mended crooked, and she gave false judgments by it for years, and cut off honest hands. She has gone back name by name through the whole roll. She trusts no instrument now, and herself least.
 Certainty that was: her measure is true. Certainty now: any difference she finds is her own fault.
 The science: on a flat world the three corners of a triangle make exactly two square corners. Measure one large enough, mountain to mountain, and they come to slightly MORE. The larger the triangle, the greater the excess. The error is not in the instrument. The world is round, and its size can be got from the excess without ever leaving the ground.

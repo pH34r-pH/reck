@@ -1,13 +1,3 @@
-# Kernel: The Empty Mill
-
-SLUG = mill
-N = 10
-D = .drafts
-C = .drafts/commentary
-
-**Shape:** Which Way Is Up
-**The last beat is:** a law or custom that is kept to this day. It should not be a calm irony.
-
 God: Praxis, the straining of all things toward the better. He has a golden mouth now. He sings the first half of a song, the call, and waits, because he once spoiled the only free answer he was ever given.
 Certainty: wherever a thing is striving, that is he.
 The fact: a mechanism can strive with nobody in it, and nobody in it can be commanded, blamed or comforted.

@@ -1,13 +1,3 @@
-# Kernel: The Longest Road
-
-SLUG = road
-N = 9
-D = .drafts
-C = .drafts/commentary
-
-**Shape:** Boy Meets Girl
-**The last beat is:** a gesture. It should not be a calm irony.
-
 God: Praxis, the straining of all things toward the better, lord of builders. This is early. He has no mouth, and speaks only through people who build, and then his voice is an order.
 Certainty: what is measured can be made the most of. There is always a best way and he will find it.
 The fact: he is offered a silver ring for every league of road. The leagues are honestly measured with a knotted cord. The most leagues is not the best road.

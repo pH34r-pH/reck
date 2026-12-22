@@ -74,11 +74,11 @@
 
 ## The Guest at Low Ansel
 
-[Story](../myths/guest.md) · Binary search, or bisection: test the middle of a line, discard the half that cannot hold the fault, and repeat. Five hundred tiles need at most nine tests, because nine halvings distinguish 512 cases. Praxis does it with marbles, then does it again on an evening that went wrong. Tree roots really do enter pipes through small cracks. The gods, the song, the marbles and the sudden walnuts are invented.
+[Story](../myths/guest.md) · To find one break in a long line, test the middle, discard the half that is proved good, and repeat. Nine halvings tell 512 places apart, so five hundred tiles need nine at most. Praxis drops a marble at the middle lid. If it rings in the bowl, everything below is sound. Roots do enter clay pipes at the joints, and raising a cow's hindquarters does give room to turn a calf. The gods, the marbles and the song are invented.
 
-**Transfer prompt** — A program worked a thousand versions ago and fails today. How many versions must you try to find the one that broke it?
+**Transfer prompt** — A baker changed her recipe slightly each day for two hundred days and kept every version. The first is sweet and the last bitter. How few must she bake to find the day it turned?
 
-**Boundary** — Halving needs an order, a test that gives a true answer, and one break that spoils everything after it. With several breaks it finds only one, and a fault that comes and goes can send you to the wrong half. A quarrel is not really a line of tiles, and may have no single cause.
+**Boundary** — Halving needs an ordered line, a test that can be trusted, and one break. With several breaks, this test finds only the lowest, and must be run again after each repair. A song is not a line with one fault in it.
 
 ## One Supper at Quay
 
@@ -106,11 +106,11 @@
 
 ## The House of Every Word
 
-[Story](../myths/shelf.md) · Agreement is strong evidence only when the sources are independent. Forty copies of one manuscript are one witness, and shared errors are how textual scholars detect common descent. The tale puts the outcomes in a separate book, where they contradict the majority. Willow bark can lower fever, and salicylate overdose can cause ringing ears, fast breathing and bleeding. Grey fever, the doses, the timings and the records are invented.
+[Story](../myths/shelf.md) · Agreement counts as evidence only when the witnesses are independent. Scholars of old texts use a shared slip, here the crooked line, to show that copies have one ancestor, so forty copies are one voice. The other half is linkage: a treatment record tells you little until it is joined to a record of outcomes. Willow bark contains salicin, a relative of aspirin. Ringing ears and fast breathing are real signs of salicylate poisoning. The fever, the doses, the numbers and the archive are invented.
 
-**Transfer prompt** — Thirty websites give the same population for a town. What would you check before counting them as thirty confirmations, and what record could show the figure is wrong?
+**Transfer prompt** — Twelve websites give the same height for a waterfall. What would you check before believing it twelve times over, and what else would you want to see?
 
-**Boundary** — Shared descent weakens agreement but does not make it false, and independent sources can share a bias. Burials and thank-offerings are weak evidence too: many outcomes go unrecorded, and some patients recover untreated. Matching doses to outcomes suggests an answer, and a fair comparison of similar patients tests it. Willow bark does not cure infection.
+**Boundary** — Copies are not always wrong, and shared error is only a clue to shared descent. Two winters in one village are weak proof, since the fever itself may have changed. Real willow bark is much weaker than the tale's, and one fistful would be unlikely to kill.
 
 ## The Bowl of Broth
 
@@ -194,8 +194,24 @@
 
 ## The Face in the Copper Roof
 
-[Story](../myths/lightning.md) · A charged cloud draws opposite charge to the surface of the metal below it. Nearness strengthens the pull until the air breaks down. Volta's own approach makes the face, and spending herself on the hills dims it. Her hand descends in steps and another rises from the ridge, as leaders and upward streamers do. The stroke largely spends both. The goddess, temple and feeling are invented.
+[Story](../myths/lightning.md) · A charged cloud draws the opposite charge toward it through metal and earth below. The closer the cloud, the stronger the gathering and the pull, until the air breaks down. A faltering leader comes down, a streamer rises, and the stroke largely cancels both. The face is that gathered charge, so it copies her steps. It fades when she spends herself on lightning inside her own cloud. The ticking bells and lifted hair are real signs of strong fields. The face, the speech, the prayer and the wedding are invented.
 
-**Transfer prompt** — A rubbed balloon sticks to a wall that has no charge of its own. What did the balloon do to the wall, and what happens to the pull as the balloon is moved away?
+**Transfer prompt** — A rubbed balloon pulls at a wall that carries no charge of its own. What has the balloon met there, and why does the pull grow as it nears?
 
-**Boundary** — The induced charge is not a second being and wants nothing. Real storms carry charge of both signs, make many strokes, and are not emptied by one. A roof does not summon a storm from miles away, and people outdoors under one are in danger.
+**Boundary** — A real cloud holds both kinds of charge, does not steer, and is rarely emptied by one stroke. A flat roof would seldom glow. Nothing in the metal wants anything. Never stand outside to look.
+
+## The Four Keys of Ananke
+
+[Story](../myths/locks.md) · In a deadlock, each party holds something the next one needs and waits for something held by another. Here each key has one keeper, nobody can take it away, and the waits form a circle. The rain gives all four cities a reason to ask at once. Bess's son breaks the circle by sending Bell its key before Rag Fair gets its own. The cities, the rope carts and Ananke's private key are invented.
+
+**Transfer prompt** — Four cooks each have one pan on a burner and need a second burner before they'll take the first pan off. All four burners are occupied. What could one cook do to let supper go ahead?
+
+**Boundary** — The great key gives Bess another way out. A real resource may have no substitute, and giving it up halfway through a job may spoil the work.
+
+## The Children of the Crucible
+
+[Story](../myths/crucible.md) · Fire rearranges what atoms are joined to and never alters the atoms. Heated lead really does turn yellow or red, and hot carbon really does bring the metal back. Changing lead to gold means knocking three protons out of its nucleus. Accelerators have done it, in tiny amounts and at absurd cost. The cupboard compresses real experiments, in which radioactive minerals made screens sparkle and rare particles bounced back from metal leaf. The goddess, the fair, the ring's builders and the glint seen through a lens are invented.
+
+**Transfer prompt** — A recycler says a hot enough furnace will destroy the mercury in old lamps. What can the furnace change, and where will the mercury be afterwards?
+
+**Boundary** — In ordinary fire the elements stay put, but the weight in the pan need not. Lead gains weight as it yellows, because it takes in oxygen, and only returns to its first weight when none is lost. Some nuclei also change unprompted, as those in the spitting stone do.

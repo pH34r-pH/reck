@@ -1,13 +1,3 @@
-# Kernel: The Bowl of Broth
-
-SLUG = broth
-N = 10
-D = .drafts
-C = .drafts/commentary
-
-**Shape:** Old Testament
-**The last beat is:** a small domestic act. It should not be a calm irony.
-
 God: Therma, who was the fire at the back of the first cave. She wears a thread of quicksilver in a glass, which climbs when she is generous.
 Certainty: what she gives is felt, at once. She has been thanked faster than any god.
 The fact: ice at the point of melting swallows enormous warmth and gets no warmer until the last of it is water. Then all the rest of the warmth shows at once.

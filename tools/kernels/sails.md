@@ -1,13 +1,3 @@
-# Kernel: The Sails That Came Home
-
-SLUG = sails
-N = 10
-D = .drafts
-C = .drafts/commentary
-
-**Shape:** Man in Hole
-**The last beat is:** ships on the horizon. It should not be a calm irony.
-
 God: Sophia, who from any scrap in front of her knows the whole of the rest.
 Certainty: what is before her is enough. She has never needed to go and look.
 The fact: she is shown only the sails that came home. They are torn along the edges and never in the middle, so she has the edges doubled. The ones hit in the middle are at the bottom of the strait. The clean place is the deadly one.

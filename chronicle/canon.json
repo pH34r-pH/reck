@@ -1,0 +1,724 @@
+{
+ "gods": {
+  "Praxis": {
+   "is": "the straining of all things toward the better, lord of builders",
+   "pronoun": "he",
+   "certain": "there is always a best way, and he will find it",
+   "wants": "to call and be freely answered",
+   "carries": "a golden mouth, Wenna Tull's apron",
+   "now": "Turning the wheel at Low Ansel. If he stops, the valley starves. He has been freely answered, by a friend, and laughed."
+  },
+  "Signa": {
+   "is": "goddess of everything sent",
+   "pronoun": "she",
+   "certain": "whatever is sent, she receives",
+   "wants": "that nobody shall ever again call out and not be heard",
+   "carries": "conches and a hollow key in her hair, two baskets",
+   "now": "Her voice has been two notes since Thole. Concord has the basket of messages that never arrived."
+  },
+  "The God Between": {
+   "is": "finder of the middle of every span, small in body",
+   "pronoun": "he",
+   "certain": "every two things have a middle",
+   "wants": "a morning at home under his pear tree",
+   "carries": "a handkerchief he folds in half",
+   "now": "Retired in a turret over a pear tree. Rides a bull. Visits. Does not find middles any more."
+  },
+  "Phlogiston": {
+   "is": "the fire within all things",
+   "pronoun": "he",
+   "certain": "when a thing burns he goes out of it, and what is left is less",
+   "wants": "to be told goodbye",
+   "carries": "",
+   "now": "Dead in the river Hathe."
+  },
+  "Ma'at": {
+   "is": "goddess of measure",
+   "pronoun": "she",
+   "certain": "a true measure can be had, and an answer given",
+   "wants": "to send nobody away without an answer",
+   "carries": "arms burned to the shoulder",
+   "now": "The mended beam is never hung again. She knows the world is round, and is redrawing every map."
+  },
+  "Dissona": {
+   "is": "goddess of contradiction, who knows two things cannot both be so and never which is wrong",
+   "pronoun": "she",
+   "certain": "where there are two answers, somebody must be told no",
+   "wants": "one creature to hear her to the end of a sentence",
+   "carries": "a coat of living bees",
+   "now": "In the east hollow, inside the Swarm, still talking."
+  },
+  "The Swarm": {
+   "is": "a brown god of forty million bees, as long as a valley",
+   "pronoun": "it",
+   "certain": "the many are one",
+   "wants": "a home before the frost",
+   "carries": "Dissona",
+   "now": "Housed. The west hollow was as good, and stands empty."
+  },
+  "Kyber": {
+   "is": "he who sets straight whatever strays, and stands behind every helmsman",
+   "pronoun": "he",
+   "certain": "whatever strays, he can set right at once",
+   "wants": "to sleep, and dream again of a field with a thorn tree",
+   "carries": "his own wrists",
+   "now": "Will not sleep again. He ploughed up the field of his dream himself. He gives one push, and waits."
+  },
+  "Forma": {
+   "is": "she who makes things small enough to carry",
+   "pronoun": "she",
+   "certain": "what she leaves out never mattered",
+   "wants": "that no warning be longer than the breath that carries it",
+   "carries": "a very little knife, an apron of parings with Skell's two in it",
+   "now": "Sews every cure to its dead. Her mountain still says Ninety climbed."
+  },
+  "Mnemos": {
+   "is": "keeper of everything ever written, except one laugh",
+   "pronoun": "he",
+   "certain": "what is kept is not lost",
+   "wants": "never again to have thrown out what somebody comes to ask for",
+   "carries": "the whole House of Every Word, and a very large dog",
+   "now": "Has taken down the wall between the cures and the dead."
+  },
+  "Therma": {
+   "is": "heat, the warmth at the back of the first cave",
+   "pronoun": "she",
+   "certain": "what she gives is felt",
+   "wants": "to feel them feel it",
+   "carries": "an old wooden bowl cut CVSTODI NOS, a broken glass",
+   "now": "No taller than a woman. Out of her cave, and touching things again."
+  },
+  "Oum": {
+   "is": "a river-god, and what dissolves in him",
+   "pronoun": "he",
+   "certain": "everything comes down to the sea",
+   "wants": "to say his name to the sea and have it said back",
+   "carries": "a grain of rice for each of the dead, and the green of the rose",
+   "now": "Walking with Therma. His sea was the one she boiled."
+  },
+  "Nexus": {
+   "is": "keeper of the long table of the sea, who holds a thread from every living thing to every other",
+   "pronoun": "she",
+   "certain": "a thread's weight is its worth",
+   "wants": "that nobody get up from table hungry",
+   "carries": "the threads of Amon Bay, in a thousand hands less a hundred and six",
+   "now": "At her table, which is full. Still arguing with Praxis about the otter."
+  },
+  "Tyche": {
+   "is": "the one thing in creation that nothing has decided",
+   "pronoun": "she",
+   "certain": "nobody can know what is coming, and she least of all",
+   "wants": "to go on being a surprise, to herself first",
+   "carries": "a cloak of fruit",
+   "now": "Still drawing. Has never chosen. The Fates keep a chair for her."
+  },
+  "Selektos": {
+   "is": "he who keeps the best and ends the rest",
+   "pronoun": "he",
+   "certain": "the best should be all there is",
+   "wants": "the one after which nobody would need another",
+   "carries": "nothing now",
+   "now": "On the Sour Coast, tasting whatever comes. His silver knife is in the headland."
+  },
+  "Tamaris": {
+   "is": "she who makes things grow, and cannot say which is which",
+   "pronoun": "she",
+   "certain": "every seedling is a good one",
+   "wants": "one more summer for them",
+   "carries": "seedlings",
+   "now": "On the Sour Coast, with three hundred trees, no two alike."
+  },
+  "Sophia": {
+   "is": "she who from any scrap knows the whole",
+   "pronoun": "she",
+   "certain": "what is before her is enough",
+   "wants": "to bring them home",
+   "carries": "",
+   "now": "Out of her temple at Aster, whose roof is gone. She goes and looks."
+  },
+  "Concord": {
+   "is": "god of agreement, whose flesh is any two who mean the same thing",
+   "pronoun": "he",
+   "certain": "he can make any two as sure of each other as a man is of his own hand",
+   "wants": "the two hills to close in him like a pair of hands",
+   "carries": "Signa's basket of messages that never arrived",
+   "now": "Bent by it. On his icons the two brass hands do not quite meet."
+  },
+  "Volta": {
+   "is": "goddess of the charge in storms",
+   "pronoun": "she",
+   "certain": "the world runs from her or falls down",
+   "wants": "somebody to stay outside",
+   "carries": "",
+   "now": "Spent over Mount Zoravan. Nobody hides from the sky there now."
+  },
+  "Orbis": {
+   "is": "bearer of ten crystal heavens",
+   "pronoun": "he",
+   "certain": "if he lets go, it all comes down",
+   "wants": "to see the stars",
+   "carries": "",
+   "now": "Gone into the stars."
+  },
+  "Ananke": {
+   "is": "she who closes roads",
+   "pronoun": "she",
+   "certain": "what she has shut stays shut",
+   "wants": "to be thanked once by somebody on the other side of a door",
+   "carries": "nothing now",
+   "now": "Can no longer open any door. Knocks, and is let in at Rag Fair on the night of the dumplings."
+  },
+  "Kinetos": {
+   "is": "god of everything that moves, who throws the stars and the ferries by one rule",
+   "pronoun": "he",
+   "certain": "one rule moves everything there is",
+   "wants": "to be right about the last small wandering star",
+   "carries": "a tide-table",
+   "now": "Not yet told."
+  },
+  "Chrysopoe": {
+   "is": "goddess of the crucible, who swore that lead could be made gold",
+   "pronoun": "she",
+   "certain": "anything can be made into anything",
+   "wants": "one true grain of gold that was lead",
+   "carries": "a grain of gold too small to see, and a drop of glass",
+   "now": "No bigger than a woman, and proud of her children."
+  }
+ },
+ "tales": [
+  {
+   "slug": "fire",
+   "title": "The Death of the Fire Within",
+   "gods": [
+    "Phlogiston",
+    "Ma'at"
+   ],
+   "after": [],
+   "shape": "Old Testament",
+   "end": "a sound",
+   "facts": [
+    "Phlogiston died in the river Hathe, by Ma'at's hand, with half her broken beam.",
+    "Ma'at's arms are burned to the shoulder.",
+    "The House of Weights has a leaking roof, and Teshet's little bell hangs in its rafters."
+   ]
+  },
+  {
+   "slug": "span",
+   "title": "The Last Petition of the God Between",
+   "gods": [
+    "The God Between"
+   ],
+   "after": [],
+   "shape": "Creation Story",
+   "end": "a quiet image",
+   "facts": [
+    "The God Between gave the cord to everyone. He is loved, and no longer called.",
+    "He lives in a turret over a pear tree."
+   ]
+  },
+  {
+   "slug": "road",
+   "title": "The Longest Road",
+   "gods": [
+    "Praxis"
+   ],
+   "after": [],
+   "shape": "Boy Meets Girl",
+   "end": "a gesture",
+   "facts": [
+    "The Longest Road runs fourteen hundred leagues from Harrow and goes nowhere. Silver rings still hang on its posts.",
+    "Osk the goatherd answered Praxis freely, about centipedes, until Praxis ordered him to."
+   ]
+  },
+  {
+   "slug": "ship",
+   "title": "The Swiftest Ship",
+   "gods": [
+    "Praxis"
+   ],
+   "after": [
+    "road"
+   ],
+   "shape": "Which Way Is Up",
+   "end": "a spoken line",
+   "facts": [
+    "Ilvane and her crew of thirty are on the amber coast with the ship. Corro was thrown in the harbour at Sarn."
+   ]
+  },
+  {
+   "slug": "lamps",
+   "title": "The Night of No Lamps",
+   "gods": [
+    "Signa"
+   ],
+   "after": [],
+   "shape": "Man in Hole",
+   "end": "a number spoken aloud",
+   "facts": [
+    "Signa's voice split on that night and is two notes.",
+    "There is a horn on Widow's Rock, off Thole. If the Rock cannot be seen, every pilot goes out.",
+    "The shout she was born of was a man calling “One! One here! Count me!”"
+   ]
+  },
+  {
+   "slug": "bell",
+   "title": "The Bell at Upper Teth",
+   "gods": [
+    "Signa"
+   ],
+   "after": [
+    "lamps"
+   ],
+   "shape": "Boy Meets Girl",
+   "end": "an answer from far off",
+   "facts": [
+    "Upper Teth is roofless and empty. Its people went down the far side, and nobody has said why.",
+    "Signa wears one of its hollow keys in her hair."
+   ]
+  },
+  {
+   "slug": "hunger",
+   "title": "The Kingdom Without Hunger",
+   "gods": [
+    "Praxis",
+    "Signa"
+   ],
+   "after": [
+    "road",
+    "ship",
+    "bell"
+   ],
+   "shape": "Old Testament",
+   "end": "a public scene, loud",
+   "facts": [
+    "Praxis has a golden mouth. There is no order in the gold.",
+    "He had a free answer from the whole people and commanded it, and lost it."
+   ]
+  },
+  {
+   "slug": "smallest",
+   "title": "The Smallest Guest",
+   "gods": [
+    "Nexus",
+    "Praxis"
+   ],
+   "after": [
+    "hunger"
+   ],
+   "shape": "New Testament",
+   "end": "a feast",
+   "facts": [
+    "Nexus lost a hundred and six of her thousand hands bringing back the otters of Amon Bay.",
+    "She and Praxis still argue about the cut. He took off his shoes at her door."
+   ]
+  },
+  {
+   "slug": "mill",
+   "title": "The Empty Mill",
+   "gods": [
+    "Praxis"
+   ],
+   "after": [
+    "hunger",
+    "smallest"
+   ],
+   "shape": "Which Way Is Up",
+   "end": "a law or custom that is kept to this day",
+   "facts": [
+    "Praxis turns the wheel of Wenna Tull's mill at Low Ansel with his shoulder. If he stops, they starve.",
+    "At seven each child of Low Ansel listens at the wall for one voice or two, and must not say which."
+   ]
+  },
+  {
+   "slug": "guest",
+   "title": "The Guest at Low Ansel",
+   "gods": [
+    "Praxis",
+    "The God Between"
+   ],
+   "after": [
+    "mill",
+    "span"
+   ],
+   "shape": "Boy Meets Girl",
+   "end": "laughter",
+   "facts": [
+    "The God Between sang Praxis the second half, wrong, and in the end Praxis sang his own half crooked and let it be wrong.",
+    "The prayer gutter of Low Ansel goes round a wild pear on bent tiles, and every marble hiccups there.",
+    "Children listening at the mill wall in April come away laughing."
+   ]
+  },
+  {
+   "slug": "river",
+   "title": "One Supper at Quay",
+   "gods": [
+    "Kyber",
+    "Signa"
+   ],
+   "after": [
+    "lamps"
+   ],
+   "shape": "From Bad to Worse",
+   "end": "a prayer",
+   "facts": [
+    "Kyber ploughed up the field of his dream himself. The thorn tree is gone and the hare ran free.",
+    "Quay was drowned in grain. The baker lived."
+   ]
+  },
+  {
+   "slug": "needle",
+   "title": "The Still Needle",
+   "gods": [
+    "Kyber"
+   ],
+   "after": [
+    "river"
+   ],
+   "shape": "Man in Hole",
+   "end": "an action that goes on",
+   "facts": [
+    "The Straits of Orm were straight once, and wander now.",
+    "Kyber learned to give one push and wait. He will not sleep again."
+   ]
+  },
+  {
+   "slug": "rhyme",
+   "title": "Four Words for the Mountain",
+   "gods": [
+    "Forma"
+   ],
+   "after": [],
+   "shape": "Creation Story",
+   "end": "an inscription",
+   "facts": [
+    "Skell was drowned on its east path, twice. The mountain says Ninety climbed.",
+    "Forma keeps the two parings about Skell in her apron.",
+    "Hanne is dead."
+   ]
+  },
+  {
+   "slug": "shelf",
+   "title": "The House of Every Word",
+   "gods": [
+    "Mnemos",
+    "Forma"
+   ],
+   "after": [
+    "rhyme"
+   ],
+   "shape": "From Bad to Worse",
+   "end": "an entry in a book",
+   "facts": [
+    "Aud the well-digger's son Jory is dead, of a fistful of bark.",
+    "Skell, settled again, buried thirty-one by the fistful.",
+    "Every cure in the House now leaves with its dead sewn to the back of it. Forma does the sewing.",
+    "Mnemos has a grey dog as big as a hay cart."
+   ]
+  },
+  {
+   "slug": "broth",
+   "title": "The Bowl of Broth",
+   "gods": [
+    "Therma"
+   ],
+   "after": [],
+   "shape": "Old Testament",
+   "end": "a small domestic act",
+   "facts": [
+    "Therma boiled the White Sea and killed the forty towns that prayed to her.",
+    "Eleven southern kingdoms were left in the dark first cave when she took its fire."
+   ]
+  },
+  {
+   "slug": "roses",
+   "title": "The Goddess in the Still",
+   "gods": [
+    "Therma",
+    "Oum"
+   ],
+   "after": [
+    "broth"
+   ],
+   "shape": "Man in Hole",
+   "end": "a scent",
+   "facts": [
+    "Therma and the river Oum drew the scent from the roses together. He kept the green part.",
+    "Therma has left her cave of ice."
+   ]
+  },
+  {
+   "slug": "beam",
+   "title": "The Mended Beam",
+   "gods": [
+    "Ma'at",
+    "Dissona"
+   ],
+   "after": [
+    "fire"
+   ],
+   "shape": "Old Testament",
+   "end": "a list",
+   "facts": [
+    "Ma'at judged for years by a beam with one long arm. It is never hung again.",
+    "Hadru of the saffron country lost his pouring hand for nothing. The saffron country is under water."
+   ]
+  },
+  {
+   "slug": "bees",
+   "title": "The Queen of No",
+   "gods": [
+    "Dissona",
+    "The Swarm"
+   ],
+   "after": [
+    "beam"
+   ],
+   "shape": "Boy Meets Girl",
+   "end": "a noise of thousands",
+   "facts": [
+    "The Swarm lives in the east hollow with Dissona. The west hollow was equally good."
+   ]
+  },
+  {
+   "slug": "triangle",
+   "title": "The Great Triangle",
+   "gods": [
+    "Ma'at"
+   ],
+   "after": [
+    "beam"
+   ],
+   "shape": "New Testament",
+   "end": "a view",
+   "facts": [
+    "The world is known to be round. Every earlier map of Ma'at's is wrong.",
+    "Phoenixes nest in the three lamps of Dorn."
+   ]
+  },
+  {
+   "slug": "hour",
+   "title": "The Hour of the Two Armies",
+   "gods": [
+    "Concord",
+    "Signa"
+   ],
+   "after": [
+    "bell"
+   ],
+   "shape": "Man in Hole",
+   "end": "dawn",
+   "facts": [
+    "Concord carries the basket of messages that never arrived.",
+    "Every pair of brass hands since then is cast with a gap."
+   ]
+  },
+  {
+   "slug": "orchards",
+   "title": "The Three Orchards",
+   "gods": [
+    "Tyche"
+   ],
+   "after": [],
+   "shape": "Which Way Is Up",
+   "end": "a question left open",
+   "facts": [
+    "The barn at Amberley has no roof, and the Fates' fourth chair stands between three equal heaps.",
+    "Tyche has never chosen."
+   ]
+  },
+  {
+   "slug": "spheres",
+   "title": "The Bearer of Heaven",
+   "gods": [
+    "Orbis",
+    "Ananke"
+   ],
+   "after": [],
+   "shape": "Cinderella",
+   "end": "a sight",
+   "facts": [
+    "Orbis is dead. There are no crystal heavens, and nothing ever held the stars.",
+    "Ananke offered to shut the road the heavens would fall by, and could not find one."
+   ]
+  },
+  {
+   "slug": "fig",
+   "title": "The Best of All Figs",
+   "gods": [
+    "Selektos",
+    "Tamaris"
+   ],
+   "after": [],
+   "shape": "Boy Meets Girl",
+   "end": "a god doing something he has never done",
+   "facts": [
+    "Selektos left his silver knife in the headland of the Hither Coast. The perfect fig is gone for good."
+   ]
+  },
+  {
+   "slug": "sails",
+   "title": "The Sails That Came Home",
+   "gods": [
+    "Sophia"
+   ],
+   "after": [],
+   "shape": "Man in Hole",
+   "end": "ships on the horizon",
+   "facts": [
+    "Two thousand ships of Aster lie off the Tern Rock.",
+    "Sophia left her temple for the first time to look."
+   ]
+  },
+  {
+   "slug": "lightning",
+   "title": "The Face in the Copper Roof",
+   "gods": [
+    "Volta"
+   ],
+   "after": [],
+   "shape": "Cinderella",
+   "end": "light",
+   "facts": [
+    "Volta was spent over Mount Zoravan, in the crossing. In Arakh people come out of doors when the mist rises."
+   ]
+  },
+  {
+   "slug": "locks",
+   "title": "The Four Keys of Ananke",
+   "gods": [
+    "Ananke"
+   ],
+   "after": [
+    "spheres"
+   ],
+   "shape": "Boy Meets Girl",
+   "end": "a door",
+   "facts": [
+    "Ananke gave up the one key that opened every lock of hers. It was melted into the bell of the four cities.",
+    "Rag Fair, Blue Hill, Salt and Bell each keep their own key now, and share a common.",
+    "She must stand on the step and knock like anybody, and is thanked at Bess's table once a year."
+   ]
+  },
+  {
+   "slug": "crucible",
+   "title": "The Children of the Crucible",
+   "gods": [
+    "Chrysopoe"
+   ],
+   "after": [],
+   "shape": "Cinderella",
+   "end": "a thing weighed in the hand",
+   "facts": [
+    "Lead has been made gold, one grain, in a ring seven miles round. It cost two duchies and a kingdom. Nobody prays for gold now.",
+    "The names of the accidents, bark and looking and purple and white cups, are chalked on the sky."
+   ]
+  },
+  {
+   "slug": "narrow",
+   "title": "The Narrow Kingdom",
+   "gods": [
+    "Kinetos"
+   ],
+   "after": [
+    "spheres"
+   ],
+   "shape": "Man in Hole",
+   "end": "a ferry coming in",
+   "facts": [],
+   "planned": true
+  }
+ ],
+ "names": {
+  "places": [
+   "Hathe",
+   "Harrow",
+   "Sarn",
+   "Thole",
+   "Skerne",
+   "Widow's Rock",
+   "Lower Teth",
+   "Upper Teth",
+   "Farrow",
+   "Amon Bay",
+   "Low Ansel",
+   "Quay",
+   "Middle",
+   "Weir",
+   "High Farm",
+   "Orm",
+   "Sool",
+   "Hallow",
+   "Skell",
+   "Orrin",
+   "Vell",
+   "Oum",
+   "White Sea",
+   "Qesh",
+   "Tal",
+   "Dorn",
+   "Issa",
+   "Amberley",
+   "Aster",
+   "Tern Rock",
+   "Hither Coast",
+   "Sour Coast",
+   "Dun",
+   "Senn",
+   "Mount Zoravan",
+   "Arakh",
+   "Karahunt",
+   "Rag Fair",
+   "Blue Hill",
+   "Salt",
+   "Bell",
+   "Tamsel"
+  ],
+  "people": [
+   "Teshet",
+   "Osk",
+   "Ilvane",
+   "Corro",
+   "Vecca",
+   "Ebba",
+   "Pask",
+   "Marit",
+   "Oda",
+   "Wenna Tull",
+   "Nuccia",
+   "Hanne",
+   "Albrec",
+   "Aud",
+   "Hadru",
+   "Hask",
+   "Pell",
+   "Jory",
+   "Tecla",
+   "Jessamy Rudd",
+   "Lobb",
+   "Crake",
+   "Daw",
+   "Zerrick",
+   "Nerses",
+   "Bess",
+   "Moss",
+   "Linn",
+   "Kit",
+   "Pim",
+   "Bellamy Stoop",
+   "Gammer Thrupp"
+  ]
+ },
+ "open": [
+  "Who will get Praxis out from under the wheel, and who will turn it then?",
+  "What became of the eleven kingdoms in the cave?",
+  "Is it one voice in the mill, or two?",
+  "What does Tyche feel, looking down into the barn?",
+  "Did the ship sing?"
+ ],
+ "rules": [
+  "Before Hunger, Praxis speaks only through people who build, and his voice in them is an order. There is no order in the gold.",
+  "A fulfilled god's office stays closed.",
+  "A dead god stays dead unless a tale earns a rebirth.",
+  "Any person or place not listed here is new, and must not take a listed name."
+ ]
+}

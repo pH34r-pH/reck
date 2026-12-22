@@ -1,13 +1,3 @@
-# Kernel: The Still Needle
-
-SLUG = needle
-N = 11
-D = .drafts
-C = .drafts/commentary
-
-**Shape:** Man in Hole
-**The last beat is:** an action that goes on. It should not be a calm irony.
-
 God: Kyber, who sets straight whatever strays, and stands behind every helmsman on earth. He may sleep only when the needle is still. Once, when the sea was new, it was still for an hour, and he dreamed of a field with a thorn tree in it. He wants to go back.
 Certainty: whatever strays, he can set right, at once.
 The fact: a great ship answers late. If you push again before the first push has told, each swing is wider than the last.

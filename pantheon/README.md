@@ -38,19 +38,21 @@ A god is a concept perfected and given a body by the belief of multitudes. Each 
 | Volta | The charge in storms | The world runs from her or falls down. Something rose to meet her. |
 | Concord | Agreement | Makes two of one mind. Over a dangerous road he can only make them nearly sure. |
 | The Swarm | Collective choice | Many small voices, one body. Two equal goods can stop it dead. |
+| Chrysopoe | The crucible, and all that came of it by accident | Swore that lead could be gold, and was right, at a ruinous price. |
 | Oum | A river, and what dissolves in it | Carries away the dead and keeps what the rose loses. |
 
 ## Recurring desires and finite offices
 
 | Being | What they seek | What becomes of the desire |
 | --- | --- | --- |
-| Praxis | To call and be freely answered | He could command every sign of it. Answered at last when he sang it wrong. |
+| Praxis | To call and be freely answered | He could command every sign of it. Answered at last by a friend, when he sang it crooked. |
 | Signa | That nobody shall call out and not be heard | Silence can hide a voice, and a sound can have nobody behind it. |
 | Therma | To feel them feel it | Melting hid her gift and she gave too much. She learned to lift with another's hands. |
-| Mnemos | To spare the living a second loss | Everything was kept and nothing was joined. Now each cure lies open against its dead. |
+| Mnemos | To spare the living a second loss | Everything was kept and nothing was joined. Now each cure goes out with its dead sewn to it. |
 | Forma | A warning small enough to reach every village | The omitted exception may be the reason a village needed it. |
 | Kyber | A perfectly still needle, so that he may sleep | Correcting a delayed reading keeps the needle moving. He learned to give one push and wait, and will not sleep again. |
 | Tyche | To be the one thing nothing has decided | In the long run her draws keep a rule, and only choosing would break it. |
+| Ananke | To be thanked once from the other side of a door | Her locks were perfect and starved four cities. She gave up the key to everything. |
 | Ma'at | Never to send anyone away without an answer | Her balance lied steadily. Later she trusted the error, and it was the shape of the world. |
 | Dissona | One person who will hear her out | The Swarm said “Go on.” |
 | The God Between | One morning away from the gates | His gift reaches the last gate ahead of him. Retired in fulfillment. |

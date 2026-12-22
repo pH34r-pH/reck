@@ -1,13 +1,3 @@
-# Kernel: The Last Petition of the God Between
-
-SLUG = span
-N = 10
-D = .drafts
-C = .drafts/commentary
-
-**Shape:** Creation Story
-**The last beat is:** a quiet image. It should not be a calm irony.
-
 God: the God Between, small in body, immense in office, who finds the exact middle of every span, for every gate and bridge on earth.
 Certainty: every two things have a middle, and it is his to give.
 The science: a cord longer than half the span, swung from each post, makes two arcs that cross on both sides. The line through the crossings finds the exact middle, for anyone, forever.

@@ -1,13 +1,3 @@
-# Kernel: The Goddess in the Still
-
-SLUG = roses
-N = 11
-D = .drafts
-C = .drafts/commentary
-
-**Shape:** Man in Hole
-**The last beat is:** a scent. It should not be a calm irony.
-
 God: Therma, heat. Once, pouring out all the warmth she had, she scalded a frozen sea and the forty towns that had prayed to her. She has kept since then to cold places, with an old wooden bowl in her lap, and will not warm so much as a pair of hands.
 Certainty, now a bitter one: whatever she touches she ruins.
 The science: the oil in a rose will not rise except at a heat that would spoil it. But send steam through the petals and the two rise together, at a gentler heat than either would need alone. Afterward the oil floats on the water, whole. A part of the scent stays in the water.

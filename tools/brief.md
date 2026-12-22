@@ -1,6 +1,6 @@
 # Brief for one storyteller
 
-You are writing one myth. Other writers are writing the others, and you will not see them. **Do not open any file in `myths/`, `commentary/`, `chronicle/` or `pantheon/`.** Anything you need is here or in your kernel.
+You are writing one myth. Other writers are writing the others, and you will not see them. **Do not open any file in `myths/`, `commentary/`, `chronicle/` or `pantheon/`, and do not read other writers' drafts.** Anything you need is here or in your kernel. The kernel holds the settled canon.
 
 ## The world
 
@@ -10,62 +10,51 @@ You are writing one myth. Other writers are writing the others, and you will not
 - Mortals pray, burn, bring, beg, praise, suffer. A mortal never calmly solves the god's problem. What changes a god is the world, another god, its own act, or the turning of a whole people.
 - Prayer in the mass is strength, even when the god is wrong.
 
-## The shape
+## The spine
 
-Your kernel names one of Kurt Vonnegut's shapes: the protagonist's fortune, good to ill, from beginning to end. Hit it. A reader should be able to draw the curve.
+Every tale in the cycle goes through the same eight beats, in order: the want, the certainty, the gift, the fact, the answer, the turn, the price, the mark. Your kernel lists them, with a fortune from -5 to +5 for each. That line is one of Kurt Vonnegut's story shapes. The editor tells you the beat as you go.
 
-- **Man in Hole** — trouble, then out of it, ending a little higher than the start.
-- **Boy Meets Girl** — finds something wonderful, loses it, gets it (or something of it) back.
-- **Cinderella** — gifts in steps, a sudden fall that is not all the way down, then off-the-scale joy.
-- **New Testament** — gifts, a catastrophic fall, then joy past measuring.
-- **Creation Story** — gift upon gift, each larger.
-- **Old Testament** — gifts, then a fall for good.
-- **From Bad to Worse** — starts low and goes lower.
-- **Which Way Is Up** — as in *Hamlet*. We honestly cannot tell the good news from the bad. Never settle it.
+- Give each beat its own scene, with somebody in it who wants something. **Let the fortune be felt before it changes.** Joy needs a scene as much as disaster does.
+- The turn belongs to the god. It is a choice or a discovery. An escalation is not a turn.
+- The mark answers the want. Something is different for good.
+- Triumph must be paid for. No list of wins. In a dark shape let there be real joy on the way. In *Which Way Is Up*, never settle which is the good news.
 
-Triumph must be paid for. No list of wins. In a dark shape let there be real joy on the way.
-
-## Complete means
-
-1. Somebody wants something particular, and we know it early.
-2. Something real opposes it.
-3. There is a turn: a choice or a discovery that changes the direction. An escalation is not a turn.
-4. Something is different for good.
-5. The ending answers the question the opening raised.
+The spine is fixed. Everything that happens on it is yours and the stems'.
 
 ## Voice
 
-Oral and exact, told as if it happened. Concrete nouns, live verbs, some comedy. Short scenes, spare dialogue in curly quotes. 550 to 900 words. No moral, no explanation, no modern terms, no science words, no semicolons.
+Oral and exact, told as if it happened. Concrete nouns, live verbs, some comedy. Spare dialogue in curly quotes. No moral, no explanation, no modern terms, no science words, no semicolons.
 
-Worn out here, so avoid: a calm ironic last line in which the god has learned nothing; "He had never" as a refrain; a hair of difference that is ignored; a crowd that grows while the god fails; similes in every paragraph; eyes like lamps; opening on "There was a".
+**A listener who hears it once must be able to follow it.** When the plot depends on how a thing works, a gate, a gutter, a pair of scales, show it working plainly before it goes wrong. Use the length you are given to be clear and to let scenes breathe. Do not use it for ornament.
+
+- **Everything comes back.** A stem may bring in a gander, an auction or a dog. Give it a job in the story and use it again. A side trip with its own cast that never returns is the commonest fault in long drafts.
+- **This may be the only tale the listener ever hears.** If you use something from an earlier tale, say in half a line what happened.
+- **Say plainly why things change.** When a face goes out or a crowd turns, the listener should know the cause at once, even if the god does not.
+
+Worn out here, so avoid: a calm ironic last line in which the god has learned nothing; "He had never" as a refrain; a hair of difference that is ignored; similes in every paragraph; joy that moves the tide; the cure being only to hold back, unless your kernel asks for it; paragraphs that open on a bare noun.
 
 ## How you will write it
 
 This is an adaptation of Recoding-Decoding. You are the completion engine, and a separate program is the editor. It gives you a noun, then one three-letter stem at a time. You cannot see the next stem until a passage is accepted.
 
-1. Start, from the repository folder: `RECK_DRAFTS="$D" python tools/editor.py start SLUG --passages N`. `D`, `SLUG` and `N` are in your kernel. Let the noun colour the whole tale without being its subject.
-2. Write **one passage** of two to six sentences. Its first word must begin with the stem. Take the *first strong word the stem suggests*, even an awkward one, and let it take the story somewhere you had not meant to go. Do not write ahead, and do not bend it back to a plan. Submit it in a single Bash command:
+Your instructions give you a folder `D`, a `SLUG`, a shape and a number of passages `N`. Work from the repository folder.
 
-   ```
-   cat > "$D/SLUG.txt" <<'EOF_PASSAGE'
-   Your passage.
-   EOF_PASSAGE
-   RECK_DRAFTS="$D" python tools/editor.py add SLUG "$D/SLUG.txt"
-   ```
+1. Start: `RECK_DRAFTS="$D" python tools/editor.py start SLUG --shape "SHAPE" --passages N`. Let the noun colour the whole tale without being its subject.
+2. Write **one passage** of about 90 to 130 words. Its first word must begin with the stem. Take the *first strong word the stem suggests*, a verb or a name as readily as a noun, and let it take the story somewhere you had not meant to go. Do not write ahead, and do not bend it back to a plan. Save it to `$D/SLUG.txt` as UTF-8, then submit it with `RECK_DRAFTS="$D" python tools/editor.py add SLUG "$D/SLUG.txt"`.
 
    Begin a passage with `* * *` and a blank line where a scene breaks. A passage may run to several paragraphs.
 3. Repeat until it says the draft is complete. Never restart, and never open or edit the state file.
-4. Then polish once, as the paper does. Fix grammar, continuity and rhythm. Keep the first word of every passage, and keep whatever is strange. Do not smooth it back into the expected story. Check the five points above and the shape, and repair them if they fail.
-5. Save the finished tale to `myths/SLUG.md`, replacing whatever is there without reading it. The form is `# Title`, a blank line, then the story. Use a Bash heredoc.
-6. Save commentary to `$C/SLUG.md` in exactly this form, plain and accurate, in at most 170 words:
+4. Then polish once. `python tools/editor.py show SLUG` prints the draft. Fix grammar, continuity, clarity and rhythm. Keep whatever is strange. Do not smooth it back into the expected story.
+5. Save the finished tale to `$D/SLUG.story.md` in the form `# Title`, a blank line, then the story.
+6. Save commentary to `$D/SLUG.commentary.md` in exactly this form, plain and accurate, in at most 170 words. `NAME` is the part of SLUG before any hyphen.
 
    ```
    ## Title
 
-   [Story](../myths/SLUG.md) · What the science is, how the tale carries it, and what is invented.
+   [Story](../myths/NAME.md) · What the science is, how the tale carries it, and what is invented.
 
    **Transfer prompt** — A question in a completely different setting that the reader can now answer.
 
    **Boundary** — Where the analogy or the science stops being true.
    ```
-7. Reply in under 90 words: the noun and stems, where a stem took you somewhere unplanned, the last line, and any fact a later tale must not contradict. Start no subagents. Change no other files.
+7. Reply in under 90 words: the noun, where a stem took you somewhere unplanned, the last line, and new facts and names that a later tale must not contradict. Start no subagents. Change no other files.

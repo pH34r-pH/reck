@@ -1,13 +1,3 @@
-# Kernel: The Bearer of Heaven
-
-SLUG = spheres
-N = 10
-D = .drafts
-C = .drafts/commentary
-
-**Shape:** Cinderella
-**The last beat is:** a sight. It should not be a calm irony.
-
 God: Orbis, who kneels with ten crystal heavens on his back, one inside another, moon, sun, five wandering stars that will not go quietly, the fixed stars, and two more to turn the rest.
 Certainty: if he lets go, it all falls.
 The fact: a comet passes clean through every crystal wall, and nothing rings. Seen from both sides of the world against the same stars, it was farther than the moon. There is no crystal. Nothing was ever held up.

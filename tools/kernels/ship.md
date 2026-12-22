@@ -1,13 +1,3 @@
-# Kernel: The Swiftest Ship
-
-SLUG = ship
-N = 10
-D = .drafts
-C = .drafts/commentary
-
-**Shape:** Which Way Is Up
-**The last beat is:** a spoken line. It should not be a calm irony.
-
 God: Praxis, lord of builders, the straining of all things toward the better. This is early. He has no mouth of his own, and speaks only through people who build.
 Certainty: name what you want and he will give you the most of it that can exist.
 The fact: whatever is not named gets spent. A deep keel drags, so without it a ship is faster before the wind, and it cannot sail home against the wind.

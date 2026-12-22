@@ -1,0 +1,11 @@
+God: Chrysopoe, goddess of the crucible. For three thousand years every furnace-worker, dyer, glassmaker and quack has prayed to her, because she swore that lead could be made gold.
+Certainty: anything can be made into anything, if the fire is right.
+The science: no fire can do it. Fire only rearranges what the grains of matter are joined to, and never touches what they are. But the grains themselves have hearts, and a heart can be changed, by being struck by something far smaller and faster than flame. Gold can be made so. It has been done. It costs beyond all reckoning more than the gold is worth.
+Must happen: start low, with her reputation in rags. In failing she and her people have made wonderful things by accident, glass, dyes, acids, physic, porcelain, and she counts every one of them a failure. Let us love them. Steps up as each is given. A great disgrace, when her worshippers are proved to have found nothing they were looking for, and her children, the crafts, go off to serve other masters and leave her the empty chair. Then, very late, with a last strange fire that is not fire, she strikes one grain in the heart, and it is gold. It is true. It cost a kingdom. It is too small to see. The joy should be off the scale. The turn is hers: what she decides to do about the accidents. She is right in the end about the thing everyone laughed at, and she knows by then what it was worth. Do not name atoms, or any real substance invented later than glass and dye.
+
+**Your cards** (beginning, turn, end). Take an image, a mood or a reversal from each. Where they disagree with the kernel, let them win everything but the science.
+
+Deck: The Courtesy of Knives
+Page of Garlands, upright. I put a doorbell in the marigold chain. The apprentice held it to one ear and rang. In a house no one had built, a woman answered laughing. Try the idea and listen to what answers.
+Three of Favours, reversed. I offered gold for the last corner of the mosaic. The three makers chose a tile the colour of dust. Now I always know where they knelt to make it. Clarify whose contribution is missing from the plan.
+Ace of Favours, reversed. I pressed the outline of a chair into the warm gold. You lifted it from the china palm and felt the weight of a person who had just stood up. Check whether a promised benefit can actually be claimed.

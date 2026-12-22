@@ -1,13 +1,3 @@
-# Kernel: The Face in the Copper Roof
-
-SLUG = lightning
-N = 10
-D = .drafts
-C = .drafts/commentary
-
-**Shape:** Cinderella
-**The last beat is:** light. It should not be a calm irony.
-
 God: Volta, goddess of the charge that gathers in storms. She has the love of every people that fears the sky, and nobody has ever dared to stand near her.
 Certainty: that everything flees her or falls down before her, and there is no other like her in the world.
 The science: a charged cloud calls up its opposite in the metal below it. The nearer she comes, the nearer and stronger the other comes, pulling harder and harder, until the air between cannot hold. In the stroke both are spent. The other was the shape of her own approach.

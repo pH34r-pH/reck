@@ -1,13 +1,3 @@
-# Kernel: The Kingdom Without Hunger
-
-SLUG = hunger
-N = 10
-D = .drafts
-C = .drafts/commentary
-
-**Shape:** Old Testament
-**The last beat is:** a public scene, loud. It should not be a calm irony.
-
 God: Praxis, the straining of all things toward the better, lord of builders. Rival: Signa, goddess of every message sent.
 Certainty: what is asked for can be perfected. Give him a mark to hit and he will hit it.
 The fact: the prayer asks that no PLEA for bread be heard, and a silent book is not a fed people.

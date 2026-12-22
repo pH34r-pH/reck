@@ -1,13 +1,3 @@
-# Kernel: The Hour of the Two Armies
-
-SLUG = hour
-N = 10
-D = .drafts
-C = .drafts/commentary
-
-**Shape:** Man in Hole
-**The last beat is:** dawn. It should not be a calm irony.
-
 Gods: Concord, an immense god of agreement, in whom any two who are of one mind are his body. Signa, who carries every message and has learned that some do not arrive.
 Certainty: he can make any two as certain of each other as one man is of himself.
 The fact: two allied armies on two hills can win only if both attack in the same hour. Every rider must cross the enemy's valley and may be lost. If you send word, you must know that it arrived, and the reply needs a reply, and so on without end. No number of messages ever makes both sides quite sure.

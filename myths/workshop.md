@@ -37,7 +37,7 @@ A slain god needs a rebirth to return. A fulfilled god can appear as a guest at 
 
 ## The cycle
 
-All twenty-five tales were written afresh on 21 December 2026. The last column shows what two readers called each shape without being told the plan.
+Twenty-seven tales, written or rewritten on 21 December 2026. The last column shows what two readers called each shape without being told the plan. It describes the short versions. *Guest*, *Every Word* and *Copper Roof* have since been replaced by longer ones, and the two newest have not been read blind.
 
 | Tale | The god is certain that | What refuses | Planned shape | Read as |
 | --- | --- | --- | --- | --- |
@@ -66,8 +66,39 @@ All twenty-five tales were written afresh on 21 December 2026. The last column s
 | [The Best of All Figs](fig.md) | The best should be all there is | The rust is being improved as well | Boy Meets Girl | Man in Hole |
 | [The Sails That Came Home](sails.md) | What is before her is enough | What never came back | Man in Hole | Man in Hole |
 | [The Face in the Copper Roof](lightning.md) | The world runs from her or falls down | Something comes to meet her | Cinderella | Boy Meets Girl |
+| [The Four Keys of Ananke](locks.md) | A thing properly locked is safe forever | A ring of people, each waiting for the next | Boy Meets Girl | — |
+| [The Children of the Crucible](crucible.md) | Anything can be made into anything, if the fire is right | Fire never reaches the heart of the grain | Cinderella | — |
 
-Still to come: **The Children of the Crucible** (Alchemy's rival heirs), **The Narrow Kingdom** (a ruler who loses the stars and keeps the ferries), **The Second Thunder** (two courts, one storm, separate histories). Praxis is still at the wheel in Low Ansel. A later tale may get him out.
+Still to come: **The Narrow Kingdom** (a ruler who loses the stars and keeps the ferries, kernel ready), **The Second Thunder** (two courts, one storm, separate histories). Praxis is still at the wheel in Low Ansel. A later tale may get him out.
+
+## The spine
+
+Every tale goes through the same eight beats, in the same order. This is what keeps the cycle one thing, whoever is writing.
+
+1. **The want** — what the god wants for itself, and who is praying.
+2. **The certainty** — its dominion, seen working, and deserved.
+3. **The gift** — something wonderful is given or found.
+4. **The fact** — the world does what the certainty has no room for.
+5. **The answer** — the god answers with all it has, and that has consequences.
+6. **The turn** — its own choice or discovery.
+7. **The price** — paid on the page.
+8. **The mark** — what is different for good.
+
+The shape sets how well things are going at each beat, from -5 to +5. Those numbers are in `tools/spine.py`, and the editor calls them out as the writer goes. The spine is fixed and the stems are chance. One gives coherence and the other gives surprise.
+
+The canon is kept the same way. `chronicle/canon.json` holds the gods, the order of events, the facts each tale has settled and the names in use. Every kernel is built from it, so a writer who sees no other tale still knows what is true.
+
+## How long
+
+Longer than nine hundred words. Three tales were written again at 1,400 to 2,000 words, by Claude and by GPT, and two judges, one of each, compared them with the short versions without knowing which was which.
+
+| Version | Clear at one hearing | Rises and falls felt | Pace |
+| --- | --- | --- | --- |
+| Claude, short | 3.3 | 4.0 | 3.3 |
+| Claude, long | 4.8 | 5.0 | 4.5 |
+| GPT, long | 3.5 | 3.8 | 3.7 |
+
+Scores are out of five, averaged over three tales and two judges. The long Claude version came first in five comparisons of six. Length helped when it was spent on showing how a thing works before it breaks. It hurt when it went on side trips that never came back. This is three tales and two machine readers, so treat it as a strong hint. Shapes with more turns get more room, and `tools/spine.py` has the ranges.
 
 ## The shape of a story
 
@@ -102,11 +133,13 @@ A small check: six writers were asked for six premises each. The three without s
 
 To write a new tale:
 
-1. Write a kernel like those in [`tools/kernels`](../tools/kernels/). It needs the god, the certainty, the fact, the shape, the kind of ending, and any fixed facts from the [ledger](../chronicle/canon.md).
+1. Add it to [`canon.json`](../chronicle/canon.json) with `"planned": true`, giving its gods, its shape, its kind of ending and what it comes after. Write the plot into `tools/kernels/SLUG.md`: the certainty, the fact, and what must happen.
 2. For the arc, draw cards with `python tools/draw.py --cards 1`. It deals three from [the tarot reader](https://tarot.ph34r.dev). Read them as beginning, turn and end. Keep the first draw.
-3. Give a fresh writer the [brief](../tools/brief.md) and the kernel, and nothing else.
-4. Afterward, check the new tale against the others for contradictions and wrong science. Isolated writers will invent the same name twice.
-5. Have readers who do not know the plan draw the curve.
+3. Build the full kernel with `python tools/canon.py kernel SLUG`. Give a fresh writer that and the [brief](../tools/brief.md), and nothing else.
+4. Mix the writers. Different model families bring different voices. GPT's drafts read like ballads, with more comedy and more detours. Claude's hold the plot tighter. Gemini has not had its turn yet.
+5. Have a different model audit the tale against the canon, for contradictions, wrong science and lost listeners.
+6. Move it into `myths/`, add its facts and names to the canon, and run `python tools/canon.py ledger` and `python tools/canon.py check`.
+7. Have readers who do not know the plan draw the curve.
 
 ### Seeds of the cycle
 
@@ -121,11 +154,11 @@ To write a new tale:
 | *The Kingdom Without Hunger* | velvet | var joy vol mag min des aol bac for vis |
 | *The Smallest Guest* | key | whe jos sho ini ant ceo ele pro ess pos |
 | *The Empty Mill* | tie | sec bet upd obj cyc sto reg imp kin iow |
-| *The Guest at Low Ansel* | washer | ass rem wal cha cha bab inf acc lbs cra que |
+| *The Guest at Low Ansel* | veterinarian | lin sui pos lcd zer sol see ple nee raw per thu dev req sci mon |
 | *One Supper at Quay* | bank | swi con mer evi kee dig pla def vie |
 | *The Still Needle* | oxygen | dev vis car lan win suc ama und pov clu nuc |
 | *Four Words for the Mountain* | richard | alb dis fix fac car ref las con auc mea |
-| *The House of Every Word* | drill | pol spr que log sto pro ins fig con |
+| *The House of Every Word* | pressure | era cha int tha int tec cha tai res fel fac tha wel |
 | *The Bowl of Broth* | tractor | alb com shi cvs des siz bot app wal mir |
 | *The Goddess in the Still* | zipper | gal cen riv ric sup rid kis dir gri avg def |
 | *The Mended Beam* | aftermath | fot che cal sub mot tif dri can net cul |
@@ -136,7 +169,9 @@ To write a new tale:
 | *The Bearer of Heaven* | gauge | pre pet cau gul may tel aut saf mor son |
 | *The Best of All Figs* | kick | mer tur ken str old nan sho fav pro med |
 | *The Sails That Came Home* | hubcap | sha cha con tue hou gen opt doo con per |
-| *The Face in the Copper Roof* | pull | coa ver aud con est sub alo lin gov ass |
+| *The Face in the Copper Roof* | armenian | mis ind gra stu air tra bel wri auc cla fat mee raw wal mil req |
+| *The Four Keys of Ananke* | patch | blo lis cov mac win hil emp cor spe lea cac per pea exp can dev |
+| *The Children of the Crucible* | show | con hil sim pro too bec can nfl whe war asi con ope nat min vio |
 
 A few stem words were changed in editing, where they read as slips.
 
@@ -146,6 +181,8 @@ A few stem words were changed in editing, where they read as slips.
 | *The Hour of the Two Armies* | Justice reversed, Seven of Bottles reversed, Five of Bottles (The Kill Fee) |
 | *The Face in the Copper Roof* | Death reversed, Six of Rays reversed, The High Priestess reversed (The Far Orchard) |
 | *The Great Triangle* | Two of Nibs, Three of Lamps, Justice reversed (The Borrowed Light) |
+| *The Four Keys of Ananke* | Nine of Shards, Three of Vaults reversed, Two of Shards (The Blackwall Meridian) |
+| *The Children of the Crucible* | Page of Garlands, Three of Favours reversed, Ace of Favours reversed (The Courtesy of Knives) |
 | *The Queen of No* | Ten of Lenses, King of Sparks reversed, King of Stones (The Morning Meridian) |
 
 *Spheres*, *Fig*, *Sails*, *Broth* and *Smallest Guest* keep the plots that five earlier draws suggested.

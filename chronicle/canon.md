@@ -1,54 +1,93 @@
 # Continuity ledger
 
-Check this before writing, and add to it after. Record only what a later tale could contradict. The tales themselves have the last word.
+Written by `python tools/canon.py ledger` from [canon.json](canon.json). Change the data, not this page. Record only what a later tale could contradict. The tales have the last word.
 
 ## Order of events
 
 Dates are loose. Only these sequences are fixed.
 
-- *Road* → *Ship* → *Hunger* → *Smallest Guest* → *Mill* → *Guest*
-- *Lamps* → *Bell* → *Hunger* → *Hour*
-- *Span* → *Guest*
-- *Fire* → *Beam* → *Triangle*, and *Beam* → *Bees*
-- *River* → *Needle*
-- *Rhyme* → *Shelf*
-- *Broth* → *Roses*
+- *The Swiftest Ship* comes after *The Longest Road*.
+- *The Bell at Upper Teth* comes after *The Night of No Lamps*.
+- *The Kingdom Without Hunger* comes after *The Longest Road* and *The Swiftest Ship* and *The Bell at Upper Teth*.
+- *The Smallest Guest* comes after *The Kingdom Without Hunger*.
+- *The Empty Mill* comes after *The Kingdom Without Hunger* and *The Smallest Guest*.
+- *The Guest at Low Ansel* comes after *The Empty Mill* and *The Last Petition of the God Between*.
+- *One Supper at Quay* comes after *The Night of No Lamps*.
+- *The Still Needle* comes after *One Supper at Quay*.
+- *The House of Every Word* comes after *Four Words for the Mountain*.
+- *The Goddess in the Still* comes after *The Bowl of Broth*.
+- *The Mended Beam* comes after *The Death of the Fire Within*.
+- *The Queen of No* comes after *The Mended Beam*.
+- *The Great Triangle* comes after *The Mended Beam*.
+- *The Hour of the Two Armies* comes after *The Bell at Upper Teth*.
+- *The Four Keys of Ananke* comes after *The Bearer of Heaven*.
+- *The Narrow Kingdom* comes after *The Bearer of Heaven*.
+- These stand alone: *The Three Orchards*, *The Best of All Figs*, *The Sails That Came Home*, *The Face in the Copper Roof*, *The Children of the Crucible*.
 
 ## The gods
 
-| Being | Carries | Where they stand now |
-| --- | --- | --- |
-| Praxis | A golden mouth, chipped. Wenna Tull's apron. | Turning the wheel at Low Ansel. If he stops, forty valleys starve. He has been freely answered, and laughed. |
-| The God Between | A handkerchief. Gave the cord to everyone. | Retired in a turret over a pear tree. Rides a bull. Visits. |
-| Signa | Conches and a hollow key in her hair, two baskets | Her voice has been two notes since Thole. Concord has the basket of messages that never arrived. |
-| Concord | That basket | Bent by it. On his icons the two brass hands do not quite meet. |
-| Phlogiston | — | Dead in the river Hathe |
-| Ma'at | Arms burned to the shoulder | The mended beam is never hung again. She knows the world is round, and is redrawing every map. |
-| Dissona | A coat of bees | In the east hollow, inside the Swarm, still talking |
-| The Swarm | Dissona | Housed. The west hollow was as good, and stands empty. |
-| Kyber | His own wrists | Will not sleep again. Ploughed up the field of his dream himself. |
-| Forma | A little knife, and an apron of parings with Skell's two in it | Has cut a way between the cures and the dead. Her mountain still says *Ninety climbed.* |
-| Mnemos | Every word but one laugh | Writing down what became of people |
-| Therma | An old wooden bowl. Her glass is broken. | Woman-sized. Out of her cave, and touching things again. |
-| Oum | A grain of rice for each of the dead, and the green of the rose | Walking with Therma. His sea was the one she boiled. |
-| Nexus | Every thread in Amon Bay. A hundred and six hands fewer. | At her table, which is full. Still arguing with Praxis. |
-| Tyche | A cloak of fruit | Still drawing. Has never chosen. The Fates keep a chair for her. |
-| Selektos | Nothing. His knife is in the headland. | On the Sour Coast, tasting whatever comes |
-| Tamaris | Three hundred seedlings, no two alike | On the Sour Coast |
-| Sophia | — | Out of her temple, whose roof is gone. She goes and looks. |
-| Volta | — | Spent over Mount Hest |
-| Orbis | — | Gone into the stars |
-| Ananke | Keys | Could find no road for the heavens to fall by |
+| Being | Certain that | Carries | Where they stand now |
+| --- | --- | --- | --- |
+| Praxis | There is always a best way, and he will find it | a golden mouth, Wenna Tull's apron | Turning the wheel at Low Ansel. If he stops, the valley starves. He has been freely answered, by a friend, and laughed. |
+| Signa | Whatever is sent, she receives | conches and a hollow key in her hair, two baskets | Her voice has been two notes since Thole. Concord has the basket of messages that never arrived. |
+| The God Between | Every two things have a middle | a handkerchief he folds in half | Retired in a turret over a pear tree. Rides a bull. Visits. Does not find middles any more. |
+| Phlogiston | When a thing burns he goes out of it, and what is left is less | — | Dead in the river Hathe. |
+| Ma'at | A true measure can be had, and an answer given | arms burned to the shoulder | The mended beam is never hung again. She knows the world is round, and is redrawing every map. |
+| Dissona | Where there are two answers, somebody must be told no | a coat of living bees | In the east hollow, inside the Swarm, still talking. |
+| The Swarm | The many are one | Dissona | Housed. The west hollow was as good, and stands empty. |
+| Kyber | Whatever strays, he can set right at once | his own wrists | Will not sleep again. He ploughed up the field of his dream himself. He gives one push, and waits. |
+| Forma | What she leaves out never mattered | a very little knife, an apron of parings with Skell's two in it | Sews every cure to its dead. Her mountain still says Ninety climbed. |
+| Mnemos | What is kept is not lost | the whole House of Every Word, and a very large dog | Has taken down the wall between the cures and the dead. |
+| Therma | What she gives is felt | an old wooden bowl cut CVSTODI NOS, a broken glass | No taller than a woman. Out of her cave, and touching things again. |
+| Oum | Everything comes down to the sea | a grain of rice for each of the dead, and the green of the rose | Walking with Therma. His sea was the one she boiled. |
+| Nexus | A thread's weight is its worth | the threads of Amon Bay, in a thousand hands less a hundred and six | At her table, which is full. Still arguing with Praxis about the otter. |
+| Tyche | Nobody can know what is coming, and she least of all | a cloak of fruit | Still drawing. Has never chosen. The Fates keep a chair for her. |
+| Selektos | The best should be all there is | nothing now | On the Sour Coast, tasting whatever comes. His silver knife is in the headland. |
+| Tamaris | Every seedling is a good one | seedlings | On the Sour Coast, with three hundred trees, no two alike. |
+| Sophia | What is before her is enough | — | Out of her temple at Aster, whose roof is gone. She goes and looks. |
+| Concord | He can make any two as sure of each other as a man is of his own hand | Signa's basket of messages that never arrived | Bent by it. On his icons the two brass hands do not quite meet. |
+| Volta | The world runs from her or falls down | — | Spent over Mount Zoravan. Nobody hides from the sky there now. |
+| Orbis | If he lets go, it all comes down | — | Gone into the stars. |
+| Ananke | What she has shut stays shut | nothing now | Can no longer open any door. Knocks, and is let in at Rag Fair on the night of the dumplings. |
+| Kinetos | One rule moves everything there is | a tide-table | Not yet told. |
+| Chrysopoe | Anything can be made into anything | a grain of gold too small to see, and a drop of glass | No bigger than a woman, and proud of her children. |
 
-## Places and people
+## What each tale fixed
 
-- **Thole**, the hemp port with the moving bar. **Harrow**, the mountain queendom of the Longest Road. **Sarn**, the port that built the Swiftest Ship. **Dorn**, the plateau of the Great Triangle.
-- **Skell** has been settled three times, for the soil. The lake took it twice and the cure took it once.
-- The Straits of Orm were straight once.
-- The Longest Road runs fourteen hundred leagues and goes nowhere. Its rings are still on the posts.
-- The perfect fig is gone for good.
-- Eleven southern kingdoms were left in a dark cave when Therma took the fire.
-- Osk, who sang about centipedes, is dead or very old. Ilvane and her thirty are on the amber coast. Corro was thrown in the harbour with his onions.
+- [The Death of the Fire Within](../myths/fire.md) — Phlogiston died in the river Hathe, by Ma'at's hand, with half her broken beam. Ma'at's arms are burned to the shoulder. The House of Weights has a leaking roof, and Teshet's little bell hangs in its rafters.
+- [The Last Petition of the God Between](../myths/span.md) — The God Between gave the cord to everyone. He is loved, and no longer called. He lives in a turret over a pear tree.
+- [The Longest Road](../myths/road.md) — The Longest Road runs fourteen hundred leagues from Harrow and goes nowhere. Silver rings still hang on its posts. Osk the goatherd answered Praxis freely, about centipedes, until Praxis ordered him to.
+- [The Swiftest Ship](../myths/ship.md) — Ilvane and her crew of thirty are on the amber coast with the ship. Corro was thrown in the harbour at Sarn.
+- [The Night of No Lamps](../myths/lamps.md) — Signa's voice split on that night and is two notes. There is a horn on Widow's Rock, off Thole. If the Rock cannot be seen, every pilot goes out. The shout she was born of was a man calling “One! One here! Count me!”
+- [The Bell at Upper Teth](../myths/bell.md) — Upper Teth is roofless and empty. Its people went down the far side, and nobody has said why. Signa wears one of its hollow keys in her hair.
+- [The Kingdom Without Hunger](../myths/hunger.md) — Praxis has a golden mouth. There is no order in the gold. He had a free answer from the whole people and commanded it, and lost it.
+- [The Smallest Guest](../myths/smallest.md) — Nexus lost a hundred and six of her thousand hands bringing back the otters of Amon Bay. She and Praxis still argue about the cut. He took off his shoes at her door.
+- [The Empty Mill](../myths/mill.md) — Praxis turns the wheel of Wenna Tull's mill at Low Ansel with his shoulder. If he stops, they starve. At seven each child of Low Ansel listens at the wall for one voice or two, and must not say which.
+- [The Guest at Low Ansel](../myths/guest.md) — The God Between sang Praxis the second half, wrong, and in the end Praxis sang his own half crooked and let it be wrong. The prayer gutter of Low Ansel goes round a wild pear on bent tiles, and every marble hiccups there. Children listening at the mill wall in April come away laughing.
+- [One Supper at Quay](../myths/river.md) — Kyber ploughed up the field of his dream himself. The thorn tree is gone and the hare ran free. Quay was drowned in grain. The baker lived.
+- [The Still Needle](../myths/needle.md) — The Straits of Orm were straight once, and wander now. Kyber learned to give one push and wait. He will not sleep again.
+- [Four Words for the Mountain](../myths/rhyme.md) — Skell was drowned on its east path, twice. The mountain says Ninety climbed. Forma keeps the two parings about Skell in her apron. Hanne is dead.
+- [The House of Every Word](../myths/shelf.md) — Aud the well-digger's son Jory is dead, of a fistful of bark. Skell, settled again, buried thirty-one by the fistful. Every cure in the House now leaves with its dead sewn to the back of it. Forma does the sewing. Mnemos has a grey dog as big as a hay cart.
+- [The Bowl of Broth](../myths/broth.md) — Therma boiled the White Sea and killed the forty towns that prayed to her. Eleven southern kingdoms were left in the dark first cave when she took its fire.
+- [The Goddess in the Still](../myths/roses.md) — Therma and the river Oum drew the scent from the roses together. He kept the green part. Therma has left her cave of ice.
+- [The Mended Beam](../myths/beam.md) — Ma'at judged for years by a beam with one long arm. It is never hung again. Hadru of the saffron country lost his pouring hand for nothing. The saffron country is under water.
+- [The Queen of No](../myths/bees.md) — The Swarm lives in the east hollow with Dissona. The west hollow was equally good.
+- [The Great Triangle](../myths/triangle.md) — The world is known to be round. Every earlier map of Ma'at's is wrong. Phoenixes nest in the three lamps of Dorn.
+- [The Hour of the Two Armies](../myths/hour.md) — Concord carries the basket of messages that never arrived. Every pair of brass hands since then is cast with a gap.
+- [The Three Orchards](../myths/orchards.md) — The barn at Amberley has no roof, and the Fates' fourth chair stands between three equal heaps. Tyche has never chosen.
+- [The Bearer of Heaven](../myths/spheres.md) — Orbis is dead. There are no crystal heavens, and nothing ever held the stars. Ananke offered to shut the road the heavens would fall by, and could not find one.
+- [The Best of All Figs](../myths/fig.md) — Selektos left his silver knife in the headland of the Hither Coast. The perfect fig is gone for good.
+- [The Sails That Came Home](../myths/sails.md) — Two thousand ships of Aster lie off the Tern Rock. Sophia left her temple for the first time to look.
+- [The Face in the Copper Roof](../myths/lightning.md) — Volta was spent over Mount Zoravan, in the crossing. In Arakh people come out of doors when the mist rises.
+- [The Four Keys of Ananke](../myths/locks.md) — Ananke gave up the one key that opened every lock of hers. It was melted into the bell of the four cities. Rag Fair, Blue Hill, Salt and Bell each keep their own key now, and share a common. She must stand on the step and knock like anybody, and is thanked at Bess's table once a year.
+- [The Children of the Crucible](../myths/crucible.md) — Lead has been made gold, one grain, in a ring seven miles round. It cost two duchies and a kingdom. Nobody prays for gold now. The names of the accidents, bark and looking and purple and white cups, are chalked on the sky.
+- Planned: *The Narrow Kingdom*.
+
+## Names in use
+
+**Places** — Hathe, Harrow, Sarn, Thole, Skerne, Widow's Rock, Lower Teth, Upper Teth, Farrow, Amon Bay, Low Ansel, Quay, Middle, Weir, High Farm, Orm, Sool, Hallow, Skell, Orrin, Vell, Oum, White Sea, Qesh, Tal, Dorn, Issa, Amberley, Aster, Tern Rock, Hither Coast, Sour Coast, Dun, Senn, Mount Zoravan, Arakh, Karahunt, Rag Fair, Blue Hill, Salt, Bell, Tamsel.
+
+**People** — Teshet, Osk, Ilvane, Corro, Vecca, Ebba, Pask, Marit, Oda, Wenna Tull, Nuccia, Hanne, Albrec, Aud, Hadru, Hask, Pell, Jory, Tecla, Jessamy Rudd, Lobb, Crake, Daw, Zerrick, Nerses, Bess, Moss, Linn, Kit, Pim, Bellamy Stoop, Gammer Thrupp.
 
 ## Open questions
 
@@ -60,5 +99,7 @@ Dates are loose. Only these sequences are fixed.
 
 ## Fixed rules
 
-- Before *Hunger*, Praxis speaks only through people who build, and his voice in them is an order. There is no order in the gold.
+- Before Hunger, Praxis speaks only through people who build, and his voice in them is an order. There is no order in the gold.
 - A fulfilled god's office stays closed.
+- A dead god stays dead unless a tale earns a rebirth.
+- Any person or place not listed here is new, and must not take a listed name.
