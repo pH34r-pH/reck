@@ -91,21 +91,26 @@ The canon is kept the same way. `chronicle/canon.json` holds the gods, the order
 
 ## How long
 
-Longer, when the room goes to showing how a thing works before it breaks. Each tale was written again at 1,200 to 2,000 words by a writer who had not seen the short one. Two readers, one Claude and one GPT, compared the two without knowing which was new. A long version goes in only if it is better.
+As long as it takes to show the thing working before it breaks, and no longer. In this cycle that has come out anywhere from 900 to 2,000 words.
 
-| Writer of the long version | Tried | Both readers preferred it | Split or tied | Both preferred the short one |
-| --- | --- | --- | --- | --- |
-| Claude | 7 | 6 | 1 | 0 |
-| GPT, first draft | 7 | 1 | 2 | 4 |
-| GPT, second draft, after readers' notes | 6 | 4 | 1 | 1 |
+The question was tested. Twenty-two short tales were written again at 1,200 to 1,900 words, by writers who had not seen the short ones. Two readers, one Claude and one GPT, compared each pair without knowing which was new. A long version went in only if it was better. Twelve did and ten did not.
 
-The short versions were all Claude's, and one of the readers was too, so treat this as a strong hint and not a finding.
+| Writer of the long version | Draft | Tried | Both readers preferred it | Split or tied | Both preferred the short one |
+| --- | --- | --- | --- | --- | --- |
+| Claude | first | 7 | 6 | 1 | 0 |
+| GPT | first | 7 | 1 | 2 | 4 |
+| GPT | second, after readers' notes | 6 | 4 | 1 | 1 |
+| Gemini | first | 8 | 0 | 2 | 6 |
+| Gemini | second, after readers' notes | 5 | 0 | 1 | 4 |
 
-- **What length is for.** Flatbread and an apple in *Triangle*. The ten apples under Sib's palm in *Orchards*. The thing working, plainly, once.
-- **What it is not for.** More machinery, more small scenes of equal weight, a slow start.
-- **A second draft is worth more than a longer one.** Notes that helped: cut side business whole, start the trouble inside 150 words, choose the two moments that matter and slow down there.
+*The Narrow Kingdom* is Gemini's and had no short version to face.
 
-Shapes with more turns get more room. `tools/spine.py` has the ranges.
+- **Length buys clearness.** Long versions were usually easier to follow, whoever wrote them.
+- **Length costs pace, and often feeling.** Readers lost patience when a beat was told twice, when small scenes all had the same weight, and when a tale went on after its climax.
+- **It pays when the science needs to be seen.** Flatbread and an apple in *Triangle*. The ten apples under Sib's palm in *Orchards*. It does not pay when the idea fits in one image, like the old thumbprint in *Needle*.
+- **A second draft with readers' notes helps more than a longer first one.** Cut side business whole, start the trouble inside 150 words, choose the two moments that matter and slow down there.
+
+All the short versions were Claude's, and one of the readers was too. Both readers were machines. Treat this as a strong hint and not a finding.
 
 ## The shape of a story
 
@@ -143,7 +148,7 @@ To write a new tale:
 1. Add it to [`canon.json`](../chronicle/canon.json) with `"planned": true`, giving its gods, its shape, its kind of ending and what it comes after. Write the plot into `tools/kernels/SLUG.md`: the certainty, the fact, and what must happen.
 2. For the arc, draw cards with `python tools/draw.py --cards 1`. It deals three from [the tarot reader](https://tarot.ph34r.dev). Read them as beginning, turn and end. Keep the first draw.
 3. Build the full kernel with `python tools/canon.py kernel SLUG`. Give a fresh writer that and the [brief](../tools/brief.md), and nothing else.
-4. Mix the writers. Different model families bring different voices. GPT's drafts read like ballads, with more comedy and more detours. Claude's hold the plot tighter. Gemini's are full of people and talk, once it is told not to explain and not to open every sentence on a participle.
+4. Mix the writers. Different model families bring different voices. GPT's drafts read like ballads, with more comedy and more detours. Claude's hold the plot tighter. Gemini's are full of people, props and talk, and make a mechanism very plain, but tell a beat twice unless told not to.
 5. Have a different model audit the tale against the canon, for contradictions, wrong science and lost listeners.
 6. Move it into `myths/`, add its facts and names to the canon, and run `python tools/canon.py ledger` and `python tools/canon.py check`.
 7. Have readers who do not know the plan draw the curve and say where they were lost. Give the writer their notes for one second draft.

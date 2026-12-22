@@ -29,6 +29,7 @@ Oral and exact, told as if it happened. Concrete nouns, live verbs, some comedy.
 
 - **Everything comes back.** A stem may bring in a gander, an auction or a dog. Give it a job in the story and use it again. A side trip with its own cast that never returns is the commonest fault in long drafts.
 - **This may be the only tale the listener ever hears.** If you use something from an earlier tale, say in half a line what happened.
+- **Tell each thing once.** If the god tries something twice, the second time must be different in kind. After the climax, get out quickly.
 - **Say plainly why things change.** When a face goes out or a crowd turns, the listener should know the cause at once, even if the god does not.
 
 Worn out here, so avoid: a calm ironic last line in which the god has learned nothing; "He had never" as a refrain; a hair of difference that is ignored; similes in every paragraph; joy that moves the tide; the cure being only to hold back, unless your kernel asks for it; paragraphs that open on a bare noun.

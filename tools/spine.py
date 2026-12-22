@@ -24,10 +24,10 @@ TRACKS = {
     "From Bad to Worse": [-2, -1, -2, -3, -2, -4, -4, -5],
     "Which Way Is Up": [None] * 8,
 }
-# Shapes with more turns need more room.
+# The low end is what the best short tales needed. Shapes with more turns may take more room.
 LENGTH = {
-    "Man in Hole": (1100, 1500), "Creation Story": (1000, 1400), "From Bad to Worse": (1100, 1500), "Old Testament": (1200, 1600),
-    "Which Way Is Up": (1300, 1700), "Boy Meets Girl": (1400, 1900), "Cinderella": (1400, 1900), "New Testament": (1400, 1900),
+    "Man in Hole": (900, 1500), "Creation Story": (900, 1400), "From Bad to Worse": (900, 1700), "Old Testament": (900, 1700),
+    "Which Way Is Up": (900, 1700), "Boy Meets Girl": (900, 1900), "Cinderella": (1200, 2000), "New Testament": (1200, 2000),
 }
 
 
