@@ -85,8 +85,8 @@
    "pronoun": "she",
    "certain": "what she gives is felt",
    "wants": "to feel them feel it",
-   "carries": "an old wooden bowl cut CVSTODI NOS, a broken glass",
-   "now": "No taller than a woman. Out of her cave, and touching things again."
+   "carries": "an old wooden bowl, split",
+   "now": "No taller than a woman. Out of her cave, asleep by a water tank in the valley of roses, and touching things again."
   },
   "Oum": {
    "is": "a river-god, and what dissolves in him",
@@ -133,8 +133,8 @@
    "pronoun": "she",
    "certain": "what is before her is enough",
    "wants": "to bring them home",
-   "carries": "",
-   "now": "Out of her temple at Aster, whose roof is gone. She goes and looks."
+   "carries": "golden shoes, kept by the door",
+   "now": "Out of her temple at Aster. She goes and looks."
   },
   "Concord": {
    "is": "god of agreement, whose flesh is any two who mean the same thing",
@@ -158,7 +158,7 @@
    "certain": "if he lets go, it all comes down",
    "wants": "to see the stars",
    "carries": "",
-   "now": "Gone into the stars."
+   "now": "Dead. There is a flat place in the grass of an orchard, with its arms out."
   },
   "Ananke": {
    "is": "she who closes roads",
@@ -173,8 +173,8 @@
    "pronoun": "he",
    "certain": "one rule moves everything there is",
    "wants": "to be right about the last small wandering star",
-   "carries": "a tide-table",
-   "now": "Not yet told."
+   "carries": "a nub of harbour chalk",
+   "now": "On the pier at Saltreach, with his elbows on the bollard. He has given up the stars."
   },
   "Chrysopoe": {
    "is": "goddess of the crucible, who swore that lead could be made gold",
@@ -197,9 +197,10 @@
    "shape": "Old Testament",
    "end": "a sound",
    "facts": [
-    "Phlogiston died in the river Hathe, by Ma'at's hand, with half her broken beam.",
-    "Ma'at's arms are burned to the shoulder.",
-    "The House of Weights has a leaking roof, and Teshet's little bell hangs in its rafters."
+    "Phlogiston died in the river Hathe, by Ma'at's hand, with half her broken beam. He had wanted somebody to tell him goodbye.",
+    "Teshet, the bell-maker's daughter of Imrith, first waved him goodbye, and lived. Her father Paneb was killed by a pan of the balance.",
+    "Ma'at's arms are burned to the shoulder. The river took both pans of the balance out to sea.",
+    "The other half of the beam went through the gold roof of the House of Weights, which leaks there. Teshet hung her little bell under the hole."
    ]
   },
   {
@@ -227,7 +228,8 @@
    "end": "a gesture",
    "facts": [
     "The Longest Road runs fourteen hundred leagues from Harrow and goes nowhere. Silver rings still hang on its posts.",
-    "Osk the goatherd answered Praxis freely, about centipedes, until Praxis ordered him to."
+    "Osk the goatherd answered Praxis freely, about centipedes, until Praxis ordered him to. He never sang across the valley again.",
+    "Praxis hauled the old queen back by the short pass to her daughter himself. He keeps the step of Osk's dance at the last post."
    ]
   },
   {
@@ -272,8 +274,9 @@
    "shape": "Boy Meets Girl",
    "end": "an answer from far off",
    "facts": [
-    "Upper Teth is roofless and empty. Its people went down the far side, and nobody has said why.",
-    "Signa wears one of its hollow keys in her hair."
+    "Upper Teth is roofless and empty. Its people locked their doors and went down the far side, and nobody has said why. Somebody out there answers.",
+    "Signa's shout brought the snow down on the bell and aspens of Lower Teth. Nobody died.",
+    "Signa wears one of the hollow keys of Upper Teth in her hair, Inger's."
    ]
   },
   {
@@ -308,8 +311,8 @@
    "shape": "New Testament",
    "end": "a feast",
    "facts": [
-    "Nexus lost a hundred and six of her thousand hands bringing back the otters of Amon Bay.",
-    "She and Praxis still argue about the cut. He took off his shoes at her door."
+    "Nexus left a hundred and six of her thousand hands on the floor of Amon Bay to hold the otters while they sleep.",
+    "She and Praxis still argue about the cut. He took off his shoes at her door, and carries trays."
    ]
   },
   {
@@ -362,7 +365,7 @@
    "end": "a prayer",
    "facts": [
     "Kyber ploughed up the field of his dream himself. The thorn tree is gone and the hare ran free.",
-    "Quay was drowned in grain. The baker lived."
+    "Quay was drowned in grain, and is a green field. Hepsy Cobb the baker lived, and Kyber hears her now."
    ]
   },
   {
@@ -443,7 +446,7 @@
    "end": "a scent",
    "facts": [
     "Therma and the river Oum drew the scent from the roses together. He kept the green part.",
-    "Therma has left her cave of ice."
+    "Therma has left her cave of ice, and sleeps beside the growers' water tank."
    ]
   },
   {
@@ -459,8 +462,8 @@
    "shape": "Old Testament",
    "end": "a list",
    "facts": [
-    "Ma'at judged for years by a beam with one long arm. It is never hung again.",
-    "Hadru of the saffron country lost his pouring hand for nothing. The saffron country is under water."
+    "Ma'at judged for years by a beam with one long arm. It is never hung again, and lies across the upper door as a sill.",
+    "Hadru of the saffron country lost his pouring hand for nothing, and drowned. The saffron country is under water. His brother Jul lived."
    ]
   },
   {
@@ -491,8 +494,9 @@
    "shape": "New Testament",
    "end": "a view",
    "facts": [
-    "The world is known to be round. Every earlier map of Ma'at's is wrong.",
-    "Phoenixes nest in the three lamps of Dorn."
+    "The world is known to be round. Every earlier map of Ma'at's was wrong, and she burned them.",
+    "Phoenixes nest in the three lamps of Dorn, on Anvil, Mother and the Heron.",
+    "Tobit of the Varra died because Ma'at doubted herself, and his name is in her roll."
    ]
   },
   {
@@ -522,8 +526,8 @@
    "shape": "Which Way Is Up",
    "end": "a question left open",
    "facts": [
-    "The barn at Amberley has no roof, and the Fates' fourth chair stands between three equal heaps.",
-    "Tyche has never chosen."
+    "The barn at Amberley has no roof, and the Fates' fourth chair stands empty between three equal heaps of stones.",
+    "Tyche has never chosen, though she has looked into her cloak and could."
    ]
   },
   {
@@ -537,7 +541,7 @@
    "shape": "Cinderella",
    "end": "a sight",
    "facts": [
-    "Orbis is dead. There are no crystal heavens, and nothing ever held the stars.",
+    "Orbis is dead. He let go, and nothing fell. There are no crystal heavens, and nothing ever held the stars.",
     "Ananke offered to shut the road the heavens would fall by, and could not find one."
    ]
   },
@@ -566,7 +570,7 @@
    "end": "ships on the horizon",
    "facts": [
     "Two thousand ships of Aster lie off the Tern Rock.",
-    "Sophia left her temple for the first time to look."
+    "Sophia left her temple for the first time to look. She keeps her golden shoes by the door now."
    ]
   },
   {
@@ -624,8 +628,10 @@
    ],
    "shape": "Man in Hole",
    "end": "a ferry coming in",
-   "facts": [],
-   "planned": true
+   "facts": [
+    "Kinetos drew the border of his own rule in harbour chalk. Inside it are the tides, the clocks, iron shot and every keel. The stars and the sun's rim belong to a stranger who bends the light, and who explains nothing.",
+    "When his priests threw out the tide-tables, boats went on the reef at Saltreach. The tables are back."
+   ]
   }
  ],
  "names": {
@@ -653,10 +659,7 @@
    "Vell",
    "Oum",
    "White Sea",
-   "Qesh",
-   "Tal",
    "Dorn",
-   "Issa",
    "Amberley",
    "Aster",
    "Tern Rock",
@@ -671,7 +674,9 @@
    "Blue Hill",
    "Salt",
    "Bell",
-   "Tamsel"
+   "Tamsel",
+   "Imrith",
+   "Saltreach"
   ],
   "people": [
    "Teshet",
@@ -682,15 +687,12 @@
    "Ebba",
    "Pask",
    "Marit",
-   "Oda",
    "Wenna Tull",
    "Nuccia",
    "Hanne",
    "Albrec",
    "Aud",
    "Hadru",
-   "Hask",
-   "Pell",
    "Jory",
    "Tecla",
    "Jessamy Rudd",
@@ -705,7 +707,23 @@
    "Kit",
    "Pim",
    "Bellamy Stoop",
-   "Gammer Thrupp"
+   "Gammer Thrupp",
+   "Paneb",
+   "Inger",
+   "Veck",
+   "Uncle Bertil",
+   "Bion",
+   "Hepsy Cobb",
+   "Tecwyn",
+   "Tobit",
+   "Brannoch",
+   "Sefa",
+   "Sib",
+   "Sabeth Lorne",
+   "Jul",
+   "Cale",
+   "Fenna",
+   "Clerk Galt"
   ]
  },
  "open": [
@@ -713,7 +731,8 @@
   "What became of the eleven kingdoms in the cave?",
   "Is it one voice in the mill, or two?",
   "What does Tyche feel, looking down into the barn?",
-  "Did the ship sing?"
+  "Did the ship sing?",
+  "Who is the stranger who bends the light, and what is she certain of?"
  ],
  "rules": [
   "Before Hunger, Praxis speaks only through people who build, and his voice in them is an order. There is no order in the gold.",

@@ -2,11 +2,11 @@
 
 ## The Death of the Fire Within
 
-[Story](../myths/fire.md) · Phlogiston was the substance once thought to leave things as they burned. But tin burned in the open gains weight, and tin burned in a sealed vessel changes the total not at all until the seal breaks and air rushes in. The tale carries this in the thumbless tinsmiths, the coiled jar and its one breath. Covering molten bronze with charcoal does limit its spoiling by air. The gods' war, the kelp and Teshet are invented, and Ma'at is borrowed from Egypt.
+[Story](../myths/fire.md) · Chemists once held that burning things release phlogiston. Wood ash weighs less, which seemed to agree. But metal burned in open air gains weight, and in a sealed vessel the total does not change until the seal breaks and air rushes in. Burning takes up part of the air. Lavoisier's sealed tin showed this in the 1770s. The god, the river and the draught doors are invented, and so is the idea that better bells persuaded the smiths.
 
-**Transfer prompt** — A sealed jar of damp steel wool rusts on a kitchen scale for a month. What does the scale show, and what happens when you open the lid?
+**Transfer prompt** — A nail left in a damp shed rusts all winter. Is the rusty nail, flakes and all, heavier or lighter than the new one, and what would happen if it rusted in a sealed jar?
 
-**Boundary** — Wood and wax seem to lose weight only because their gases escape, and those gases must be weighed too. Real phlogiston ended through argument and many careful experiments, not one weighing, and some able chemists never let it go.
+**Boundary** — Wood ash is light because most of the wood leaves as gas and smoke, not because the rule differs. Only the oxygen in air joins the metal, so tin sealed in a bottle stops burning when that runs short. A real bottle must be cooled before it is opened, or hot gas rushes out instead.
 
 ## The Last Petition of the God Between
 
@@ -18,11 +18,11 @@
 
 ## The Longest Road
 
-[Story](../myths/road.md) · A measure can be perfectly honest and still not be the thing wanted. When it becomes the target, effort flows to the measure (Goodhart's law, or proxy optimization). Here the cord never lies, and paying by the league buys leagues. A second strand concerns consent: Osk's answer is valuable because nobody required it, so ordering it destroys it. The god, plague, rings and road are invented.
+[Story](../myths/road.md) · Goodhart's law concerns what happens when a measure becomes a target. A league of finished road looks like progress toward the coast. Once each league earns a ring, a detour pays better than the pass. Every knot can be in the right place and the queen can still eat her supper above the spot where she started. The song carries a second version. Once Praxis commands an answer, hearing one tells him nothing about whether Osk wants to sing. The pitch fires, the ring posts and the dance on the fence are inventions.
 
-**Transfer prompt** — A clinic pays its interpreters for every minute of conversation, and every minute is truthfully logged. What will the visits come to look like, and which part of the arrangement would you change?
+**Transfer prompt** — A town pays a rat catcher for every tail brought in. What might he start doing that would leave the town with more rats?
 
-**Boundary** — Proxies are not useless. Where measure and goal move together, and nobody can push one without the other, paying by the measure works well. Real builders also have mixed motives and can object, while the god's workers cannot. The tale's total loss of freedom under command is mythic: people who are told what to do often keep some choice.
+**Boundary** — Paying by length can work when the route is fixed and the work is inspected. The trouble here depends on who gets to choose the route.
 
 ## The Swiftest Ship
 
@@ -42,11 +42,11 @@
 
 ## The Bell at Upper Teth
 
-[Story](../myths/bell.md) · Detecting a signal is not the same as identifying a sender. Wind can ring a bell, and listeners who hope will find messages in random strokes. The tale separates the two by stopping the wind, which stops the bell, and then by asking: a reply that comes only after each call, in an agreed pattern, is better evidence than any amount of unprompted sound. One lucky three is shown to mean little. The villages, the goddess, the selkies and the distances over which a key and a pan are heard are invented.
+[Story](../myths/bell.md) · A detector can fire with nothing there to detect. A bell rung by wind sounds like news, and people who long for news supply the meaning. The better test is a reply that depends on the question. Wind may match three strokes once by luck, but ten matches in a row are very unlikely by chance. The tale carries this through Marit's three strokes, the bell's lucky answer, its failures, and the key. The villages, the goddess, the pan and the avalanche raised by a voice are invented.
 
-**Transfer prompt** — An online account posts cheerfully every day. What could you send it that would help you tell a person from a scheduler, and why ask more than once?
+**Transfer prompt** — Messages arrive from an account that claims to be an old friend. What could you ask, and how often, before you believed it?
 
-**Boundary** — Repeated matching replies make chance unlikely, never impossible. An echo or machine can also return three. The pattern shows that something responds, and the copper pan suggests who, but neither proves it is Oda.
+**Boundary** — Repeated right answers can make coincidence unlikely. An echo, a machine or a mimic could also return three. A failed pattern does not prove that nobody is there. Real avalanches are hardly ever set off by a shout.
 
 ## The Kingdom Without Hunger
 
@@ -58,11 +58,11 @@
 
 ## The Smallest Guest
 
-[Story](../myths/smallest.md) · Sea otters are a keystone species: few in number, outsized in effect. They eat urchins, urchins eat kelp, and kelp shelters fish, feeds abalone (the ear-shells) and softens waves. Without them a forest can become an urchin barren, where hungry urchins persist for years. The thin thread is the otter's small share of the bay, and the stone under the hat is what that share was holding up. The gods, dates, storm and sheltering hands are invented. The hidden colony echoes the few dozen otters found surviving off California.
+[Story](../myths/smallest.md) · Sea otters are a keystone species: few in number, large in effect. They eat urchins, and urchins eat kelp. Where otters vanish, urchins can graze a kelp forest to bare rock, and the fish and shellfish that lived on it go too. The tale carries this as one hair-thin thread from which every cable hangs. Otters do wrap themselves in kelp to sleep, crack prey on stones, and compete with people for abalone, the ear-shell. They have been moved back to old waters, with many early deaths. Amon Bay, the hands and the twelve years are invented.
 
-**Transfer prompt** — A hospital wants to cut the job that appears least often in its records. What should it find out before it does?
+**Transfer prompt** — A firm cuts the post that does the least measurable work, and a year later three departments fail. What should it have traced before cutting?
 
-**Boundary** — Not every rare species is a keystone, and most removals do less. Otters are not the only check on urchins: sunflower stars and disease matter too, and kelp also fails in warm water. Returning otters does not always bring the forest back, and they do reduce abalone catches.
+**Boundary** — Not every rare species is a keystone, and not every lost otter means a lost forest. Storms, warm water, disease and other urchin-eaters matter too. Recovery can stall for decades, and returning otters really do leave fewer abalone to catch.
 
 ## The Empty Mill
 
@@ -82,11 +82,11 @@
 
 ## One Supper at Quay
 
-[Story](../myths/river.md) · The bullwhip effect: in a supply chain, small changes in final demand grow larger at each step upstream, driven by delay, padded orders and forgotten deliveries. The baker's four sacks are the steady real demand. The soldiers' supper is the one disturbance. The two-week barge is the delay, and ten, fifteen, twenty-two, thirty-three is the amplification that turns into famine and glut. The gods, the towns, the figures and the final flood are invented.
+[Story](../myths/river.md) · This is the bullwhip effect in supply chains. Each town sees only the order from the town below, adds some for safety, and forgets what is already on the water. Two-week delays turn one small rise in demand into larger and larger swings upstream, then famine and glut. Hepsy's four sacks are the usual demand, and apart from one supper it never changes. The towns, the gods and the drowning of Quay are invented, and the scale is a myth's.
 
-**Transfer prompt** — A clinic runs short of gloves for one week. Months later the factory has doubled its shifts and the warehouses are full. What would you ask to see before blaming anyone?
+**Transfer prompt** — A clinic runs short of gloves for one day. Months later the factory has doubled its shifts and the warehouses are full. What did each buyer see, and what single number should they all have been shown?
 
-**Boundary** — Real swings are usually costly rather than deadly, and some chains smooth demand instead of magnifying it. Sharing true sales helps but does not cure it, because delay alone can cause swings. And sometimes demand really has risen. The flood belongs to the ploughed hills, not to the ordering.
+**Boundary** — Real chains damp the swings by sharing sales figures, shortening delays and counting orders in transit. Not every surge is an echo, since demand sometimes does rise. Extra stock is also sensible when supply is uncertain. The harm comes from adding it at every step, blind.
 
 ## The Still Needle
 
@@ -122,19 +122,19 @@
 
 ## The Goddess in the Still
 
-[Story](../myths/roses.md) · This is steam distillation. Water and rose oil barely mix, so each adds its own vapour pressure, and together they boil just below water's boiling point, far below the oil's. Therma's breath alone spoils the petals. With the river rising through them the scent comes over, condenses on cold rock and floats. The part that stays dissolved is rose water, rich in phenylethyl alcohol. The gods, the valley, the closing mountains and the unspoiled soup are invented. The scent comforts the sick and does not cure them.
+[Story](../myths/roses.md) · In steam distillation, water and a largely immiscible oil each contribute vapour pressure. Together they can boil below the boiling point of either liquid alone. This spares delicate scents much of the heat that would damage them. The cold beak condenses the vapours. Rose oil floats, while some fragrant compounds dissolve in the water, giving rosewater its own scent. The visible beads on the petals and the clean division of sweet from green are inventions.
 
-**Transfer prompt** — A flavouring breaks down before it boils, and it will not dissolve in water. How might you still carry it over as vapour, and what might stay hidden in the water you collect?
+**Transfer prompt** — A workshop needs to recover a water-insoluble solvent from oily rags. The rags scorch below the solvent's boiling point. How might a steam pipe, a cooled coil and a settling jar help?
 
-**Boundary** — The help comes only from liquids that hardly mix, and the oil needs some vapour pressure of its own. Steam still alters some delicate scents. The soup is a joke: a real still would curdle it.
+**Boundary** — The simple addition of vapour pressures assumes separate liquid phases. A liquid that mixes freely with water can behave quite differently.
 
 ## The Mended Beam
 
-[Story](../myths/beam.md) · A balance with unequal arms has a systematic error, or bias. It is precise and wrong. Ma'at's ten careful weighings repeat the error because she changes the lead and never the sides. When the loads trade pans, the error changes sign and shows itself. Weighers do this deliberately and call it transposition, or double weighing. Dissona's second scales reveal a conflict without saying which instrument is at fault. The gods, the trials and the weighing of claims are invented.
+[Story](../myths/beam.md) · An unequal-arm balance can give a repeatable wrong answer. Each load turns the beam according to its weight times its distance from the pivot. Even with the empty pans balanced, equal loads tip the longer arm down. Ma'at repeats the same arrangement ten times. When she exchanges the loads, the apparent winner changes. The knotted cord locates the fault. The mountain settlement, the feast and Jul's account of the breach are inventions.
 
-**Transfer prompt** — A bathroom scale gives you the same weight five mornings running. What has that shown, what has it not shown, and what could you change to find out?
+**Transfer prompt** — Two seedlings grow at different rates under two lamps. How could you test whether the advantage follows the seedling or its place on the bench?
 
-**Boundary** — Swapping pans exposes unequal arms. It does not expose a false pound, which is wrong on either side. Repetition is not useless either, since it reduces random scatter. And an unequal balance errs in proportion to the load, so it misleads only in close cases. Ma'at cannot tell which of hers were close.
+**Boundary** — A reversal alone cannot prove the loads equal. Slightly unequal loads can also tip the longer arm down both ways. Dissona's independent weighing matters.
 
 ## The Queen of No
 
@@ -146,35 +146,35 @@
 
 ## The Great Triangle
 
-[Story](../myths/triangle.md) · On a sphere the corners of a triangle add up to more than two right angles, and the excess grows in proportion to its area. So four times the land gives four doors, and three sticks in a field seem to close. Area and excess together give the size of the globe without leaving the ground. Ma'at tests her instrument by reversing and exchanging its parts: a fault in the ring would travel with it, and this one stays with the land. Dorn, the ring and its door are invented.
+[Story](../myths/triangle.md) · On a flat surface the corners of a triangle add up to exactly two right angles. On a sphere, great-circle triangles measured on the level have an excess proportional to area. Sefa's bread shows the flat rule, and the half and whole of Dorn show the growth. Exchanging and reversing instruments is how surveyors separate their errors from a real effect. Excess and area together give the size of the globe. Dorn, its people, its phoenixes and the hand's width are invented.
 
-**Transfer prompt** — Two clinic scales, one patient on each, read differently. The patients swap. What result would blame the scales, and what result the patients?
+**Transfer prompt** — A nurse's thermometer reads high for one patient. What could the nurse swap or repeat to learn whether the fault lies in the thermometer, the method or the patient?
 
-**Boundary** — The proportion is exact on a perfect sphere, and the Earth is slightly flattened. Real surveys must also correct for bent light and small sighting errors, which can hide the excess in modest triangles. Reversing an instrument exposes only faults that change when it is reversed.
+**Boundary** — On Earth the excess is about one second of arc per 200 square kilometers, so Dorn must be about as large as France, far too wide for real sight lines. Excess shows curvature, not a complete sphere. Swapping instruments cannot expose every error they share.
 
 ## The Hour of the Two Armies
 
-[Story](../myths/hour.md) · This is the two generals problem. Over a channel that can lose messages, no finite exchange of confirmations gives both sides common knowledge of a plan, because whoever sent the last message cannot know it arrived. The tale carries this in the riders, who mostly die carrying answers. The hundred riders are the practical way out: send many copies, commit, and accept a small chance of disaster. The gods, Issa, the elephants and the numbers are invented.
+[Story](../myths/hour.md) · In the two generals problem, either side can lose a message. Each reply settles one doubt and leaves the sender of that reply with a fresh one. No finite exchange guarantees common knowledge of the hour. Concord commits the east to march and gives the west a hundred chances to hear him. The two sisters, the bow carts and the wax suns are invented.
 
-**Transfer prompt** — You tap “pay”, the screen freezes, and no receipt comes. Why can't a further round of confirmations settle it for both you and the shop, and what could the shop do so that tapping twice is harmless?
+**Transfer prompt** — Two musicians in separate studios want to begin a live duet together. Their text messages sometimes vanish. What can a delivery receipt tell them, and what would they still need to know?
 
-**Boundary** — Copies help only if losses are fairly independent. One flood at the ford could take all hundred. The impossibility concerns guaranteed agreement over an unreliable link, not agreement in general. If delivery is certain within a known time, a single message is enough.
+**Boundary** — A hundred riders help little if one flooded ford stops them all. The tale gives no odds for success. A signal both armies were certain both could see would change the problem.
 
 ## The Three Orchards
 
-[Story](../myths/orchards.md) · The science is the law of large numbers and the gambler's fallacy. Each draw is independent, yet the shares settle towards a third each. The tenth apple shows that no debt is owed. The nineteen plums are never repaid, only swamped by later draws. Tyche could break the pattern only by choosing, as the infant monkey does. Amberley, its pebbles, the island and the Fates' fourth chair are invented.
+[Story](../myths/orchards.md) · The science is the law of large numbers. Each draw is independent and each fruit equally likely, so nobody can call the next, yet the shares settle toward a third each. The run of ten apples carries the gambler's fallacy: nothing is owed, and later draws swamp the run without cancelling it. Always choosing quince would break the pattern. Tyche is a Greek goddess of chance. Amberley, its barn, the cart and the fourth chair are invented.
 
-**Transfer prompt** — A fair coin lands heads eight times running. Is tails now more likely? After ten thousand more tosses, what has happened to those eight heads?
+**Transfer prompt** — A hospital cannot say who will arrive tonight, yet staffs the ward well all year. What does it know?
 
-**Boundary** — The proportions converge, but the counts need not. The gap between two heaps tends to grow in pebbles even as it shrinks as a share, so the heaps look level without being equal. The law needs independent draws with fixed, equal odds, which weather and prices often lack. It describes overwhelming probability, not a force acting on any single draw.
+**Boundary** — Only the shares converge. The gap between heaps, counted in stones, tends to grow, though ever smaller beside the heaps, so exact equality is not expected. The law also wants draws that do not sway one another much, and chances that stay fixed. When one shock moves every case together, large numbers protect far less.
 
 ## The Bearer of Heaven
 
-[Story](../myths/spheres.md) · Comparing sightings of the comet of 1577 from distant places, Tycho Brahe found that it shifted far less against the stars than the moon did. It was therefore beyond the moon, moving where solid spheres were supposed to be. In the tale, east and west quarrel over the moon and agree about the hairy star. Orbis, the brass heavens, the letting go and the speed of the world's change of mind are invented. Belief in solid spheres really faded over decades.
+[Story](../myths/spheres.md) · For centuries astronomers pictured the planets riding on nested solid spheres, with small circles added to account for their backward loops. The comet of 1577 showed almost no parallax. Observers far apart saw it against nearly the same stars, though the moon shifts. So it lay beyond the moon, where solid spheres should have been. The couple's drawings carry that measurement. They show only that the light was beyond the moon, and its path through every shell is the tale's own. The wheels predicted well, which is why everyone trusted the crystal. The characters and the sudden loss of faith are invented. The real change took decades.
 
-**Transfer prompt** — A beam has always had a post under it, and everyone says the post holds it up. What could you observe, without removing the post, that would tell you whether it carries anything?
+**Transfer prompt** — A team has run a costly nightly safeguard for years, and nothing has ever gone wrong. What would show whether the safeguard is the reason?
 
-**Boundary** — Nothing holds the planets up, but they are not free of force. Gravity bends their paths continually. The comet counted against solid spheres, not against an earth at the center. Tycho kept the earth there. The wheels predicted quite well, and a wrong picture can do that.
+**Boundary** — Letting go is a fair test only when failure can be survived, and some loads are real. Nor are the planets simply unheld: gravity bends their paths, and falling is part of how they stay up. The nightly turning is the earth's own.
 
 ## The Best of All Figs
 
@@ -186,11 +186,11 @@
 
 ## The Sails That Came Home
 
-[Story](../myths/sails.md) · This is survivorship bias. A sample made only of survivors shows where damage can be borne, not where it falls. Sophia sees holes at the edges because ships struck in the middle never return to be counted. The drowned fleet supplies the missing evidence. The idea is usually told through Abraham Wald's 1943 work on aircraft armour. Aster, its war and its numbers are invented.
+[Story](../myths/sails.md) · Survivorship bias hides the damage that prevents a ship from returning. Sophia sees hundreds of torn sails, all selected by the same voyage home. The fleet on the bottom supplies the missing observations. The paired knives, the cord that turns them back and the paper silk are inventions. The puzzle itself is remembered from Abraham Wald's work on bombers in the Second World War.
 
-**Transfer prompt** — A school surveys its graduates and finds that none of them struggled with first-year mathematics. Should it conclude that the course is harmless? Whom would you need to ask?
+**Transfer prompt** — A school asks graduating pupils which lessons nearly made them quit. Nobody mentions the first month. Whose accounts would you want before deciding to leave that month alone?
 
-**Boundary** — A clean place is deadly only if hits fall there too. If the enemy never struck the middle, the same white patch would mean nothing. Wald had to assume how hits were spread, and he estimated the losses without seeing them. Real survivors also carry some damage in dangerous places, so the two patterns never fit like a lid on a box.
+**Boundary** — A clean patch could also be hard to hit. The returning sails alone can't distinguish rare hits from deadly ones. Even the wrecks would tell less if their sails tore as they sank.
 
 ## The Face in the Copper Roof
 
@@ -215,3 +215,11 @@
 **Transfer prompt** — A recycler says a hot enough furnace will destroy the mercury in old lamps. What can the furnace change, and where will the mercury be afterwards?
 
 **Boundary** — In ordinary fire the elements stay put, but the weight in the pan need not. Lead gains weight as it yellows, because it takes in oxygen, and only returns to its first weight when none is lost. Some nuclei also change unprompted, as those in the spitting stone do.
+
+## The Narrow Kingdom
+
+[Story](../myths/narrow.md) · Newtonian gravitation predicted comets and led to Neptune's discovery from Uranus's wobble, yet could not account for the extra advance of Mercury's perihelion. Astronomers searched in vain for an inner planet, Vulcan. Einstein's general relativity accounted for the measured excess and also predicted how much the Sun bends passing starlight. At low speeds in weak gravity, Newton's rules usually suffice for ships, cannonballs and local tide tables. The gods, Saltreach, its ferry, and the chalked border are invented.
+
+**Transfer prompt** — A builder lays out a village footbridge with flat-ground geometry though surveyors know the Earth is round. Should the village tear down the bridge, or ask how long a span must grow before the curve matters?
+
+**Boundary** — The singularities general relativity predicts deep inside black holes may signal its own limits. Even ordinary tools, such as satellite clocks, sit outside Newton's border and need relativistic correction.

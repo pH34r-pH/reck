@@ -1,73 +1,129 @@
 # The Hour of the Two Armies
 
-Domes went into the pot in the fifth month of the siege. The governor of Issa had sold the gold off all nine, so the city boiled the plaster and called it soup. The Tall King's army filled the valley. Two armies had come to save Issa, one on the east hill, one on the west, each half as large as it needed to be.
+Naturally the first to see the armies come over the hills was the man whose business it was to look down. He sat on the roof of the city granary pulling a red peg out of a board for every sack that went out below.
 
-Expensive prayers went up first, bulls and cedar, then cheap ones, hair and shoes. Three nations went barefoot in one night, and Concord stood up inside the smoke.
+He stood up and spilled a fortnight down the tiles.
 
-He was the god of the handshake. Wherever two people meant the same thing, that was his flesh. He set a foot behind each hill, and the rivers still bend around the places.
+On either side of the valley a whole nation had come in arms. At home both nations were on their knees to Concord. He wanted to feel those two hills close in him like a pair of hands.
 
-“One army will be eaten,” he said. “Two in the same hour will win. I will make them as sure of each other as a man is of his own hand.” He had done it for every marriage there was.
+Already the men besieging the city were hauling their long carts round to face east. Each cart carried twenty bowmen. In an hour the teams could haul the whole line round to the west. Either army coming down alone would be shot to pieces.
 
-Baskets the size of harbors hung on the hips of Signa, who carries every message there is. The left one rang and shouted. The right was as full, and made no sound.
+Up the ladder came the governor with the little brass hands that stood clasped on her table whenever the two nations kept faith.
 
-“What is in that one?”
+“Give us one hour together,” she prayed.
 
-“The ones that did not get there.”
-
-“You will not need it here.”
-
-He could speak on either hill, for an army is of one mind. Between them he had only what was carried. Signa gave his first word, *dawn*, to a girl with a gray horse on the east hill.
-
-Elephants slept chained across the ford, forty of them, and she led her horse between their knees. By midnight the west hill had the word, and sharpened everything it owned. Concord waited for the hills to close in him like a pair of hands.
-
-They did not close. No captain in the east would go down on the strength of a girl who might be dead in the ford.
-
-“Then tell them she arrived,” said Concord, and a boy rode east. Now the east was sure, and the west sat with its swords in its lap, wondering about the boy.
-
-Supper in Issa that week was the governor's chair, good ox leather, cut in squares. After that she governed standing up.
-
-The dawns went by. Each evening Concord sent a new one, and word came back that it had come, and word went over that the word had come. Some nights the elephants woke. Then a horse came up the hill alone, and something soundless dropped into Signa's right-hand basket.
-
-Viewed from Issa it was bad. Smoke hid the hills from each other, but not from the walls. Every dawn the starving saw an army on the left, leaning forward, and an army on the right, leaning forward. Then both sat down.
-
-On the twentieth morning the people turned their backs and prayed facing the pot. A whole city was of one mind, Concord's own flesh, and its mind was that nobody would come.
+From the gutters came the happy knocking of children hunting pegs.
 
 * * *
 
-Poles were what Signa used now, two cedars across her shoulders, the right basket had grown so heavy. Concord lifted it off her and took out the riders one at a time.
+Any two who mean the same thing are the flesh of Concord. Down at the river mouth six hundred shipowners had spent the day quarrelling over which ship should lead the grain fleet up to the city.
 
-*He heard you.* *He heard that you heard.* There was the boy. There was the girl, on her eleventh crossing. Hardly one had died carrying the hour. They had died of the answers.
+By supper they had agreed to tow, smallest first. When they took hold of the towrope the arm of Concord lay along the coast from cape to cape. He drew the fleet through the narrows at a walk. The women ran singing to keep up with their own feet.
 
-“How many answers would be enough?”
-
-“I have carried them since there were two people,” said Signa. “I have not come to the last one.”
-
-He put the girl back, very carefully, and hung the basket on his own shoulder. It bent him.
-
-Icons of him hung on every captain's neck, two brass hands clasped. He shut his fist, and every pair snapped in half. It hurt him the way it would hurt you.
-
-“A hundred riders,” he told the east hill. “All tonight, all with one word. Let them bring nothing back.”
-
-“Then how will we know?” said the captains.
-
-“You will not. Nor will I. Go down at dawn.”
-
-All night the strap creaked on his shoulder, once for each rider lost. Past sixty he lost count, and then he did not know. Signa stood very close.
-
-The dark went gray. The east captains took hold of their half handshakes and went down.
+He could make any two as sure of each other as a man was of his own hand. He went up the river to do it.
 
 * * *
 
-Amok is the only word for the elephants. When the east army came roaring out of the smoke they tore up their chains and went through the Tall King's tents, and there, first light on its helmets, was the other army. Concord felt the hills close. He shouted, and snow fell off mountains in other countries.
+On the eastern hill the captain and his men were of one mind to come down at sunrise. Concord spoke out of ten thousand mouths at once.
 
-In the broken camp two captains, east and west, beat each other on the back.
+“Tomorrow at sunrise!”
 
-“How many reached you?”
+But he could only say what the mouths agreed to say. The men on the western hill had no hour yet. To get a word across the valley even Concord had to send a rider.
 
-“Four. One was swimming. Did you know?”
+Two sisters came up from the remount pens. The elder knew the ford in the dark. The little one could swim a horse.
 
-“No!”
+Concord pressed the rising sun into a cake of wax.
 
-They held their brass hands together. The halves came from different pairs and did not quite meet, and the sun came through. Concord bent down, the basket creaking on his shoulder, and looked at the gap for a long time. Every pair has been cast that way since.
+“Bring me back word that they have it.”
 
-In Issa they heard it on the left, then on the right, and they turned around. The governor pulled the gates open herself. The sun was one finger above the hill. She sat down in the road, in the light, and somebody put bread in her lap.
+Down went the elder sister under the bank, across a mile of open gravel under the bows and up the western hill. The captain took the wax and read the hour.
+
+“Tell them yes.”
+
+* * *
+
+She rode back with an arrow in her calf and the yes safe in her mouth.
+
+“Up!” cried the eastern captain.
+
+Across the valley the western captain sat down.
+
+“If they shot her on the way back, the east won't know I said yes.”
+
+The elder sister changed horses and rode west again.
+
+“They got your yes.”
+
+The western captain jumped up and buckled on his sword.
+
+On the eastern hill ten thousand men were sitting down again.
+
+“Does the west know we got their yes?”
+
+On the western hill the girl tugged at the captain's sleeve.
+
+“Send back and tell them I got here,” she begged.
+
+The western captain looked across at the sun already whole above the eastern hill. He took off his sword and gave her the belt to bite on while they drew the arrow out.
+
+* * *
+
+For each new dawn Concord stamped a fresh sun. This time he had every answer put in wax. He called up Signa, who carries everything sent and knows how much of it goes astray.
+
+“Keep count for me. I will have both captains certain down to the last reply.”
+
+They buried seven riders under the bank in a single night. The elder sister came back east on a litter. When six answers got through in a row he cried for the seventh with such force that the grain fleet miles below went hard against the bank.
+
+From the granary roof they could see the patch on the little green sail in the lead. The governor pulled the last peg herself. Afterwards she went down among the bins to read the tally on each one. The children were eating the paste that held the tallies on.
+
+* * *
+
+Signa set a wicker basket at his feet.
+
+“Here are the ones that never came.”
+
+He had to get both arms round it to lift it to his knee.
+
+Some of the wax still bore the marks of teeth where a rider had wanted both hands free. Two cakes had melted together in a fire. He picked out one with a good clear sun on it and under the sun in a fine small hand, “Your last answer came.”
+
+He turned it over. On the back was room for one more answer.
+
+He sat a long while with his thumb in that hollow.
+
+“Then I shall go down the hill unsure,” he said.
+
+* * *
+
+He called for a hundred riders and gave them all one hour.
+
+“Tomorrow at dawn. We come down from the east whatever happens. Ask for no answer at all.”
+
+The little sister led them out. Some rode over the gravel and some swam their horses under the willows. He heard the bowstrings go and longed to call out for a count.
+
+Instead he slipped his arm through the handles of the basket. With his free hand he helped the eastern captain buckle on his sword.
+
+The elder sister woke to the sound of men laughing. All along the ridge the cooks were going round with the good meat they had been saving for the march home. One brought her a rib with the kidney still in it.
+
+“Where's our little one?”
+
+Nobody could tell her. She ate the kidney hot and wrapped the rib in a dock leaf.
+
+Below them the carts stood axle to axle facing east. Concord could have counted the arrows in the quivers. Of what would come over the western hill he knew no more than the girl did.
+
+* * *
+
+Scraps of cloud went pink. Still he did not know.
+
+At dawn both armies rose together.
+
+Oh, the feel of those hills closing in him! The teams were still turning when the west took the carts from behind. The bowmen threw down their bows. The east broke the ring at the river gate and in came the little green ship with the whole grain fleet in tow.
+
+On the granary roof the children drove red pegs into every hole in the board. At the ford the elder sister heard a great blowing in the willows. A wet nose parted the leaves.
+
+Over the horse's ears came the voice of the little one.
+
+“Is there any of that for me?”
+
+And there the two sat knee to knee in the morning sun gnawing a rib between them.
+
+Concord carries the basket still. Of the greatest agreement he ever made he had been very nearly sure. He knows now that very nearly was as close as he could come. Every pair of brass hands since that dawn is cast with a gap.

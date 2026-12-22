@@ -1,57 +1,115 @@
 # The Goddess in the Still
 
-Gallows wood was burned for the sick in the valley of Oum, the rest having gone for coffins. The valley ran between two mountains whose ridges were cut to match, tooth and gap, as if the world had been fastened there once and come undone. Roses grew up both sides. The plague came up the middle. The dying begged to smell something besides themselves, and a rose lasts a day.
+Directly through a crack in the ice came a hand with a glass of water. Therma took the hand. For a little while she held it between her two cold hands and pretended she could feel the fingers coming round to life.
 
-Censers were swung empty from every roof. Forty thousand growers prayed to Therma, who is heat, to draw the scent out of the rose and make it stay. Everyone knew what she had done. She had loved a frozen sea and the forty towns beside it, and had poured out all her warmth at one pouring, and left a white place on the coast. They prayed anyway, and the clank reached the ice where she hid.
+“Please,” said the owner of the hand. “I want the glass back. There's a hundred to drink yet.”
 
-Rivets of ice held her cave shut, driven from the inside. In her lap was an old wooden bowl, the one thing from that coast she had not ruined. She had not dared to hold it since. Her hands lay palm up on either side.
+In the valley of roses they were passing water through holes knocked in the sickhouse walls. In that plague year the rose growers prayed to Therma by the tens of thousands and every hole opened into her cave.
 
-“No,” she told the forty thousand. “Ask the cold. The cold is careful.”
+How she wanted the warm squeeze of thanks that used to come back up her arms.
 
-Rice came through a crack in the wall. In Oum they put a grain under each dead tongue and give the dead to the river, and the river, a god, also named Oum, had kept the grains. Now he put one long brown hand through. She looked a good while at the hand before she looked at what it held.
+She gave the glass back to the girl.
 
-“That is today,” said the river. The rice covered her feet.
+“Tell them no.”
 
-* * *
-
-Supper boiled over in every pot in Oum, and by this they knew she was coming. The growers heaped the west side’s roses in the quarry, bees and all, and ran. Therma breathed on them as one breathes on a window. The roses sagged, and kept what they had. She gave them one breath more, and they stank of burnt jam, and the bees fell out of the air.
-
-“Ridiculous,” said the river, sitting up with rice in his beard. “All that way, for jam.”
-
-“I touch a thing and it is spoiled.” Her hands were in the air again. “You should know it.”
-
-“I do. That was my sea you boiled. I come down every day to a white beach and say my name, and nothing says it back.”
-
-All those years she had counted the towns. She had not once counted the river.
-
-Kisses mend nothing, but gods give them for the usual reason. She put her mouth to his wet forehead, and the top of him went up, white, without a sound. She cried out, for she had seen that whiteness before.
-
-It drifted in among the unpicked eastern roses. When it rolled back it was still the river, grumbling, with a rose in his mouth.
-
-She breathed in. It was not jam.
+They wanted the oil of their roses. A dab under the nose for the sick, a dab in the hollow of the throat for the dead. They had used up even the little store that brides put by against a husband who smelt of his trade.
 
 * * *
 
-Dirges were the only slow songs they had in Oum. All night forty thousand people hummed them and carried down the east side, the last of the roses. The river lay down underneath.
+All night the valley sang the deeds of heat. At dawn they came to the verse about the mountains and Therma looked down through the floor to see how her mountains did.
 
-“I may boil you too,” said Therma.
+Under a thousand leagues of snow she kept the rock running. It went in broad red folds, each carrying a forest on its back. Where two folds met there was a new white peak for the herdsmen to steer by.
 
-“You boiled the sea alone,” said the river. “I am coming with you.”
+How well it went with them so long as she kept a mile of rock between her hand and theirs.
 
-So she did not breathe on the roses at all. She put her hands under him and lifted, as one lifts a sleeper, no faster than the humming.
+Once the forty towns of the frozen White Sea had begged her to warm them. She had given them all she had and boiled the sea and killed them every one.
 
-Grinding came from overhead. The river was rising through the roses in one long white breath, and what they had refused her they gave to the two of them. The mountains leaned in to smell it until the ridges met, tooth into gap, and Oum was shut. She waited for the place where she would have to push, and it never came. Then the white breath touched cold stone, lost its nerve, and came down as rain.
+Whatever she touched she ruined. She sat with an old wooden bowl in her lap and let the girl's hands go cold.
 
-Avgolemono is a soup of rice, lemons and eggs, and one breath too warm it curdles and is fit for pigs. An old woman had left a pot out for the pickers. All night it stood against the goddess’s knee, and it never curdled.
+Then the singing broke off in the middle of a word.
 
-Nobody told Therma. She was feeling about for the bowl to catch the rain, and had it in her hands before she remembered them. She waited for the smell of char. It was roses, and on top of the water, gold and whole, floated the east side of Oum.
+The girl had slid down the side of the great stone water tank into the dust. A hundred hands came out through the holes for the glass. When they drew back empty the singers ran to take her place.
+
+Therma came down with the bowl tucked in her apron.
 
 * * *
 
-Defeat is not the word for the plague, which went on until autumn. But the mountains let go, tooth by tooth, a gold drop went into every house, and nobody else died smelling himself. They wept. Then they sniffed again and frowned. The wet green part was missing, the way a rose smells before anyone is up.
+The growers had a great copper still for making strong drink. Whenever they warmed wine in it, a cloud rose and went down the long beak of the lid. Where the beak ran through the cold water of the tank the cloud turned back to drops. Out they fell into a little white dish, strong enough to lay a shepherd flat.
 
-“I have that,” said the river. “It will not come out of me.”
+Now on a tray full of holes inside the pot they spread the last roses of the year. There was no water under the tray.
 
-The old woman was shivering. Therma held both her hands until they were pink. Then she emptied the last of the river from the bowl and went down the valley with him.
+Therma slipped one hand under the pot. No taller than a woman, she had to stand on tiptoe to see in at the little horn window.
 
-The third evening they came to the white beach. He said his name, and nothing said it back. But she had forgotten to keep her hands to herself, and the wet went up off the stones wherever she walked, and all along that shore it smelled of roses, the way they are before anyone is up.
+As the copper warmed, beads of yellow oil came out on the petals. She waited for the oil to rise.
+
+It ran through the holes and lay at the bottom.
+
+She gave it a little more heat. One bead began to dance. A wisp rose off it. The bead went brown.
+
+Out of the beak fell a drop and a little boy with his nose right in the dish drew back crying that somebody had burnt his dinner.
+
+* * *
+
+If she could have the oil up in one great breath it would be away before it had time to burn.
+
+She drew the red rock up under the pot.
+
+The solder ran out of the beak. Through the open seam the black breath of the roses blew across the tank and in at every hole in the wall.
+
+They carried the sick out into the fields on doors lifted off their hinges. On the first door lay the girl with her fingers still crooked to hold a glass.
+
+Therma let the red rock sink.
+
+“Take them away from me,” she said.
+
+* * *
+
+The growers tipped the smoking roses out on the stones and called for Oum, the river that fed the tank, to wash the foulness away.
+
+At the first swell Therma's wooden bowl slipped from her apron and went sailing out among the cinders. At the second it turned about. On the third it came back to her full of river, with a wet pink rose plastered over a split in the wood.
+
+“Oum,” she said into the bowl.
+
+“Oum,” came the answer, very pleased.
+
+She went to pick the rose off and stopped.
+
+Deep in the split a cinder still shone red. Just above it a little steam came off the water. It lifted one petal, slipped out and let the petal down again.
+
+Therma put her nose to the place.
+
+There was the rose.
+
+She lifted the flower clear. She smelt hot wet wood. She laid it back on the water and waited for the petal to lift.
+
+There it was again, a whole summer of roses. Under her thumb the rim was cool enough for a child to hold.
+
+“Will you go up with me?”
+
+* * *
+
+Oum licked the soot out of the pot and lay down under the tray. Therma picked the pink handfuls out from under the black crust and spread them on it herself. She pinched the seam shut.
+
+Very gently she warmed the river. Before he was hot enough to boil on his own, a mist went up through the holes and in among the petals. One by one the gold beads dwindled as the steam carried the oil away.
+
+Down the cold beak came drop after drop. In the white dish the gold gathered on top of the clear water.
+
+The boy dipped a finger in the gold and laughed. Then he sniffed again.
+
+“Where's the green?”
+
+Every one of them missed the sharp green bite that came first when you buried your nose in a rose at dawn. They skimmed off the oil with a feather and there was the green in the water underneath.
+
+They poured the oil back and stirred hard. Up came the gold as sweet as ever. Oum had kept the green.
+
+With the feather they went from door to door along the furrows. There was enough for the living and enough for the dead. At the touch of the feather the girl opened her mouth to breathe in more.
+
+* * *
+
+Therma's cave of ice stands empty. She sleeps by the tank and in the mornings she warms one stone for the girl who sits there to mend the picking baskets.
+
+Every year when the first gold comes over they carry the dish high through the valley and all the children march behind it blowing on hollow stalks.
+
+While everybody is looking at the gold the girl slips a glass through the crook of Therma's arm. Her warm fingers give Therma's thumb a squeeze.
+
+In the glass is the smell of the valley before the sun comes up.

@@ -37,7 +37,7 @@ A slain god needs a rebirth to return. A fulfilled god can appear as a guest at 
 
 ## The cycle
 
-Twenty-seven tales, written or rewritten on 21 December 2026. The last column shows what two readers called each shape without being told the plan. It describes the short versions. *Guest*, *Every Word* and *Copper Roof* have since been replaced by longer ones, and the two newest have not been read blind.
+Twenty-eight tales. The last column shows what two readers called each shape without being told the plan. One name means they agreed.
 
 | Tale | The god is certain that | What refuses | Planned shape | Read as |
 | --- | --- | --- | --- | --- |
@@ -48,10 +48,10 @@ Twenty-seven tales, written or rewritten on 21 December 2026. The last column sh
 | [The Night of No Lamps](lamps.md) | If she receives nothing, nothing was sent | A lamp she lit herself is missing | Man in Hole | Man in Hole |
 | [The Bell at Upper Teth](bell.md) | A sound is somebody | The wind | Boy Meets Girl | Boy Meets Girl |
 | [The Kingdom Without Hunger](hunger.md) | Give him a mark and he will hit it | An empty book is not a full plate | Old Testament | Old Testament |
-| [The Smallest Guest](smallest.md) | A thread's weight is its worth. One cut can only help. | The otter | New Testament | Man in Hole |
+| [The Smallest Guest](smallest.md) | A thread's weight is its worth. One cut can only help. | The otter | New Testament | Man in Hole / Boy Meets Girl |
 | [The Empty Mill](mill.md) | Wherever a thing strives, that is he | Nobody is in there | Which Way Is Up | From Bad to Worse / Which Way Is Up |
 | [The Guest at Low Ansel](guest.md) | There is a best way, even to sing | A gift with the wrong words | Boy Meets Girl | Boy Meets Girl |
-| [One Supper at Quay](river.md) | Every prayer should be answered at once | Barges nobody can see | From Bad to Worse | From Bad to Worse |
+| [One Supper at Quay](river.md) | Every prayer should be answered at once | Barges nobody can see | From Bad to Worse | From Bad to Worse / Old Testament |
 | [The Still Needle](needle.md) | Whatever strays, he can set right at once | The ship answers late | Man in Hole | Man in Hole |
 | [Four Words for the Mountain](rhyme.md) | What she leaves out never mattered | Skell | Creation Story | Which Way Is Up |
 | [The House of Every Word](shelf.md) | Nothing kept is lost. Forty hands cannot be wrong. | One sleepy monk | From Bad to Worse | Icarus |
@@ -59,17 +59,18 @@ Twenty-seven tales, written or rewritten on 21 December 2026. The last column sh
 | [The Goddess in the Still](roses.md) | Whatever she touches is spoiled | She need not do it alone | Man in Hole | Man in Hole |
 | [The Mended Beam](beam.md) | Her balance is true | One arm is longer | Old Testament | Old Testament |
 | [The Queen of No](bees.md) | Where there are two answers, somebody must be stopped | This time it is herself | Boy Meets Girl | Boy Meets Girl |
-| [The Great Triangle](triangle.md) | Any fault she finds is her own | It stays with the world | New Testament | New Testament |
+| [The Great Triangle](triangle.md) | Any fault she finds is her own | It stays with the world | New Testament | Cinderella |
 | [The Hour of the Two Armies](hour.md) | He can make any two perfectly sure of each other | The last answer never comes | Man in Hole | Man in Hole |
 | [The Three Orchards](orchards.md) | Nobody can know what is coming | Three equal heaps | Which Way Is Up | Which Way Is Up |
-| [The Bearer of Heaven](spheres.md) | If he lets go, it will all come down | It was never held | Cinderella | Cinderella |
+| [The Bearer of Heaven](spheres.md) | If he lets go, it will all come down | It was never held | Cinderella | New Testament |
 | [The Best of All Figs](fig.md) | The best should be all there is | The rust is being improved as well | Boy Meets Girl | Man in Hole |
-| [The Sails That Came Home](sails.md) | What is before her is enough | What never came back | Man in Hole | Man in Hole |
+| [The Sails That Came Home](sails.md) | What is before her is enough | What never came back | Man in Hole | Cinderella |
 | [The Face in the Copper Roof](lightning.md) | The world runs from her or falls down | Something comes to meet her | Cinderella | Boy Meets Girl |
 | [The Four Keys of Ananke](locks.md) | A thing properly locked is safe forever | A ring of people, each waiting for the next | Boy Meets Girl | — |
 | [The Children of the Crucible](crucible.md) | Anything can be made into anything, if the fire is right | Fire never reaches the heart of the grain | Cinderella | — |
+| [The Narrow Kingdom](narrow.md) | One rule moves everything there is | The nearest bend of the little star's loop | Man in Hole | — |
 
-Still to come: **The Narrow Kingdom** (a ruler who loses the stars and keeps the ferries, kernel ready), **The Second Thunder** (two courts, one storm, separate histories). Praxis is still at the wheel in Low Ansel. A later tale may get him out.
+Still to come: **The Second Thunder** (two courts, one storm, separate histories). Praxis is still at the wheel in Low Ansel. A later tale may get him out.
 
 ## The spine
 
@@ -90,15 +91,21 @@ The canon is kept the same way. `chronicle/canon.json` holds the gods, the order
 
 ## How long
 
-Longer than nine hundred words. Three tales were written again at 1,400 to 2,000 words, by Claude and by GPT, and two judges, one of each, compared them with the short versions without knowing which was which.
+Longer, when the room goes to showing how a thing works before it breaks. Each tale was written again at 1,200 to 2,000 words by a writer who had not seen the short one. Two readers, one Claude and one GPT, compared the two without knowing which was new. A long version goes in only if it is better.
 
-| Version | Clear at one hearing | Rises and falls felt | Pace |
-| --- | --- | --- | --- |
-| Claude, short | 3.3 | 4.0 | 3.3 |
-| Claude, long | 4.8 | 5.0 | 4.5 |
-| GPT, long | 3.5 | 3.8 | 3.7 |
+| Writer of the long version | Tried | Both readers preferred it | Split or tied | Both preferred the short one |
+| --- | --- | --- | --- | --- |
+| Claude | 7 | 6 | 1 | 0 |
+| GPT, first draft | 7 | 1 | 2 | 4 |
+| GPT, second draft, after readers' notes | 6 | 4 | 1 | 1 |
 
-Scores are out of five, averaged over three tales and two judges. The long Claude version came first in five comparisons of six. Length helped when it was spent on showing how a thing works before it breaks. It hurt when it went on side trips that never came back. This is three tales and two machine readers, so treat it as a strong hint. Shapes with more turns get more room, and `tools/spine.py` has the ranges.
+The short versions were all Claude's, and one of the readers was too, so treat this as a strong hint and not a finding.
+
+- **What length is for.** Flatbread and an apple in *Triangle*. The ten apples under Sib's palm in *Orchards*. The thing working, plainly, once.
+- **What it is not for.** More machinery, more small scenes of equal weight, a slow start.
+- **A second draft is worth more than a longer one.** Notes that helped: cut side business whole, start the trouble inside 150 words, choose the two moments that matter and slow down there.
+
+Shapes with more turns get more room. `tools/spine.py` has the ranges.
 
 ## The shape of a story
 
@@ -121,7 +128,7 @@ A tale is complete when all five of these are on the page:
 4. Something is different for good.
 5. The ending answers the opening.
 
-Each reader graphed every tale and checked the five points. They matched the planned shape in 19 and 19 tales of twenty-five, and agreed with each other in 23. Each marked two tales incomplete. Both chose *The Swiftest Ship*, whose question is left open on purpose. One added *The Empty Mill*, for the same reason, and the other *Four Words for the Mountain*, where Forma has her chance to turn and refuses it. Readers here were language models. Try the tales on people.
+Before the longer versions, two readers graphed twenty-five short tales and checked the five points. Each matched the planned shape in 19, and they agreed with each other in 23. Each marked two tales incomplete. Both chose *The Swiftest Ship*, whose question is left open on purpose. One added *The Empty Mill*, for the same reason, and the other *Four Words for the Mountain*, where Forma has her chance to turn and refuses it. Readers here were language models. Try the tales on people.
 
 ## Steering by chance
 
@@ -136,42 +143,43 @@ To write a new tale:
 1. Add it to [`canon.json`](../chronicle/canon.json) with `"planned": true`, giving its gods, its shape, its kind of ending and what it comes after. Write the plot into `tools/kernels/SLUG.md`: the certainty, the fact, and what must happen.
 2. For the arc, draw cards with `python tools/draw.py --cards 1`. It deals three from [the tarot reader](https://tarot.ph34r.dev). Read them as beginning, turn and end. Keep the first draw.
 3. Build the full kernel with `python tools/canon.py kernel SLUG`. Give a fresh writer that and the [brief](../tools/brief.md), and nothing else.
-4. Mix the writers. Different model families bring different voices. GPT's drafts read like ballads, with more comedy and more detours. Claude's hold the plot tighter. Gemini has not had its turn yet.
+4. Mix the writers. Different model families bring different voices. GPT's drafts read like ballads, with more comedy and more detours. Claude's hold the plot tighter. Gemini's are full of people and talk, once it is told not to explain and not to open every sentence on a participle.
 5. Have a different model audit the tale against the canon, for contradictions, wrong science and lost listeners.
 6. Move it into `myths/`, add its facts and names to the canon, and run `python tools/canon.py ledger` and `python tools/canon.py check`.
-7. Have readers who do not know the plan draw the curve.
+7. Have readers who do not know the plan draw the curve and say where they were lost. Give the writer their notes for one second draft.
 
 ### Seeds of the cycle
 
 | Tale | Noun | Stems |
 | --- | --- | --- |
-| *The Death of the Fire Within* | coil | sou ski for por kel lab int lit ena |
+| *The Death of the Fire Within* | asterisk | tra mon wom qua rac fav alr foc pro bre rai eff aud |
 | *The Last Petition of the God Between* | turret | end top rem pay ite dod law aud vin ask |
-| *The Longest Road* | ash | con blo cen iri ban sch did lif fun |
+| *The Longest Road* | flare | aff phi fou rep ano ask who asp gen pro sim men por sea ren dra |
 | *The Swiftest Ship* | opinion | bra del sic wee ope med vec vot gal bru |
 | *The Night of No Lamps* | hemp | opp own bef ass com lat she bec act |
-| *The Bell at Upper Teth* | sushi | ban con rec gen aid dav pre est sel oil |
+| *The Bell at Upper Teth* | pleasure | fee mon cat vec asp rea her cer wom beg acr rep bus hop ope chi |
 | *The Kingdom Without Hunger* | velvet | var joy vol mag min des aol bac for vis |
-| *The Smallest Guest* | key | whe jos sho ini ant ceo ele pro ess pos |
+| *The Smallest Guest* | trouble | tra ano par sit dir fas abu sta vie goo ark vhs mar hor inc bio |
 | *The Empty Mill* | tie | sec bet upd obj cyc sto reg imp kin iow |
 | *The Guest at Low Ansel* | veterinarian | lin sui pos lcd zer sol see ple nee raw per thu dev req sci mon |
-| *One Supper at Quay* | bank | swi con mer evi kee dig pla def vie |
+| *One Supper at Quay* | grass | tec fil nav cor exp amp spi gen ent liv con com new |
 | *The Still Needle* | oxygen | dev vis car lan win suc ama und pov clu nuc |
 | *Four Words for the Mountain* | richard | alb dis fix fac car ref las con auc mea |
 | *The House of Every Word* | pressure | era cha int tha int tec cha tai res fel fac tha wel |
 | *The Bowl of Broth* | tractor | alb com shi cvs des siz bot app wal mir |
-| *The Goddess in the Still* | zipper | gal cen riv ric sup rid kis dir gri avg def |
-| *The Mended Beam* | aftermath | fot che cal sub mot tif dri can net cul |
+| *The Goddess in the Still* | tank | dir tes dev plo pro sea mon ram wet for dil wea sea |
+| *The Mended Beam* | men | fal ger tot plo pou see cha ord jul pai cam rep who |
 | *The Queen of No* | cherry | fle can wis whe man pla lis fea pur sel |
-| *The Great Triangle* | alarm | dru inc bla fel adv pho dat man bud fac ass |
-| *The Hour of the Two Armies* | governor | dom exp bas ele sup vie pol ico cre amo |
-| *The Three Orchards* | thursday | mer ron all typ cor sui mon inf nud cor |
-| *The Bearer of Heaven* | gauge | pre pet cau gul may tel aut saf mor son |
+| *The Great Triangle* | trick | pio nee cap con put coo bas gar mus you fic sui app lov she sta |
+| *The Hour of the Two Armies* | dashboard | nat sec any pro min phi day hel aid lea cov spe scr |
+| *The Three Orchards* | blue | hop pen com pre bri tal cla obs out bul asp pro mov gua |
+| *The Bearer of Heaven* | wasp | app ind clo ira dat hit cre mov bon mas gui bik sen wit wri ana |
 | *The Best of All Figs* | kick | mer tur ken str old nan sho fav pro med |
-| *The Sails That Came Home* | hubcap | sha cha con tue hou gen opt doo con per |
+| *The Sails That Came Home* | viscose | lin art els ado hoc bas com rel new dev hea bac try |
 | *The Face in the Copper Roof* | armenian | mis ind gra stu air tra bel wri auc cla fat mee raw wal mil req |
 | *The Four Keys of Ananke* | patch | blo lis cov mac win hil emp cor spe lea cac per pea exp can dev |
 | *The Children of the Crucible* | show | con hil sim pro too bec can nfl whe war asi con ope nat min vio |
+| *The Narrow Kingdom* | dime | add rec fin tem inc rus kin per int peo who equ wit |
 
 A few stem words were changed in editing, where they read as slips.
 
@@ -183,6 +191,7 @@ A few stem words were changed in editing, where they read as slips.
 | *The Great Triangle* | Two of Nibs, Three of Lamps, Justice reversed (The Borrowed Light) |
 | *The Four Keys of Ananke* | Nine of Shards, Three of Vaults reversed, Two of Shards (The Blackwall Meridian) |
 | *The Children of the Crucible* | Page of Garlands, Three of Favours reversed, Ace of Favours reversed (The Courtesy of Knives) |
+| *The Narrow Kingdom* | The Hierophant reversed, Ten of Seeds, Death reversed (The Far Orchard) |
 | *The Queen of No* | Ten of Lenses, King of Sparks reversed, King of Stones (The Morning Meridian) |
 
 *Spheres*, *Fig*, *Sails*, *Broth* and *Smallest Guest* keep the plots that five earlier draws suggested.

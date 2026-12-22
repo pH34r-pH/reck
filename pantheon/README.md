@@ -39,6 +39,7 @@ A god is a concept perfected and given a body by the belief of multitudes. Each 
 | Concord | Agreement | Makes two of one mind. Over a dangerous road he can only make them nearly sure. |
 | The Swarm | Collective choice | Many small voices, one body. Two equal goods can stop it dead. |
 | Chrysopoe | The crucible, and all that came of it by accident | Swore that lead could be gold, and was right, at a ruinous price. |
+| Kinetos | Everything that moves, by one rule | Lost the stars by a hair. Drew his own border, and is wholly to be trusted inside it. |
 | Oum | A river, and what dissolves in it | Carries away the dead and keeps what the rose loses. |
 
 ## Recurring desires and finite offices
@@ -65,7 +66,7 @@ These are casting proposals. A name drawn from a living tradition is a research 
 
 - **Primordials** — Enki (craft), Nammu and Nun (distinct origin traditions), Kāla (time), Wújí (undifferentiated possibility), Papatūānuku (material interdependence). Earlier design names Aion, Topos, Metra and Logos remain available for duration, geometry, symmetry and logic.
 - **Titans** — Helios (radiation), Prometheus (technical knowledge), Hephaestus and Ọ̀gún (distinct traditions of metalwork), Agni (fire), Vāyu (flow), Raijin and Léigōng (storms), Tāwhirimātea (weather), Itzamna (calendrical knowledge), Huitzilopochtli (solar dependence). Greek court structure supplies one literary convention among many.
-- **Physical houses** — Gravitas, Énergie, Entropie, Feld, Quanta, Relativität, Gene and Evolutio. Earlier sketches Gravon, Therma, Entropia, Flux, Volta, Kinetos and Nucleon remain working titles. Do not assign a fresh god to every translation.
+- **Physical houses** — Gravitas, Énergie, Entropie, Feld, Quanta, Relativität, Gene and Evolutio. Earlier sketches Gravon, Entropia, Flux and Nucleon remain working titles. Therma, Volta and Kinetos have tales now. Do not assign a fresh god to every translation.
 - **Mathematical houses** — Śūnya, Jabr, Hisāb, Seki, Manāẓir, Lǐ, Logarithma, Vector and Tensor. Separate people, words, books and personified ideas in the historical record.
 - **Machine houses** — Bit, Signal, Noise, Codec, Kernel, Gradient, Feedback, Cache, Gossip, Consensus, Attention, Latent, Emergence and Alignment. Decide in each story whether a name such as Cache is an heir to Mnemos, an office or an independent claimant. Keep Nexus (connectivity), Emeris (collective effects), Selektos (selection) and Heurista (approximation) available for earlier lineages.
 

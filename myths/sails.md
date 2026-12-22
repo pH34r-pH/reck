@@ -1,43 +1,105 @@
 # The Sails That Came Home
 
-Shark teeth, eggshell, one bronze cap off a chariot wheel. The city of Aster laid such things on Sophia's altar, and from the wheel cap she told them the horses, the driver's beard and the ditch he was lying in, and there he was. She had not left her temple since the city was mud. What was before her was always enough. So when war came, and three hundred ships a month went out to the strait, the whole city climbed her steps and asked for one thing. Bring them home.
+Aster was at war at sea. It took three hundred ships a month and ten thousand boys to hold open the harbour gate. All the way up the temple steps the boys sang what their mothers were singing down at the looms.
 
-Chains as thick as oxen worked the harbour gate, and ten thousand boys stood in the surf and hauled on them, because the gate wished to be shut. That month two hundred and forty ships came through. The boys counted them aloud and went on holding for the rest, until their mothers walked into the water and undid their hands one finger at a time.
+“Bring us home, Sophia.”
 
-Conches blew, and the sails were carried up to her wet. Sophia laid them one upon another until they were a single cloth, higher than the hill, and wherever iron had gone through, light came through. The edges were a sky of holes. The heart was white and whole, a round place the size of a barley field.
+She wanted them home so badly she kissed each boy twice, once where the hair sprang up and once underneath it.
 
-“They strike us at the edges,” said Sophia, and Aster knelt, because it was beautiful. “Double the edges.”
+Artful as the boys were, they couldn't get a third kiss by going round again. She knew the whole boy from a lick of hair.
 
-Tuesday was the war's day in Aster, when nobody married or baked. They sewed. Bedsheets went into the edges, and the awnings off the fish market, so that the fleet put out smelling of mackerel. Two hundred came home. The new edges had held, and the sailmakers danced on the quay with needles in their mouths.
+“Out with you, little thief. Your mother wants her good shears.”
 
-Hounds began to collect at the end of the mole. They were the dogs of the men who were late. The mothers watched the horizon. The hounds hung their chins over the stones and looked straight down.
-
-A hundred and ten came home, and then forty-five. Sophia trebled the edges. She had grown to love the white place, the only part of the war that did not hurt to look at. She had it gilded, and it blazed like the cap of the sun's own wheel. She stood so tall on Aster's praying that swallows nested in her collar.
-
-General Hask climbed the steps in the ninth month, on his knees, with all that had come home. Eleven sails. He had sent out four sons and he brought her the sail of one.
-
-“From a wheel cap you told them the ditch,” he said. “Here is Pell's sail. Tell me the ditch for the other three.”
-
-Sophia took it in her hands. She knew Pell at once, his bad tooth, his singing, the girl. She reached through him for his brothers, and the cloth stopped at its hem. She reached through the great sail, all seven hundred, and every one of them was a man who had come home.
-
-Optimists said afterwards that she had gone out to fight. Everyone else saw her face, and it frightened them more than the enemy did. They prayed her back. A whole city hung on her like a gown sewn full of anvils, and she walked. The roof came off on her shoulders. She tore out the gold, stepped over the hounds at the end of the mole, and went in where they were looking.
+Down he went laughing to give them back. He'd cut himself a strip of the new sailcloth for a neckerchief. So sleek was the paper silk of Aster you could pull a whole ship's flag through the ring on your thumb.
 
 * * *
 
-Doors were opening and shutting down there, two thousand cabin doors, as the tide breathed. The fleet stood upright on its keels with its sails still up, waiting for wind. Every doubled edge was sound. Every sail was open in the middle.
+Once a grain of red sand came up on a heel to Sophia. She knew just where it came from. Out under the water a long red sandbar was growing across the mouth of the harbour.
 
-She laid them together until the holes ran into one. Then she held the gold over it, and it went on like a lid on a box.
+She drew the bar with her toe in the ashes. She drew the crooked way round the end of it. That night in a fog the corn fleet came in by the crook, two hundred deep ships with a hand to spare under each belly.
 
-Conger eels looked out of the helmets. She did not reach through a scrap for these men. She bent down to each deck and saw them, and it took nine days, and all that time no one in Aster knew anything at all.
+For the bread in their mouths the people gave her a pair of golden shoes. She hung them by their laces from a peg. What use had she for shoes? From any scrap laid before her she knew the whole. She took great pride in the dust on the threshold of her private door, deep enough now for the sparrows to bathe in.
 
-On the tenth morning the harbour stood up with her in it, weed to her elbows, the gold in rags.
-
-“Hask,” she said. “Off the Tern Rock, side by side. I have closed their doors.” Then she turned to the city. “I never went to look. Cut the edges loose. Bring me everything you have, and put it here.” And she struck herself over the heart.
+“Bring me one sail out of the fighting,” she said, “and I'll bring you home the fleet.”
 
 * * *
 
-Perfume went to sea with the next fleet, because Aster brought the cloth it had been keeping, naming shawls and the dresses of dead women, folded forty deep. The enemy's iron came down everywhere, as always, and in the middles it stuck.
+Out by the Tern Rock the enemy had planted great bows in the clefts. They shot a pair of knives joined by a cord. You could see the two blades wheel about each other in the sun and then a long tongue of paper silk would fly off a sail.
 
-Sophia stood in the surf among the boys with the chain across her shoulders, looking.
+The first ship home lost both lower corners of her sail coming round the rock. The full white belly still drew her along so fast the loom women waiting in the wash had to scatter.
 
-The hounds saw it first. They lifted their chins from the stones and looked out. One sail stood on the horizon, its edges in ribbons and its heart whole. Then nine. A boy began to count, and the mothers took it up, and the general, and at two hundred and forty their voices cracked and went on. The gate groaned to be shut, and the goddess leaned on the chain and roared the numbers with them. Two hundred and eighty. Two hundred and ninety. The whole edge of the sea was white, and still they were coming in.
+Up went her sail behind the altar. The women brought up the rest as they came in till Sophia sat knee deep in slippery white folds.
+
+She spread all two hundred and fifty sails over the roofs of Aster. Now the whole town could see where the knives went. Along the foot, along the head, down either side. Never in the middle.
+
+“Double the edges.”
+
+On every roof the women pinned down a second breadth and sewed it fast.
+
+* * *
+
+The next month two hundred ships came home. On the last one in, the boy who had borrowed the shears held up a corner of the sail to show his mother. The knives had gone through both thicknesses and taken his thumb.
+
+His mother tied his neckerchief tight about the stump. He wanted to know if he could still go to sea.
+
+“Can you haul?”
+
+He hooked his four fingers in the rope that raised the great sail behind the altar and up she went, shaking out her tatters.
+
+In the heart of her a great white round stood clear of every rent. Sophia loved that place. She could rest her eyes there while the women below her called out the names of the missing.
+
+She had it gilded. By the light of that gold the boy took another pair of kisses.
+
+* * *
+
+This time Sophia herself drew the thread. All round the sea they prayed to her and the strength of their praying ran out of her hands in a shining cord. She bound the edges of the sails with it. A knife striking that border flew back to the rock.
+
+Each month the enemy set more bows in the clefts. Each month she made the border broader and fewer ships came home.
+
+The boy's mother knew his ship by the red tail of his stained neckerchief flying from the mast. She picked him out among the thirty-six that came home in the ninth month.
+
+In the tenth she counted thirty and went on standing in the water till the lamps on the rock went out.
+
+Ten fleets of three hundred had gone out. A thousand sails in all had been carried up the steps to Sophia.
+
+For once she wanted the others.
+
+* * *
+
+She took the shoes down off the peg. The sparrows flew up in a cloud. For the first time in her life Sophia went out of her temple to look.
+
+At the harbour gate she stepped down into the strait. The sea rose over the quays of Aster and washed the feet of the bowmen in their clefts.
+
+Below her stood the drowned fleet, upright on their keels in the soft red sand.
+
+She walked down one long street of ships and turned into another. Above her head a little red rag stirred.
+
+She knew the whole boy from that scrap.
+
+Head down on the foredeck he lay, four fingers still hooked in the rope. Over him hung a perfect shining border. Through the heart of the sail she saw the rock.
+
+She went aboard the next ship. Through the heart of the sail she saw the rock.
+
+Two thousand ships of Aster lie there off the Tern Rock. In every sail the same great hole. Straight through it the wind had gone and left the ship to drift broadside on to the teeth of the rock. She put her hand through the broken ribs of one.
+
+What she saw below fitted what she had seen above like a lid on a box.
+
+* * *
+
+One finger at a time she eased the boy's hand off the rope and took him up to his mother.
+
+Back up the steps they carried him between them. At her private door Sophia scuffed away the last of the dust. She set the shoes where she could step into them every morning.
+
+“I had to go and look,” she said.
+
+With the good shears she cut the gold heart out of the sail and laid it on the boy for a covering. His mother held the skein for her while she wound a shield of shining cord across the heart of every sail in Aster.
+
+* * *
+
+Try as they would, the bowmen couldn't spill the wind. The knives struck the woven hearts and came whirling back among the clefts. Before the bowmen could get down the back of the rock the boys were up the front.
+
+At evening Sophia came running along the sea wall in her golden shoes. She had been out to look. She caught the loom women by the waists and lifted them high enough to see clean out to sea.
+
+They counted aloud together. At two hundred and ninety-nine they had to stop for breath. And there she came round the rock, the last of the three hundred, homeward bound under a full belly of paper silk.
+
+From end to end of the horizon, ships!

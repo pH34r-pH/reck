@@ -42,6 +42,13 @@ def kernel(slug):
     old = ROOT / "myths" / f"{slug}.md"
     own = body + (old.read_text(encoding="utf-8") if old.exists() else "") + json.dumps([TALES[s]["facts"] for s in earlier], ensure_ascii=False)
     taken = [n for kind in ("people", "places") for n in CANON["names"][kind] if not re.search(rf"\b{re.escape(n)}\b", own)]
+    if old.exists():
+        # A rewrite must arrive where the old version did, because later tales stand on it.
+        out += [f"- **This tale must settle:** {fact}" for fact in tale["facts"]]
+        text = old.read_text(encoding="utf-8")
+        mine = [n for kind in ("people", "places") for n in CANON["names"][kind] if re.search(rf"{re.escape(n)}", text)]
+        if mine:
+            out.append("- Names that belong to this tale, to keep if you use what they name: " + ", ".join(mine) + ".")
     out.append("- Names already used for something else, so do not use them: " + ", ".join(taken) + ".")
     out += ["- " + rule for rule in CANON["rules"]]
     return "\n\n".join(out[:7]) + "\n" + "\n".join(out[7:]) + "\n"

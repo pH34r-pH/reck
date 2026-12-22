@@ -124,7 +124,7 @@ Praxis had stopped breathing. “Higher,” he said, “at the hiccup. There is 
 
 It got light. The little god had cut a twig of the wild pear to take home, and wrapped it in the wet handkerchief. He had his hat on and his hand on the door.
 
-Praxis had the wheel, and could not go after him. He could not tell him to sing, for a goatherd had sung back to him once, long ago, about centipedes, and Praxis had told him to go on, and that was the end of the song. He knew what telling did.
+Praxis had the wheel, and could not go after him. He could not tell him to sing, for a goatherd had sung back to him once, long ago, about centipedes, and Praxis had told him to answer, and that was the end of the song. He knew what telling did.
 
 There was a best way to sing that song, and he knew every stone of it. He sang his own half crooked. He went round. He came down where he should have gone up, and he put in the hiccup, and it hurt him like a tooth.
 
