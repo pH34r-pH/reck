@@ -37,7 +37,7 @@ A slain god needs a rebirth to return. A fulfilled god can appear as a guest at 
 
 ## The cycle
 
-Twenty-eight tales. The last column shows what two readers called each shape without being told the plan. One name means they agreed.
+Thirty tales. The last column shows what two readers called each shape without being told the plan. One name means they agreed.
 
 | Tale | The god is certain that | What refuses | Planned shape | Read as |
 | --- | --- | --- | --- | --- |
@@ -69,8 +69,10 @@ Twenty-eight tales. The last column shows what two readers called each shape wit
 | [The Four Keys of Ananke](locks.md) | A thing properly locked is safe forever | A ring of people, each waiting for the next | Boy Meets Girl | — |
 | [The Children of the Crucible](crucible.md) | Anything can be made into anything, if the fire is right | Fire never reaches the heart of the grain | Cinderella | — |
 | [The Narrow Kingdom](narrow.md) | One rule moves everything there is | The nearest bend of the little star's loop | Man in Hole | — |
+| [The Whole Road There](hill.md) | Take the better footing every time and you must come to the best | From here every step is a worse one | Cinderella | — |
+| [The Second Thunder](thunder.md) | The storm is his, and so is every clap | Six on one side of the mountain and nine on the other | New Testament | — |
 
-Still to come: **The Second Thunder** (two courts, one storm, separate histories). Praxis is still at the wheel in Low Ansel. A later tale may get him out.
+Praxis is out from under the wheel and on the road to the harbour. What is sung to him there has not been told.
 
 ## The spine
 
@@ -103,7 +105,7 @@ The question was tested. Twenty-two short tales were written again at 1,200 to 1
 | Gemini | first | 8 | 0 | 2 | 6 |
 | Gemini | second, after readers' notes | 5 | 0 | 1 | 4 |
 
-*The Narrow Kingdom* is Gemini's and had no short version to face.
+*The Narrow Kingdom* and *The Second Thunder* are Gemini's, and *The Four Keys of Ananke* and *The Whole Road There* are GPT's. They had no short version to face.
 
 - **Length buys clearness.** Long versions were usually easier to follow, whoever wrote them.
 - **Length costs pace, and often feeling.** Readers lost patience when a beat was told twice, when small scenes all had the same weight, and when a tale went on after its climax.
@@ -187,6 +189,8 @@ To write a new tale:
 | *The Four Keys of Ananke* | patch | blo lis cov mac win hil emp cor spe lea cac per pea exp can dev |
 | *The Children of the Crucible* | show | con hil sim pro too bec can nfl whe war asi con ope nat min vio |
 | *The Narrow Kingdom* | dime | add rec fin tem inc rus kin per int peo who equ wit |
+| *The Whole Road There* | dorothy | ema cal tra act per arm dra des mes pho min adm ton chr dev |
+| *The Second Thunder* | hardhat | ret tre con col par clo tri oak cen con chi pat eno com |
 
 A few stem words were changed in editing, where they read as slips.
 
@@ -199,6 +203,8 @@ A few stem words were changed in editing, where they read as slips.
 | *The Four Keys of Ananke* | Nine of Shards, Three of Vaults reversed, Two of Shards (The Blackwall Meridian) |
 | *The Children of the Crucible* | Page of Garlands, Three of Favours reversed, Ace of Favours reversed (The Courtesy of Knives) |
 | *The Narrow Kingdom* | The Hierophant reversed, Ten of Seeds, Death reversed (The Far Orchard) |
+| *The Whole Road There* | King of Sparks, Ace of Sparks, Queen of Sparks reversed (The Morning Meridian) |
+| *The Second Thunder* | Page of Knives, Nine of Seals, Wheel of Fortune (The First Listener) |
 | *The Queen of No* | Ten of Lenses, King of Sparks reversed, King of Stones (The Morning Meridian) |
 
 *Spheres*, *Fig*, *Sails*, *Broth* and *Smallest Guest* keep the plots that five earlier draws suggested.

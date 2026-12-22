@@ -22,13 +22,14 @@ Dates are loose. Only these sequences are fixed.
 - *The Hour of the Two Armies* comes after *The Bell at Upper Teth*.
 - *The Four Keys of Ananke* comes after *The Bearer of Heaven*.
 - *The Narrow Kingdom* comes after *The Bearer of Heaven*.
-- These stand alone: *The Three Orchards*, *The Best of All Figs*, *The Sails That Came Home*, *The Face in the Copper Roof*, *The Children of the Crucible*.
+- *The Whole Road There* comes after *The Guest at Low Ansel* and *The Three Orchards*.
+- These stand alone: *The Best of All Figs*, *The Sails That Came Home*, *The Face in the Copper Roof*, *The Children of the Crucible*, *The Second Thunder*.
 
 ## The gods
 
 | Being | Certain that | Carries | Where they stand now |
 | --- | --- | --- | --- |
-| Praxis | There is always a best way, and he will find it | a golden mouth, Wenna Tull's apron | Turning the wheel at Low Ansel. If he stops, the valley starves. He has been freely answered, by a friend, and laughed. |
+| Praxis | There is always a best way, and he will find it | a golden mouth | On foot, on his way to the harbour steps for the singing on the longest night. Low Ansel eats without him. |
 | Signa | Whatever is sent, she receives | conches and a hollow key in her hair, two baskets | Her voice has been two notes since Thole. Concord has the basket of messages that never arrived. |
 | The God Between | Every two things have a middle | a handkerchief he folds in half | Retired in a turret over a pear tree. Rides a bull. Visits. Does not find middles any more. |
 | Phlogiston | When a thing burns he goes out of it, and what is left is less | — | Dead in the river Hathe. |
@@ -51,6 +52,8 @@ Dates are loose. Only these sequences are fixed.
 | Ananke | What she has shut stays shut | nothing now | Can no longer open any door. Knocks, and is let in at Rag Fair on the night of the dumplings. |
 | Kinetos | One rule moves everything there is | a nub of harbour chalk | On the pier at Saltreach, with his elbows on the bollard. He has given up the stars. |
 | Chrysopoe | Anything can be made into anything | a grain of gold too small to see, and a drop of glass | No bigger than a woman, and proud of her children. |
+| Grald | Every clap of thunder, cloud to crag, is his own voice | — | Keeping the east slope. He broke his own anvil to make a pass. |
+| Kelm | The storm on the peaks is hers, and her wrights never miss a beat | — | Keeping the west slope, over a new trestle. |
 
 ## What each tale fixed
 
@@ -82,16 +85,18 @@ Dates are loose. Only these sequences are fixed.
 - [The Four Keys of Ananke](../myths/locks.md) — Ananke gave up the one key that opened every lock of hers. It was melted into the bell of the four cities. Rag Fair, Blue Hill, Salt and Bell each keep their own key now, and share a common. She must stand on the step and knock like anybody, and is thanked at Bess's table once a year.
 - [The Children of the Crucible](../myths/crucible.md) — Lead has been made gold, one grain, in a ring seven miles round. It cost two duchies and a kingdom. Nobody prays for gold now. The names of the accidents, bark and looking and purple and white cups, are chalked on the sky.
 - [The Narrow Kingdom](../myths/narrow.md) — Kinetos drew the border of his own rule in harbour chalk. Inside it are the tides, the clocks, iron shot and every keel. The stars and the sun's rim belong to a stranger who bends the light, and who explains nothing. When his priests threw out the tide-tables, boats went on the reef at Saltreach. The tables are back.
+- [The Second Thunder](../myths/thunder.md) — Two storm gods share the Ironback. Grald keeps the east, over the quarry of Ledge. Kelm keeps the west, over the bridge-wrights of Wick. They have not merged, and neither is the other's echo. Grald broke the Old Horn, his own anvil, to make a pass. The two peoples had never met before that. Ledge counts in chalk marks and Wick in oak pegs. They leave their counts for each other on a flat stone in the pass, and together can name the rock that was struck.
+- [The Whole Road There](../myths/hill.md) — Praxis is out from under the wheel at Low Ansel and has gone on foot to the harbour steps, for the singing on the longest night. He left Wenna Tull's apron on its peg. The wheel at Low Ansel is turned by water poured from above into rows of christening mugs, a fresh row every April. The water comes along the hillside from a ledge, in a trough made of the old paddles. Children of seven still listen at the mill wall for one voice or two, and must not say which. There is a thread of easy water up the river to Low Ansel, and a child can tow a boat on it. Three sisters in one coat keep the night watch at the harbour. The old mill roof burned with most of a winter's flour.
 
 ## Names in use
 
-**Places** — Hathe, Harrow, Sarn, Thole, Skerne, Widow's Rock, Lower Teth, Upper Teth, Farrow, Amon Bay, Low Ansel, Quay, Middle, Weir, High Farm, Orm, Sool, Hallow, Skell, Orrin, Vell, Oum, White Sea, Dorn, Amberley, Aster, Tern Rock, Hither Coast, Sour Coast, Dun, Senn, Mount Zoravan, Arakh, Karahunt, Rag Fair, Blue Hill, Salt, Bell, Tamsel, Imrith, Saltreach.
+**Places** — Hathe, Harrow, Sarn, Thole, Skerne, Widow's Rock, Lower Teth, Upper Teth, Farrow, Amon Bay, Low Ansel, Quay, Middle, Weir, High Farm, Orm, Sool, Hallow, Skell, Orrin, Vell, Oum, White Sea, Dorn, Amberley, Aster, Tern Rock, Hither Coast, Sour Coast, Dun, Senn, Mount Zoravan, Arakh, Karahunt, Rag Fair, Blue Hill, Salt, Bell, Tamsel, Imrith, Saltreach, Ledge, Wick, Ironback, Old Horn, Goat-Step.
 
-**People** — Teshet, Osk, Ilvane, Corro, Vecca, Ebba, Pask, Marit, Wenna Tull, Nuccia, Hanne, Albrec, Aud, Hadru, Jory, Tecla, Jessamy Rudd, Lobb, Crake, Daw, Zerrick, Nerses, Bess, Moss, Linn, Kit, Pim, Bellamy Stoop, Gammer Thrupp, Paneb, Inger, Veck, Uncle Bertil, Bion, Hepsy Cobb, Tecwyn, Tobit, Brannoch, Sefa, Sib, Sabeth Lorne, Jul, Cale, Fenna, Clerk Galt.
+**People** — Teshet, Osk, Ilvane, Corro, Vecca, Ebba, Pask, Marit, Wenna Tull, Nuccia, Hanne, Albrec, Aud, Hadru, Jory, Tecla, Jessamy Rudd, Lobb, Crake, Daw, Zerrick, Nerses, Bess, Moss, Linn, Kit, Pim, Bellamy Stoop, Gammer Thrupp, Paneb, Inger, Veck, Uncle Bertil, Bion, Hepsy Cobb, Tecwyn, Tobit, Brannoch, Sefa, Sib, Sabeth Lorne, Jul, Cale, Fenna, Clerk Galt, Emanuel, Dorothy, Fisk, Mina, Tov.
 
 ## Open questions
 
-- Who will get Praxis out from under the wheel, and who will turn it then?
+- What was sung back to Praxis on the harbour steps?
 - What became of the eleven kingdoms in the cave?
 - Is it one voice in the mill, or two?
 - What does Tyche feel, looking down into the barn?

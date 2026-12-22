@@ -1,0 +1,14 @@
+Gods: two gods of the storm, each raised up by a whole people. The peoples live on either side of a range nobody has crossed, and neither has heard of the other. You name the gods, the peoples and the places. Take nothing from a real religion. Follow one of the two gods closely. The other must be as real, as proud and as well loved.
+Certainty: there is one storm, it is mine, and the thunder is my voice.
+The science: light comes at once and sound walks. So the count between a flash and its thunder tells how far off the stroke fell. A nearer people counts less and a farther people counts more, for the same stroke, and both are right. One count alone gives only how far, all the way round in a ring. Two honest counts from two places can say where.
+The other science: two peoples who have never met can find the same true thing, by different roads, for different reasons. Neither has stolen it.
+Must happen: one storm stands on the range, and both courts keep faith with it. Each people has its own way of counting and its own reasons for it, and neither way is the foolish one. Then each god learns that somebody else is claiming the stroke, with a count that does not agree. They go to war over it with everything they have, and people we have met are under it. The turn belongs to the god you follow. Nobody explains it to the god, least of all a mortal. At the end there are still two gods, two names and two histories. They do not merge, and neither is shown to be the other's echo.
+The plot is yours. So is what the title means. What each god privately wants is yours too, and it should be particular and a little surprising.
+Do not use: a goddess who falls in love with her reflection in the storm, or two voices saying the same words at the same moment. Another tale has them.
+
+**Your cards** (beginning, turn, end). Take an image, a mood or a reversal from each. Where they disagree with the kernel, let them win everything but the science.
+
+Deck: The First Listener
+Page of Knives, upright. I felt her pencil mark each ring. She laid a feather on the bell and marked the paper each time it moved. I called her from under the floor. She made a different mark. Before the pencil went blunt she could tell me from a telephone. Ask a question you can check with your own eyes or ears.
+Nine of Seals, upright. I found your gate unlocked. Through the open gate came the clink of the kestrel settling on its glove. I knew the keeper's voice well enough to call the bird. At the threshold I tried my own. Enjoy what you have built and decide for yourself whom to invite in.
+Wheel of Fortune, upright. I came round to the same door. Each turn brought the empty red room level with my eye. One morning there was a chair inside. On the next turn it faced the wall. Someone lived between my visits. I come round again next week. I cannot promise the same of them.

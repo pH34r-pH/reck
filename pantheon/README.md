@@ -40,13 +40,14 @@ A god is a concept perfected and given a body by the belief of multitudes. Each 
 | The Swarm | Collective choice | Many small voices, one body. Two equal goods can stop it dead. |
 | Chrysopoe | The crucible, and all that came of it by accident | Swore that lead could be gold, and was right, at a ruinous price. |
 | Kinetos | Everything that moves, by one rule | Lost the stars by a hair. Drew his own border, and is wholly to be trusted inside it. |
+| Grald and Kelm | One storm on one mountain, for two peoples who had never met | Each knew that every clap was its own. Both peoples counted true, and the counts differed. |
 | Oum | A river, and what dissolves in it | Carries away the dead and keeps what the rose loses. |
 
 ## Recurring desires and finite offices
 
 | Being | What they seek | What becomes of the desire |
 | --- | --- | --- |
-| Praxis | To call and be freely answered | He could command every sign of it. Answered at last by a friend, when he sang it crooked. |
+| Praxis | To call and be freely answered | He could command every sign of it. Answered by a friend, when he sang it crooked. Then he gave up the best footing he had, and got out from under the wheel. |
 | Signa | That nobody shall call out and not be heard | Silence can hide a voice, and a sound can have nobody behind it. |
 | Therma | To feel them feel it | Melting hid her gift and she gave too much. She learned to lift with another's hands. |
 | Mnemos | To spare the living a second loss | Everything was kept and nothing was joined. Now each cure goes out with its dead sewn to it. |

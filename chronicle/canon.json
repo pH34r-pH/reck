@@ -5,8 +5,8 @@
    "pronoun": "he",
    "certain": "there is always a best way, and he will find it",
    "wants": "to call and be freely answered",
-   "carries": "a golden mouth, Wenna Tull's apron",
-   "now": "Turning the wheel at Low Ansel. If he stops, the valley starves. He has been freely answered, by a friend, and laughed."
+   "carries": "a golden mouth",
+   "now": "On foot, on his way to the harbour steps for the singing on the longest night. Low Ansel eats without him."
   },
   "Signa": {
    "is": "goddess of everything sent",
@@ -183,6 +183,22 @@
    "wants": "one true grain of gold that was lead",
    "carries": "a grain of gold too small to see, and a drop of glass",
    "now": "No bigger than a woman, and proud of her children."
+  },
+  "Grald": {
+   "is": "god of the storm on the east side of the Ironback, raised up by the quarrymen of Ledge",
+   "pronoun": "he",
+   "certain": "every clap of thunder, cloud to crag, is his own voice",
+   "wants": "one bare head in the open, pointing at the exact stone he struck",
+   "carries": "",
+   "now": "Keeping the east slope. He broke his own anvil to make a pass."
+  },
+  "Kelm": {
+   "is": "goddess of the storm on the west side of the Ironback, raised up by the bridge-wrights of Wick",
+   "pronoun": "she",
+   "certain": "the storm on the peaks is hers, and her wrights never miss a beat",
+   "wants": "a trestle tall enough to brush her skirt without a beam taking fire",
+   "carries": "",
+   "now": "Keeping the west slope, over a new trestle."
   }
  },
  "tales": [
@@ -632,6 +648,43 @@
     "Kinetos drew the border of his own rule in harbour chalk. Inside it are the tides, the clocks, iron shot and every keel. The stars and the sun's rim belong to a stranger who bends the light, and who explains nothing.",
     "When his priests threw out the tide-tables, boats went on the reef at Saltreach. The tables are back."
    ]
+  },
+  {
+   "slug": "thunder",
+   "title": "The Second Thunder",
+   "gods": [
+    "Grald",
+    "Kelm"
+   ],
+   "after": [],
+   "shape": "New Testament",
+   "end": "a small thing two strangers can now do together",
+   "facts": [
+    "Two storm gods share the Ironback. Grald keeps the east, over the quarry of Ledge. Kelm keeps the west, over the bridge-wrights of Wick. They have not merged, and neither is the other's echo.",
+    "Grald broke the Old Horn, his own anvil, to make a pass. The two peoples had never met before that.",
+    "Ledge counts in chalk marks and Wick in oak pegs. They leave their counts for each other on a flat stone in the pass, and together can name the rock that was struck."
+   ]
+  },
+  {
+   "slug": "hill",
+   "title": "The Whole Road There",
+   "gods": [
+    "Praxis",
+    "Tyche"
+   ],
+   "after": [
+    "guest",
+    "orchards"
+   ],
+   "shape": "Cinderella",
+   "end": "somebody setting out on foot",
+   "facts": [
+    "Praxis is out from under the wheel at Low Ansel and has gone on foot to the harbour steps, for the singing on the longest night. He left Wenna Tull's apron on its peg.",
+    "The wheel at Low Ansel is turned by water poured from above into rows of christening mugs, a fresh row every April. The water comes along the hillside from a ledge, in a trough made of the old paddles.",
+    "Children of seven still listen at the mill wall for one voice or two, and must not say which.",
+    "There is a thread of easy water up the river to Low Ansel, and a child can tow a boat on it.",
+    "Three sisters in one coat keep the night watch at the harbour. The old mill roof burned with most of a winter's flour."
+   ]
   }
  ],
  "names": {
@@ -676,7 +729,12 @@
    "Bell",
    "Tamsel",
    "Imrith",
-   "Saltreach"
+   "Saltreach",
+   "Ledge",
+   "Wick",
+   "Ironback",
+   "Old Horn",
+   "Goat-Step"
   ],
   "people": [
    "Teshet",
@@ -723,11 +781,16 @@
    "Jul",
    "Cale",
    "Fenna",
-   "Clerk Galt"
+   "Clerk Galt",
+   "Emanuel",
+   "Dorothy",
+   "Fisk",
+   "Mina",
+   "Tov"
   ]
  },
  "open": [
-  "Who will get Praxis out from under the wheel, and who will turn it then?",
+  "What was sung back to Praxis on the harbour steps?",
   "What became of the eleven kingdoms in the cave?",
   "Is it one voice in the mill, or two?",
   "What does Tyche feel, looking down into the barn?",

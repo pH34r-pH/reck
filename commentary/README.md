@@ -223,3 +223,19 @@
 **Transfer prompt** — A builder lays out a village footbridge with flat-ground geometry though surveyors know the Earth is round. Should the village tear down the bridge, or ask how long a span must grow before the curve matters?
 
 **Boundary** — The singularities general relativity predicts deep inside black holes may signal its own limits. Even ordinary tools, such as satellite clocks, sit outside Newton's border and need relativistic correction.
+
+## The Whole Road There
+
+[Story](../myths/hill.md) · In hill climbing, accepting only improvements can trap a search at a local maximum. Praxis has perfected the push he can give from the riverbed. Tyche's snow lets him feel the wheel run without him. When it melts he goes straight back to the better push. To get free he has to give up even the day's grinding while he still has no idea how to hold the water. Then he can improve the swinging bowl. The tow, the sisters, the fire and the wheel of christening mugs are inventions.
+
+**Transfer prompt** — A choir always keeps a change of seating if the blend improves. Moving any one singer now makes it worse. How could the choir find a better arrangement?
+
+**Boundary** — A random disturbance can open a way out or leave you worse off. Even repeated escapes and fresh climbs need never find the highest peak.
+
+## The Second Thunder
+
+[Story](../myths/thunder.md) · Light arrives nearly at once while sound travels slowly, so the delay between a flash and its thunder measures distance as a ring around the listener. Quarrymen in Ledge and bridge-wrights in Wick independently find the same rule, chalking heartbeats and plugging oak pegs. Because the Old Horn lies nearer Ledge than Wick, one bolt produces six beats east and nine west. Both counts are true, and overlapping the rings pins the strike to one peak. Grald, Kelm, their valleys, and their war are invented.
+
+**Transfer prompt** — Two ships anchored apart in fog see one flare at once, then hear its signal gun four and nine seconds later. Why are both crews right, and what can they learn by sharing their counts?
+
+**Boundary** — Two distance rings normally cross at two points, so open-ground location needs a third station. Human heartbeats also drift under stress, and wind or temperature shifts sound's speed.
