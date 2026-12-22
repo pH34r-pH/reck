@@ -15,6 +15,8 @@ There are twenty-eight tales. These run in order:
 
 These stand alone: [The Three Orchards](myths/orchards.md), *The Bearer of Heaven*, [The Best of All Figs](myths/fig.md), [The Sails That Came Home](myths/sails.md), [The Face in the Copper Roof](myths/lightning.md), [The Children of the Crucible](myths/crucible.md). [The Four Keys of Ananke](myths/locks.md) and [The Narrow Kingdom](myths/narrow.md) follow *Bearer*.
 
+Ten of them have [another telling](myths/alternates/README.md), by a different writer.
+
 For joy, try *Crucible*, *Bearer*, *Roof*, *Triangle* or *Low Ansel*.
 
 ## The thesis

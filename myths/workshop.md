@@ -110,6 +110,8 @@ The question was tested. Twenty-two short tales were written again at 1,200 to 1
 - **It pays when the science needs to be seen.** Flatbread and an apple in *Triangle*. The ten apples under Sib's palm in *Orchards*. It does not pay when the idea fits in one image, like the old thumbprint in *Needle*.
 - **A second draft with readers' notes helps more than a longer first one.** Cut side business whole, start the trouble inside 150 words, choose the two moments that matter and slow down there.
 
+The ten that did not go in are kept as [other tellings](alternates/README.md).
+
 All the short versions were Claude's, and one of the readers was too. Both readers were machines. Treat this as a strong hint and not a finding.
 
 ## The shape of a story
