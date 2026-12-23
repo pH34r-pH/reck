@@ -105,8 +105,15 @@ footer { border-top: 1px solid var(--thread); padding-block: 1.5rem 3rem; color:
 .next { display: grid; gap: .2rem; padding: 1.3rem 1.5rem; background: var(--ink); color: var(--cloth); text-decoration: none; font-size: 1.5rem; font-weight: 600; line-height: 1.2; border-radius: 3px }
 .next span { font: 500 1rem/1.4 var(--label); opacity: .75 }
 .next:hover { text-decoration: underline }
+.who { color: var(--faded); font: 500 1rem/1.4 var(--label); margin-bottom: .9rem }
+.says { border-top: 5px solid var(--ink); padding-top: 1.4rem; font-size: 1.2rem; line-height: 1.62 }
+.says p + p:not(.who + p) { margin-top: 1em }
+.hung { padding-block: 1rem 1.6rem }
+.verse { font-size: clamp(1.3rem, 4.6vw, 1.75rem); line-height: 1.5; color: var(--dye) }
+.verse span { display: block; padding-left: 1.6rem; text-indent: -1.6rem }
 .notes { display: grid; gap: .7rem; font-size: 1.08rem }
-.notes h2 { margin-bottom: .3rem }
+.notes details { display: grid; gap: .7rem }
+.notes details > * + * { margin-top: .7rem }
 .notes h3 { font: 600 1rem/1.4 var(--label); margin-top: .9rem }
 .notes dl { margin-top: 1rem }
 .jump { display: grid; gap: .3rem }

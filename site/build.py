@@ -1,7 +1,7 @@
 """Build the reader: python site/build.py writes site/dist.
 
 The tales, commentary, canon and knowledge map are read from where they live in the repository.
-Only the fieldwork (site/field.json) belongs to the site. A new tale needs a line in "heard", a line
+Only the fieldwork (site/field.json and site/endings.json) belongs to the site. A new tale needs a line in "heard", a line
 in "unfound" and a place in one of the "groups", and the build stops and says so if one is missing.
 
 Every page but /about/ speaks as the fieldworkers do, to whom the Reck are real. The commentary says
@@ -24,6 +24,7 @@ def read(path):
 
 CANON = json.loads(read("chronicle/canon.json"))
 FIELD = json.loads(read("site/field.json"))
+ENDINGS = json.loads(read("site/endings.json"))
 TALES = {t["slug"]: t for t in CANON["tales"] if not t.get("planned")}
 GROUP = {s: g for g in FIELD["groups"] for s in g["tales"]}
 SMALL = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
@@ -155,6 +156,8 @@ def load():
             wrong.append(f"{slug}: field.json does not say where it was heard")
         if slug not in FIELD["unfound"]:
             wrong.append(f"{slug}: field.json does not say what could not be found")
+        if len(ENDINGS.get(slug, {}).get("verse", [])) != 4 or not ENDINGS[slug]["says"].strip():
+            wrong.append(f"{slug}: endings.json needs what the fieldworker says and four lines (see tools/fieldworker.md)")
         if slug not in GROUP:
             wrong.append(f"{slug}: not in any group in field.json")
         if not tale["note"]:
@@ -258,7 +261,7 @@ def tale_page(slug):
     rows = relations(slug)
     if tale["other"]:
         rows.append(f'<dt>Also told</dt><dd><a href="/tales/{slug}/other/">Another way</a>, by somebody who had not heard this one</dd>')
-    note = tale["note"]
+    note, end = tale["note"], ENDINGS[slug]
     place = "" if group["id"] == "alone" else f'<p class="in"><a href="/tales/#{group["id"]}">{esc(group["title"])}</a>, {i + 1} of {len(group["tales"])}</p>'
     on = (f'<a class="next" href="/tales/{following}/"><span>Next night</span>{esc(TALES[following]["title"])}</a>' if following
           else '<a class="next" href="/tales/"><span>That is the end of it</span>Choose another story</a>')
@@ -271,12 +274,22 @@ def tale_page(slug):
 <div class="story" id="story">
 {prose(tale["body"])}
 </div>
+<section class="says" aria-label="What the fieldworker says">
+<p class="who">The fieldworker says</p>
+{prose(end["says"])}
+</section>
+<section class="hung" aria-label="Four lines">
+<p class="who">As the cord goes back</p>
+<p class="verse">{"".join(f"<span>{esc(v)} </span>" for v in end["verse"])}</p>
+</section>
 <p class="done" id="done">{on}</p>
 <aside class="notes" aria-label="Notes">
-<h2>Notes, for afterwards</h2>
+<details><summary>The plain account</summary>
+<p class="heard">Set down for anybody who wants it. It is all true, and it will not help you with the story.</p>
 <h3>What the story knows</h3><p>{inline(note["knows"])}</p>
 <h3>A question to try on somebody</h3><p>{inline(note["ask"])}</p>
 <h3>Where it stops being true</h3><p>{inline(note["ends"])}</p>
+</details>
 <h3>Who is in it</h3><ul>{gods}</ul>
 {"<dl>" + "".join(rows) + "</dl>" if rows else ""}
 </aside>
@@ -373,6 +386,9 @@ def study_page():
 <section><h2>What we do not know</h2>
 <p>We do not know how many of them there are, or how long they have been here. We do not know whether they have a language, because everyone we have met tells the stories in whatever language they were asked in. None of the places can be found on a map. Tellers are patient about this. One pointed out that we had not found the tellers on a map either.</p>
 <p>We do not know why nobody noticed. Our best guess is that each person who ever heard one of these took it for a family story, and thought that it was only theirs.</p></section>
+<section><h2>After each story</h2>
+<p>One of us stayed longer than the rest and writes something at the end of each story. We have asked for it to be made clearer. We no longer ask.</p>
+<p>The four lines after that are not ours. They are said by whoever hangs the cord back on its rail, and they are not always the same four. There is a plain account as well, folded up underneath, for the days when only that will do.</p></section>
 <section><h2>If you know one</h2>
 <p>You may. Think of something odd and exact that you were told as a child about bread, or bees, or how to tell when a storm is leaving. If it had a god in it, write it down before you decide that it is nothing.</p></section>
 """, here="/study/", cls="study")
@@ -384,14 +400,15 @@ def about_page():
 <h1>About</h1>
 <p class="lead">The Reck are invented. There is no such people, no fieldwork, no ferry pilot and no night nurse. Every other page on this site is written as if there were. This one is not.</p>
 <section><h2>What is true</h2>
-<p>The science. Each of the {words(len(TALES))} stories is built on something real, such as why a delay makes a steering wheel dangerous, how bees settle a tie, or why some endless things are larger than others. The notes after each story say what that is, and where the story stops being a good guide to it.</p>
-<p>In those notes, real people, dates and experiments are real. When a note says that something could not be found, that is the part that was made up. When a story and a science book disagree, believe the book. If anything here makes you want to stand out in a storm, look at the sun through glass, or treat an illness, please don't.</p></section>
+<p>The science. Each of the {words(len(TALES))} stories is built on something real, such as why a delay makes a steering wheel dangerous, how bees settle a tie, or why some endless things are larger than others. Folded up at the end of each story is a plain account, which says what that is and where the story stops being a good guide to it.</p>
+<p>In the plain account, real people, dates and experiments are real. When it says that something could not be found, that is the part that was made up. When a story and a science book disagree, believe the book. If anything here makes you want to stand out in a storm, look at the sun through glass, or treat an illness, please don't.</p></section>
 <section><h2>What it is for</h2>
 <p>RECK stands for Reverse Engineering Cultural Knowledge. People have always passed on hard-won knowledge as stories, often without knowing that they were doing it. This project runs that backwards. It starts from the knowledge and writes the stories that might have carried it.</p>
 <p>The question behind it is whether somebody who has met two ideas as characters will see trouble coming when the two meet, without being told. That has not been tested on people yet, so nothing here claims to teach better than a good lesson would.</p>
-<p>The study of a lost people is a way of showing the stories. It lets each one arrive the way such things do, from a person in the middle of doing something else.</p></section>
+<p>The study of a lost people is a way of showing the stories. It lets each one arrive the way such things do, from a person in the middle of doing something else.</p>
+<p>The shape of each page, a story and then a comment that does not explain it and then four lines, was learned from the <em>Gateless Gate</em>, a collection of forty-eight Chan cases made in China by Wumen Huikai in about 1228. It is far better than this, and is not a set of riddles. If you like the shape, go and read it.</p></section>
 <section><h2>Who wrote it</h2>
-<p>A person had the idea, set the direction and decided what stayed. The stories were written by language models, GPT, Claude and Gemini, mostly working without seeing one another's work, then read cold and corrected by each other. Each model wrote most of the notes to its own stories. The fieldwork and this page are Claude's. Some mistakes will have got through.</p>
+<p>A person had the idea, set the direction and decided what stayed. The stories were written by language models, GPT, Claude and Gemini, mostly working without seeing one another's work, then read cold and corrected by each other. Each model wrote most of the plain accounts of its own stories. The fieldworker and the four lines are mostly Claude's, and GPT's in the first four stories. The rest of the fieldwork and this page are Claude's. Some mistakes will have got through.</p>
 <p>The ten stories <a href="/fragments/">told three ways</a> were a trial. All three models were given the same outlines, to see how differently they would tell them. The three tellers who had never met are the three models.</p>
 <p>The cords are real in one sense. Each was plotted from the outline its story was written to, eight points of rising and falling fortune, after an idea of Kurt Vonnegut's.</p></section>
 <section><h2>Borrowed names</h2>
