@@ -10,7 +10,7 @@ Germinating in the seams of the ships was the barley of the year before. So long
 
 Now the two halves were bound about with silver wire in the likeness of barley in the ear. The old pans were lost at sea. She had two new ones, wide enough for the ships.
 
-She put up her arms, scarred to the shoulder, to hang the beam. The men saw what it cost her to reach so high. They took off their hats.
+She put up her arms, scarred to the shoulder, to hang the beam. The men took off their hats.
 
 Tottering up the planks came the men of two armies, lame with marching round a mountain. The kings had agreed that whoever held the smaller part was the lesser king, and should pay the other tribute for the difference. Each claimed the greater.
 
@@ -50,7 +50,7 @@ From the fold of a leaf he poured the saffron into her left pan against the king
 
 Then in came Dissona with a pair of scales under her arm. She had weighed the very same purchase at the garden gate. She weighed it again before them against the very same ounce. Her pans hung level.
 
-“Now these two things cannot both be true, and one of you must be told—”
+“Now these two things cannot both be true,” said Dissona, “and one of you must be told—”
 
 “Which?” the men called out, and laughed as they always did, for that was the one thing the goddess could never tell them.
 

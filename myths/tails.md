@@ -134,11 +134,7 @@ Bragget had been about to say, “All the kingdoms of the earth.” Then he saw 
 
 “A head,” he said.
 
-“For three tails? Done,” said Neb. “In the time I take to make a head I could make four tails. In the time you take you could only make two.”
-
-“Only?” said Bragget.
-
-“May I tell people?”
+“For three tails? Done,” said Neb. “May I tell people?”
 
 This was the hard part.
 

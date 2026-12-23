@@ -18,7 +18,7 @@ Objections to Gala never lasted long. Once the kings of Hask and Merrow had nine
 
 And look, it is nearly always so. She had seen company mend widows, and stammers, and bad harvests. She had seen it get a man out of bed who had meant to stay there. So she waded round to Sorrel Cove herself and knocked on the cliff.
 
-Patience was the trouble. Her welcome cup had two handles, each as wide as a barn door, and it went round the world by hand. You drank from your neighbour's cup, and filled your own from it, and rang your harbour bell, and carried it next door. A cup filled from Gala's cup was Gala's cup. So it went, harbour by harbour, one a day, from Great Marl to the far end of the coast, and nine days more to Hindmost, the last island. Two years and a week, it took. By the time Hindmost was wiping its mouth, the baby who had been held up to drink at Great Marl was walking about and biting people.
+Her welcome cup had two handles, each as wide as a barn door, and it went round the world by hand. You drank from your neighbour's cup, and filled your own from it, and rang your harbour bell, and carried it next door. A cup filled from Gala's cup was Gala's cup. So it went, harbour by harbour, one a day, from Great Marl to the far end of the coast, and nine days more to Hindmost, the last island. Two years and a week, it took. By the time Hindmost was wiping its mouth, the baby who had been held up to drink at Great Marl was walking about and biting people.
 
 “Too slow,” said Gala, and went inland, and came back with a forest under each arm.
 
@@ -52,7 +52,7 @@ Recognising a tune takes longer when it is slow. Gant rang, *clank*, and Gala st
 
 “That's mine,” she said.
 
-It had gone where her cup had gone, in the order her cup had gone, and there was only one thing to think. She took the welcome cup by its two handles and brought it down on Broadholm quay. In seven hundred and thirty harbours every cup that had been filled from it cracked across. One handle stayed in her fist and would not be put down.
+She took the welcome cup by its two handles and brought it down on Broadholm quay. In seven hundred and thirty harbours every cup that had been filled from it cracked across. One handle stayed in her fist and would not be put down.
 
 Then she sent the ferries out without it, with blankets and broth and nurses, and in a new order, to harbours that were still well, so as to be there first. Skarrow. Then Little Thaw. Then Bray.
 
@@ -72,7 +72,7 @@ Then there was a good long quiet, and then *dunk*. That was Skarrow.
 
 *Tink. Tink.*
 
-No cup had gone to Little Thaw this time. There was no cup. On either side of it the little harbours no ferry had called at were ringing quick and cheerful for the herring. She stood up. She knew now what would come and she had to stand there until it came, and it was Bray.
+No cup had gone to Little Thaw this time. There was no cup. On either side of it the little harbours no ferry had called at were ringing quick and cheerful for the herring. She stood up. She had to stand there until it came, and it was Bray.
 
 Nobody had known that order but Gala and the ships.
 
@@ -102,7 +102,7 @@ Ditte fetched and carried for the whole ship. She slept in the heap, between one
 
 Gala did not trust a plank of it. She turned the bow. Behind her she heaped up the sea around Hindmost, white and roaring, and told it to let nobody through.
 
-Nobody hummed any more. Fiddlers who felt that tune come into their fingers put the fiddle down. The thimble went on walking the coasts at its old pace, one cove and then the next, and the dented walked in after it and sat by the beds, since it would not take them twice.
+Nobody hummed any more. Fiddlers who felt that tune come into their fingers put the fiddle down. The thimble went on walking the coasts at its old pace, one cove and then the next, and the dented walked in after it and sat by the beds.
 
 Gala set the ship down on the shore of the Long Grass and stood well back. They came down the plank by ones and twos, two hundred and five pitted faces, and turned to wait for the last. Hers was as clean as a plate.
 

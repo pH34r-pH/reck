@@ -76,7 +76,7 @@ She was running before the *clank*.
 
 “Sit still!” cried the goddess of company, to a whole island. “Stay in! Shut your doors, and let nobody next door!”
 
-Focko Oddy lay on the sand by the bell with his face on fire. In all seven coves the strongest people alive were lying down. Every last one. Gala knew what to do. It had worked before. She burned the seven beautiful boats on the beach. She heaped the waves up again, and stood outside with her arms spread, so it should not get out.
+Focko Oddy lay on the sand by the bell with his face on fire. In all seven coves the strongest people alive were lying down. Every last one. Gala knew what to do. It had worked before. She burned the seven beautiful boats on the beach. She heaped the waves up again, and stood outside with her arms spread.
 
 Behind her the goat bell started, very slow. It was all in there, with them.
 
@@ -86,7 +86,7 @@ The shut doors slowed it. Eighteen days or so now from one fever to the next. Bu
 
 By the ninth night every boat on the coast lay outside the wall, full of pitted old men and women who could never take the thimble twice, calling to her to let them by. Theriac was in the first boat with his head in his hands.
 
-“The mothers,” he was saying. “I've been counting the ones that lived.”
+“The mothers,” he was saying.
 
 “No boats!” said Gala. “It was boats that did it!”
 
@@ -122,7 +122,7 @@ Forty fathoms high, and the loudest thing alive, Gala knelt down beside the ferr
 
 “Hold that,” she whispered. “Both hands.”
 
-That kept them busy. “It itches,” said Odo.
+“It itches,” said Odo.
 
 “I know.”
 
@@ -136,7 +136,7 @@ Under his feet the logs grated on the shingle.
 
 Odo's one drop went round twenty arms. Every child on Hindmost with a blister had somebody up all night holding both hands.
 
-Eight days later the twenty could serve four hundred, and there were eight hundred at the door. Theriac brought out his sack and they drew a bean apiece. Black went first and white waited. In the next eight days, sixty of the four hundred who waited began to burn. Of the four hundred pricked, two. The thimble hid in you for twelve days. The little sore could overtake it.
+Eight days later the twenty could serve four hundred, and there were eight hundred at the door. Theriac brought out his sack and they drew a bean apiece. Black went first and white waited. In the next eight days, sixty of the four hundred who waited began to burn. Of the four hundred pricked, two. The thimble hid in you for twelve days.
 
 Enough that day for nearly eight thousand. Eight days later, for everybody. The doors came open, and they stood in long lines arm against arm, and the bells stopped one by one.
 

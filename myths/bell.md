@@ -10,7 +10,7 @@ Money had nothing to do with it, Marit told the goat. It was the principle of th
 
 Now she shouted with the rest, and all their shouting went up as one prayer to Signa, goddess of everything sent.
 
-She had been born of a shout. A man lost in the dark had cried, “One! One here! Count me!” and nobody had answered him. She wanted one thing in the world, that nobody should ever again call out and not be heard. Once, off Thole, a haze had hid the lamps of the fishing boats, and she had heard nothing and said there was nobody there. When she found out, her voice split in two. So she knew by now that a silence may have somebody in it.
+She had been born of a shout. A man lost in the dark had cried, “One! One here! Count me!” and nobody had answered him. She wanted one thing in the world, that nobody should ever again call out and not be heard. Once, off Thole, a haze had hid the lamps of the fishing boats, and she had heard nothing and said there was nobody there. When she found out, her voice split in two.
 
 * * *
 
@@ -122,7 +122,7 @@ Chin up, ears forward, the goat stopped chewing.
 
 It was very far off and very small, and it had copper in it. One. Two. Three.
 
-Marit seized the hem of the goddess in both fists. Signa did not say that it was somebody. The wind had managed three once. She blew three again, and waited, and three came back. She blew it ten times over, and ten times, out of the black country, someone answered three.
+Marit seized the hem of the goddess in both fists. Signa did not say that it was somebody. She blew three again, and waited, and three came back. She blew it ten times over, and ten times, out of the black country, someone answered three.
 
 Then Signa put the key in her hair, where she has worn it ever since, and sat with her hands in her lap and asked nothing more. The locks whistled and no one minded them.
 

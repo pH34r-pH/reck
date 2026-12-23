@@ -21,6 +21,24 @@ Every tale in the cycle goes through the same eight beats, in order: the want, t
 
 The spine is fixed. Everything that happens on it is yours and the stems'.
 
+## Clear, and unexplained
+
+**Who, what, where and when are never in doubt. Why is never said.**
+
+A listener must be able to say who was there, what each of them did, and in what order. People act on one another and on the world, and the world acts back, and all of it can be seen. If somebody is lost in the room, that is a fault. Mend it.
+
+But do not tell them why. Not why the world does it, not why the god turns, not what anybody has understood. Put the thing down where it can be looked at and take your hand away. A koan is four or five plain sentences about people doing things, and it has kept its readers awake for eight hundred years. Nobody in it is hard to follow. It is only that when it is over you cannot leave it alone.
+
+So:
+
+- **Show the working. Do not account for it.** One wheel rut eats through to the next and the water changes sides. That is a thing that happens, and it stays. "Because the deeper cut drew more water" goes.
+- **Let the god act.** Kyber takes hold of his own wrists. Nobody says that he has learned to wait.
+- **Nobody in the tale explains it to anybody else**, and nobody says aloud what has just become plain.
+- **Trust the gap.** Where two things stand side by side and you feel the wish to join them with a sentence, leave the wish there for the listener.
+- The answer must exist. You should know why, and it must be true, and somebody who sits with the tale for a week should be able to get there. Difficulty with nothing under it is only fog.
+
+The test: ask a reader what happened, and they should all say the same. Ask them why, and they should go quiet, and then not agree.
+
 ## Voice
 
 Oral and exact, told as if it happened. Concrete nouns, live verbs, some comedy. Spare dialogue in curly quotes. No moral, no explanation, no modern terms, no science words, no semicolons.
@@ -30,7 +48,7 @@ Oral and exact, told as if it happened. Concrete nouns, live verbs, some comedy.
 - **Everything comes back.** A stem may bring in a gander, an auction or a dog. Give it a job in the story and use it again. A side trip with its own cast that never returns is the commonest fault in long drafts.
 - **This may be the only tale the listener ever hears.** If you use something from an earlier tale, say in half a line what happened.
 - **Tell each thing once.** If the god tries something twice, the second time must be different in kind. After the climax, get out quickly.
-- **Say plainly why things change.** When a face goes out or a crowd turns, the listener should know the cause at once, even if the god does not.
+- **Let us see what changed, and what came just before it.** When a face goes out or a crowd turns, the thing that did it should be on the page, in plain sight, close by. Nobody has to point.
 
 Worn out here, so avoid: a calm ironic last line in which the god has learned nothing; "He had never" as a refrain; a hair of difference that is ignored; similes in every paragraph; joy that moves the tide; the cure being only to hold back, unless your kernel asks for it; paragraphs that open on a bare noun.
 

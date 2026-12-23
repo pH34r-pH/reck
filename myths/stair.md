@@ -32,7 +32,7 @@ He had stopped listening at “off.” “It is my seal!” he shouted, and held
 
 The plain roared. Ditte, very high up, went pink. “Is it?” she said.
 
-There were others all down that stair, lying where they had stopped, and Ditte knew them by name, because she had given them water.
+There were others all down that stair, lying where they had stopped, and Ditte knew them by name.
 
 “What about Grice?” she said, from the god's shoulder. “What about the baker?”
 
@@ -46,7 +46,7 @@ In the ninth drawer, which was feathers, he put a boy of four called Perrin, who
 
 It was the same clean floor, and the same cup.
 
-There was always a cart at the back door now. Grice went out on it, with her shoe still undone. The baker went. Theriac ran from bed to bed with the cup, and held heads, and shouted for more buckets, and every dawn he counted. Of the ones he had carried, four in ten died. It was exactly what it had been in the plain.
+There was always a cart at the back door now. Grice went out on it, with her shoe still undone. The baker went. Theriac ran from bed to bed with the cup, and held heads, and shouted for more buckets, and every dawn he counted. Of the ones he had carried, four in ten died.
 
 And here was a thing to make a god sit down. The draymen were still coming up by the stair, on their own legs, singing. They lay in the next beds and drank from the same cup, and nine in ten of them got up and asked for an egg.
 
@@ -70,7 +70,7 @@ She sat down beside him and looked at the crutches.
 
 “And the ones on the cart?”
 
-“I carried them,” said Theriac. Then he heard it. He looked at the crutches, and he looked at the stair, all nine hundred steps, for a long time.
+“I carried them,” said Theriac. He looked at the crutches, and he looked at the stair, all nine hundred steps, for a long time.
 
 “It is a good cup,” he said, rather loud.
 

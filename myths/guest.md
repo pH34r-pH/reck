@@ -78,7 +78,7 @@ Barley pulled in April is only grass. By moonrise there was a strip of mud up th
 
 “They're crying,” said the God Between.
 
-“They are bending beautifully,” said Praxis. But he had seen it. His hand was on the next yard of barley, wet and short and alive, and he did not know another way. There were four hundred and sixty-nine tiles to go.
+“They are bending beautifully,” said Praxis. His hand was on the next yard of barley, wet and short and alive, and he did not know another way. There were four hundred and sixty-nine tiles to go.
 
 Then the perry went everywhere. That was the third jug, from the little god's own tree, and the limping wheel had walked it off the table. He got down and mopped, and folded the handkerchief in half to find a dry place, and mopped, and folded it in half again, until it was no bigger than a biscuit.
 
@@ -124,7 +124,7 @@ Praxis had stopped breathing. “Higher,” he said, “at the hiccup. There is 
 
 It got light. The little god had cut a twig of the wild pear to take home, and wrapped it in the wet handkerchief. He had his hat on and his hand on the door.
 
-Praxis had the wheel, and could not go after him. He could not tell him to sing, for a goatherd had sung back to him once, long ago, about centipedes, and Praxis had told him to answer, and that was the end of the song. He knew what telling did.
+Praxis had the wheel, and could not go after him. He could not tell him to sing, for a goatherd had sung back to him once, long ago, about centipedes, and Praxis had told him to answer, and that was the end of the song.
 
 There was a best way to sing that song, and he knew every stone of it. He sang his own half crooked. He went round. He came down where he should have gone up, and he put in the hiccup, and it hurt him like a tooth.
 

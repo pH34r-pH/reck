@@ -50,11 +50,11 @@ Tyche rattled the twenty glaze-chips in the walnut tray all afternoon.
 
 Nine blue, eleven clay. Ten and ten. Eleven blue, nine clay. Once she got seventeen blue and leaned forward, hoping—then the next shake fell ten and ten again.
 
-Her smile went thin. Nothing forbade all twenty from turning cobalt together, yet five hundred rattles brought her no closer. Worse, the tray had stopped surprising her. Every rattle looked like the last: half-blue, half-clay, dull as mud.
+Her smile went thin. Five hundred rattles brought her no closer. Every rattle looked like the last: half-blue, half-clay, dull as mud.
 
 Across the room, Runa's cooled hearth-brick sat grey on the floor, drawing back not a single spark from the mild air around it.
 
-Tyche sat down on a brick-crate and shoved the walnut tray away from her knees. “Twenty would take a million shakes,” she muttered. She tipped Runa's whole glaze-bucket onto the floor—a hundred chips—and barely flinched when they settled flat half-blue, half-clay. “Nobody chose, and still I know how a crowd will look before I open my eyes.”
+Tyche sat down on a brick-crate and shoved the walnut tray away from her knees. “Twenty would take a million shakes,” she muttered. She tipped Runa's whole glaze-bucket onto the floor—a hundred chips—and barely flinched when they settled flat half-blue, half-clay.
 
 She drew a bruised pear from her cloak and laid it uneaten beside Runa's red-sauce jug.
 
@@ -72,7 +72,7 @@ Ergon let go of the press-bar and touched the iron screw. It stung his thumb. Hi
 
 “I didn't lose a spark,” Ergon said, wiping his neck.
 
-“No,” Runa told him, unbolting the door to let the cool lane-air rush in. “You didn't fetch the old warmth home, either. That's new heat straight out of your arms—and you paid extra.”
+“No,” Runa told him, unbolting the door to let the cool lane-air rush in. “You paid extra.”
 
 * * *
 
@@ -100,7 +100,7 @@ Tyche slung her cloak back over her shoulders. She slipped a hand into its folds
 
 Ergon wiped wet lime off his knuckles on a scrap of sacking, took his scorched drive-strap off the nail, and stepped clear of the wet step onto the floorboards. Dusk was settling over Wold. He slid a hand into his coat pocket and rattled the six blue chips once against his palm.
 
-“Once a spark runs into the air, you never fetch it home,” he said. “So I won't let it spill. I'll find a warmth tighter than any chimney—one that stays put and turns a wheel till the last spark is spent, and never pays a drop to the cold.”
+“I'll find a warmth tighter than any chimney,” he said, “one that stays put and turns a wheel till the last spark is spent, and never pays a drop to the cold.”
 
 Runa set her basket of blue-ringed eggs on the shelf above the thick inside wall and looked down at the mottled chips shining in the wet lime. “Sounds grand,” she said. “Or awful.”
 

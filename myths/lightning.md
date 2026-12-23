@@ -74,7 +74,7 @@ Auctions had started in the pilgrims' camp. Everyone wanted to sleep beneath the
 
 The grandmother from Karahunt, who had no ring, offered her teeth.
 
-So that was how it was done. Volta thought about the face, which had come to meet her nine nights running, and what she had offered it. A few trees. She would show it who wanted it more.
+Volta thought about the face, which had come to meet her nine nights running, and what she had offered it. A few trees.
 
 Clad in every fire she had, she came over Zoravan on the tenth night, and she did not come softly. She threw her lightning from her left hand to her right. She threw it from her crown to her hem. The rain she shook loose took the apricot terraces by the roots and carried them into the gorge, blossom and ladders and all, and the tents of the camp went after them.
 
@@ -97,8 +97,6 @@ She put her hand down.
 “Meet me,” she said, and held still, and held on to what she had.
 
 It came. It was no brighter than a moth, at the far edge of the copper, but it came, and the second bell ticked, and the third.
-
-So it had never wanted to be shown. It wanted her to keep what she was, and bring it.
 
 All that day the warm wind climbed the mountain and filled her, and everything in her that wished to be thrown, she kept. It hurt. By dark she was black again, and there was not one flicker on her anywhere. She thought about the oak. She knew what happened to things when she came close. She did not know what happened to her.
 

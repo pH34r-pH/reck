@@ -10,7 +10,7 @@ He eyed the brass cup. “A fire with no flue,” he said. “I can turn your wh
 
 “Tonight it won't even keep my soup hot,” Runa said, tucking her knuckles into her sleeves. “Before noon it barely warmed three cupfuls of well-water.”
 
-The latch clicked behind him, and Therma stepped in carrying her split wooden bowl. She was the goddess of heat, newly arrived in Wold after hearing of a chimney-less stone, and she moved lightly in small rooms because she knew what a careless hand of hers could do.
+The latch clicked behind him, and Therma stepped in carrying her split wooden bowl. She was the goddess of heat, newly arrived in Wold after hearing of a chimney-less stone, and she moved lightly in small rooms.
 
 She looked at Runa's grey hair, then at the crooked egg in the open iron box. “Still making fake eggs for hens?”
 
@@ -38,7 +38,7 @@ Ergon counted the beats with his thumb against the six blue chips in his pocket.
 
 Ergon stopped in the freezing lane beneath the north window. The pane stood furred in frost—except for one wet circle the size of a saucer where his drum's cold foot pressed the inside glass.
 
-He laid his palm against the thawed spot. Warmth was pouring straight out into the February wind. Across a stone barely hot as bathwater above the frost, his craftsman's hand knew the share at once: under one part in five was turning Runa's wheel, and more than four parts in five were leaking straight into the night.
+He laid his palm against the thawed spot. Warmth was pouring straight out into the February wind.
 
 He stepped back from the wet glass, his jaw set. “Still paying the cold.”
 
@@ -50,7 +50,7 @@ Ergon pushed back inside, forgetting the hemp mat. “More than four parts in fi
 
 He drew the cold foot a hand's breadth back from the frosty glass, then walled the north window and the foot itself right up in brick, packed ash, and wet lime from sill to lintel. No breath of the February night could reach the brass foot now.
 
-The nodding arm kept time a little while. Then warmth crept across the short brass drum with no cold glass left to carry it off. Inside the ash, the cold foot grew warm as the hot foot, and the trapped air stopped swelling and shrinking.
+The nodding arm kept time a little while. Then warmth crept across the short brass drum. Inside the ash, the cold foot grew warm as the hot foot, and the trapped air stopped swelling and shrinking.
 
 The low pipe-note fell flat. The arm slowed, shuddered once, and stopped dead. Runa's brush dragged a fat blue smear across her eighth egg.
 
@@ -68,8 +68,6 @@ Runa slipped out of her wool coat in the stifling air. “Well,” she said, set
 
 Ergon looked at the mottled hearth-step where mixed chips lay half-blue, half-clay forever. He looked at the grey stone spending itself under the dead cup, then at the brick wall he had just mortared over the north pane.
 
-A mill-wheel does not turn in a flat pond.
-
 Ergon sank bare fingers into the wet lime and wrenched the top brick free.
 
 * * *
@@ -80,13 +78,11 @@ For ten counts nothing moved. Then the glass drank heat off the brass foot. The 
 
 Therma looked at her empty split bowl, then at the dark lane beyond the pane. She stood up and opened the door.
 
-Ergon's scraped knuckles stung with lime. He did not pocket the six blue chips again. He gathered them off the bench and left them along the north sill, mixed blue and clay, beside the glass.
+Ergon's scraped knuckles stung with lime. He did not pocket the six blue chips again. He gathered them off the bench and left them along the north sill, beside the glass.
 
-The thawed circle was already widening on the pane. Every grain spent while the wheel stood stalled was gone for good, and the grey halves in the cup would keep halving and paying the night.
+The thawed circle was already widening on the pane.
 
 Runa pulled her wool coat back around her shoulders. “Cold glass again,” she said.
-
-“The foot has to stay cold,” Ergon answered. “The room can be warm as a bakehouse, if that foot has frost to pay.”
 
 Therma returned from the lane carrying her split bowl heaped with dry outside snow—so cold it squeaked under her fingers. She set it on the sill, held her fire tight behind her ribs so not a flake melted, and pressed the snow against the drum's cold foot.
 

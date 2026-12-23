@@ -34,7 +34,7 @@ She laid a goose feather across her tin hat and gripped a chalk stub. When a fla
 
 “Six!” Mina called. “Keep your wedges!”
 
-Fisk raised his hammer. Three marks meant a bolt close enough for the top bench, and Mina blew the pink conch. Six meant Grald was out on his wide ring of crags, so they kept cutting.
+Fisk raised his hammer. Three marks would have meant a bolt close enough for the top bench, and Mina would have blown the pink conch. Six meant Grald was out on his wide ring of crags, so they kept cutting.
 
 Grald was not a forgiving god, yet he came close the afternoon Fisk climbed the parapet after Mina's six, set a cider jug in his tin crown, and bared his head. One by one, the cutters bared theirs in the warm rain and cheered.
 
@@ -82,13 +82,9 @@ Every frightened prayer fed both gods alike, and neither gave an inch.
 
 Then the pink conch stopped.
 
-Grald had another bolt coiled in his hand. All his life he had listened into Ledge for praise alone: knuckles on brims, cheers in mist, cider in his name. Praise carried through any gale.
+Grald had another bolt coiled in his hand. He leaned over the pit, straining for that thin shell-note, and could not hear it in his own noise. His thunder bounced off the quarry walls and drowned everything beneath. Kelm's hail rattled the ridge. Down in the dark he could not tell if Mina had dropped the horn, or a slab had fallen, or Fisk still moved under his split hat.
 
-Now he leaned over the pit, straining for that thin shell-note, and could not hear it in his own noise. His thunder bounced off the quarry walls and drowned everything beneath. Kelm's hail rattled the ridge. Down in the dark he could not tell if Mina had dropped the horn, or a slab had fallen, or Fisk still moved under his split hat.
-
-One more stroke would make him louder than Kelm. It would also deafen him to the pit.
-
-Grald stared at his bright fist. Against his pride and the terror rising to feed him, he shut his fingers around the bolt until the white fire choked between his knuckles and died in smoke.
+Grald stared at his bright fist. He shut his fingers around the bolt until the white fire choked between his knuckles and died in smoke.
 
 “Hold your hand!” he called across the crest. “One quiet breath, and watch!”
 
@@ -130,7 +126,7 @@ He knelt and laid both palms on the hot, glazed crown of his anvil. He did not t
 
 The Old Horn screamed like iron snapping in winter. Fire ran up Grald's forearms and jolted his teeth as the seam gave way. The black tooth split into ragged shoulders, spilling glossy shards down both slopes and leaving a shale stair between east and west. Where his loudest ring had stood, only a gap for muddy boots remained.
 
-Grald rose slowly, his palms stinging, and hauled his clouds east. Kelm pulled hers west. He watched her dark wall settle over the flats, feeling the weight of a shared sky.
+Grald rose slowly, his palms stinging, and hauled his clouds east. Kelm pulled hers west. He watched her dark wall settle over the flats.
 
 In cold daylight, the wreck lay plain. Fisk dragged splintered rafters off the gate and laid his split hat on the parapet, the blue slate buried in slush. Across the pass, Tov fished charred cedar ribs from the mire, his wrights silent.
 

@@ -66,7 +66,7 @@ Up in the empty dome, Kinetos heard the timber crack and the brass boxes fall si
 
 * * *
 
-While Cale and Fenna were dragging soaked sheep from the wash, Kinetos walked down to Saltreach shingle. He said nothing to beg the boatmen back. He bent, picked up a snapped nub of harbour chalk from the wet planks under the wiped board, tucked the great sun-glass under his arm, and set out to find where his own rule stopped.
+While Cale and Fenna were dragging soaked sheep from the wash, Kinetos walked down to Saltreach shingle. He said nothing to beg the boatmen back. He bent, picked up a snapped nub of harbour chalk from the wet planks under the wiped board, tucked the great sun-glass under his arm, and set out.
 
 Where the pull was gentle and things moved slowly he tried the pier-clock, the flight of iron shot, the moon lifting the tide, the ferry crossing the bar. His reckoning and hers agreed to less than a tick, less than a coat of tar on a keel.
 

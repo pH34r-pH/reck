@@ -28,7 +28,7 @@ Shoes went on the fires last, and a barefoot people sang him up to the mother of
 
 He knew that work. He had stood just so once, looking at the first horse.
 
-“Oh, you beauty,” said Selektos, and then he heard what he had said. Three times he had taken the poor ones away and left the best.
+“Oh, you beauty,” said Selektos, and then he heard what he had said.
 
 “Favour us,” sang the coast. “Cut it out.” There was strength enough in it to keep that bough green, and the fig in his mouth, a hundred years, if he sat by it and cut. The rust would have the hundred years as well.
 

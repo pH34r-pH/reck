@@ -40,7 +40,7 @@ Fast asleep on her back lay the otter, with a garland of kelp wound twice about 
 
 “Then it will be no trouble,” said Praxis, and he said it kindly.
 
-Snip.
+Snip, went Praxis.
 
 The garlands came undone. The otters of Amon Bay went out on the ebb without waking, paw in paw, and off the cloth. Nobody at the table looked up.
 
@@ -64,7 +64,7 @@ They floated away in the sun, trailing their torn feet.
 
 “Goodbye,” said the herring, whose children had slept in the leaves, and bowed, and went. The rockfish folded their napkins. The seal rose, and the whale, and the birds. The crab begged pardon and backed out sideways. The ear-shells had lived on fallen leaves, and now none fell, and they starved where they sat.
 
-With no kelp to break the swell, the winter sea came in. It took the stair and the gate and the lower town. In the upper town they ate the dogs, and the bride buried her husband in a door. All the roofs shone, and there was smoke from eleven.
+The winter sea came in. It took the stair and the gate and the lower town. In the upper town they ate the dogs, and the bride buried her husband in a door. All the roofs shone, and there was smoke from eleven.
 
 * * *
 
@@ -74,7 +74,7 @@ She followed it. The whale's cable led to where the herring had been. The herrin
 
 “Vhsssh,” went the last of them through her fingers, and there was no weight on the end of it. It was tied to a small chair. Nobody had ever sat in it. There was a flat stone on the seat.
 
-Nexus put her finger where the cut was. Every cable in the bay had been hanging from that hair, and it had never once complained, and she had called that weighing nothing.
+Nexus put her finger where the cut was.
 
 She did not send for Praxis, or wait to be prayed to. She got up from her table, and she got up hungry, and she went into the north to look for an otter.
 

@@ -44,7 +44,7 @@ There were three heaps under three hatches, blue river stones, each as high as a
 
 “But I gave you ten apples running,” said Tyche. “Where are they?”
 
-Sib climbed up and patted the top of the apple heap. There they were, all ten under her palm, with three thousand and more beneath them. They had not been paid back. They had been drowned.
+Sib climbed up and patted the top of the apple heap. There they were, all ten under her palm, with three thousand and more beneath them.
 
 * * *
 
@@ -52,7 +52,7 @@ Sib climbed up and patted the top of the apple heap. There they were, all ten un
 
 She took hold of the barn roof and threw it. It went over the comet and came down in another country, and has been a chapel there ever since.
 
-Then she drew, to break them. She did not wait for morning. She drew with both arms, plum, plum, apple, quince, faster than the priests could shout, and for every fruit a stone jumped up out of the river by itself and came down on its heap. All the shouting she had ever been given, three hundred years of prayer, she put into her two hands. The apple heap leapt ahead by a hundred, and she roared.
+Then she drew. She did not wait for morning. She drew with both arms, plum, plum, apple, quince, faster than the priests could shout, and for every fruit a stone jumped up out of the river by itself and came down on its heap. All the shouting she had ever been given, three hundred years of prayer, she put into her two hands. The apple heap leapt ahead by a hundred, and she roared.
 
 Down in the square the blue cart was trying to obey her. She named a hill, and the oxen turned for it, and she had already named another. They went round and round with Sib standing up in the straw, swearing. On the hills every apple, plum and quince came down at once from the shaking, a year's bread rolling loose in the ditches, and the wasps came for it in the dark.
 
@@ -64,7 +64,7 @@ Bullocks know when to lie down. The two that drew the blue cart folded at the kn
 
 Then she turned her face and looked in.
 
-No one had ever seen the inside of that cloak, she least of all. There they lay, an apple, a plum and a quince. She saw how easy it was. She had only to close her fingers on the quince because it was the quince, and then do it again, and again. One heap would climb, and the thing in the barn would be broken by breakfast.
+No one had ever seen the inside of that cloak, she least of all. There they lay, an apple, a plum and a quince. She had only to close her fingers on the quince because it was the quince.
 
 Aspens shivered all down the lane, and the Fates came up it, three sisters carrying the fourth chair between them. They set it on the barn floor, in the middle of the heaps. It fitted.
 
@@ -76,11 +76,11 @@ She opened her hand. She turned her face away, stirred the dark, and took what c
 
 * * *
 
-Prophets at last, the star-readers took off their hats. They could no more name tomorrow's fruit than before, but they could tell any hill what to expect of thirty years, and it was dreadful how restful that was. If every hill came to the same in the end, the hills could share. After each market the flour was split three ways.
+Prophets at last, the star-readers took off their hats. They could no more name tomorrow's fruit than before, but they could tell any hill what to expect of thirty years, and it was dreadful how restful that was. After each market the flour was split three ways.
 
 It had to be, that first winter. The wasps had eaten the year. The oldest priest gave his bread away and died before the thaw, with the rope round his waist for a belt.
 
-And people prayed more quietly. A third was coming whether they shouted or not. By the next autumn there were ten thousand in the square instead of forty thousand, and Tyche, coming over the hill, dragged the mist off two valleys, not nine.
+And people prayed more quietly. By the next autumn there were ten thousand in the square instead of forty thousand, and Tyche, coming over the hill, dragged the mist off two valleys, not nine.
 
 “Move,” Sib told the bullocks. The fruit was an apple again. She turned the blue cart up the plum road regardless, and drove to the boy with the bad leg and married him sitting down.
 

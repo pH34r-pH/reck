@@ -22,7 +22,7 @@ Dissona ran all through the god, laughing and butting everyone she met. The peop
 
 Plague was what they were calling her within the week. She had been fair, you see. For every east dancer she butted a west one. One noon she stopped to enjoy the music and there wasn’t any. The god’s warm belly was going cold.
 
-“Say something,” said Dissona. It couldn’t. She had told it no, and it had listened.
+“Say something,” said Dissona.
 
 Lisping over the stubble came the Frost, courteous, with no front teeth. He put out one finger, and a piece of the god the size of a barn fell and did not hum.
 
@@ -36,9 +36,9 @@ Nobody had ever thanked her before.
 
 Feathers of ice were climbing the oak, and she climbed past them. At the Swarm’s heart one old scout was still dancing the east hollow on her last three legs. Dissona’s head went down by itself to butt her.
 
-A west bee got there first, half frozen, over the backs of her sisters. *Tp.* Then, on that spot, she danced the west. Dissona had been saying no since before there were rivers, and had not once had a house to offer afterward.
+A west bee got there first, half frozen, over the backs of her sisters. *Tp.* Then, on that spot, she danced the west.
 
-Somebody had to be stopped. She looked at the two bees, and for the first time since the making of the world she knew who it was.
+Dissona looked at the two bees.
 
 Purple in the face, she held it, both hands over her mouth and the word banging behind her teeth. Below her a dancer started, and another. East butted west and west butted east, and nobody was fair about it at all. Toward morning nine danced east for every eight west, then for every five, and then it went like a cart over a hilltop.
 

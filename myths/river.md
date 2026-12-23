@@ -60,7 +60,7 @@ Contrary things, thorn trees. It held on with every root, and he had to take it 
 
 Then he leaned on the plough himself and cut dead straight through the long grass, and turned it under, green side down. The hare ran ahead of him until there was one strip left standing and the hare was in it. And Kyber, who sets straight whatever strays, bent the plough. He went round. The hare went out through the gap and over the hill, and he did not see it again. Then he came back and ploughed the strip.
 
-He sowed, and breathed on it, and it was ripe by dark. Tecwyn took the last sack aboard. Weir and Middle, afraid of going hungry themselves, had kept the summer's barges tied up at their own landings. When Tecwyn came past Weir with that harvest, Weir felt safe at last, and loosed its ropes, and sent everything down after him. A fortnight later he came past Middle, and Middle did the same.
+He sowed, and breathed on it, and it was ripe by dark. Tecwyn took the last sack aboard. Weir and Middle had kept the summer's barges tied up at their own landings. When Tecwyn came past Weir with that harvest, Weir loosed its ropes, and sent everything down after him. A fortnight later he came past Middle, and Middle did the same.
 
 * * *
 
@@ -72,7 +72,7 @@ The first twenty struck the harbour wall and the next twenty climbed them. The s
 
 New grass came up over Quay with the first rains. The grain had sprouted where it lay, and there was a long green field from the hill to the sea, with nothing under it anybody could wake. The towns above saw what they had sent, and dared not ask for anything.
 
-Kyber lay down in it. It had no thorn tree and no hare. He had ploughed the only one that did. He shut his eyes. And because the river was quiet at last, he heard one voice, up under a roof beam, where a baker had climbed among the spiders and lived.
+Kyber lay down in it. It had no thorn tree and no hare. He had ploughed the only one that did. He shut his eyes. And he heard one voice, up under a roof beam, where a baker had climbed among the spiders and lived.
 
 “How long has she been praying?”
 

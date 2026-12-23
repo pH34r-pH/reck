@@ -48,11 +48,11 @@ Now the dish must rise, and the stones Ma'at took off to level it would be the w
 
 “All right, who's leaning on it?” said Paneb.
 
-Nobody was. They took out a moth. Ma'at had to add a stone to the other side, and another, and a third, before the beam came level. The tin had burned, and it was heavier.
+Nobody was. They took out a moth. Ma'at had to add a stone to the other side, and another, and a third, before the beam came level.
 
 “I am so great,” said Phlogiston, “that things miss me.” The smiths laughed and cut the tart.
 
-Ma'at looked at the little star. “Something came in when he went out,” she said, “and the door was open. I shall do it again with the door shut.” So the balance was carried down to the Hathe, where there was room, for the river was dry that summer.
+Ma'at looked at the little star. “I shall do it again with the door shut,” she said. So the balance was carried down to the Hathe, where there was room, for the river was dry that summer.
 
 * * *
 
@@ -80,9 +80,9 @@ Phlogiston lay down with his cheek on the bricks. Cold air came in at the little
 
 “Say goodbye to me,” he said.
 
-“I don't think you go anywhere,” said Teshet. She was crying. “I think it comes.”
+“I don't think you go anywhere,” said Teshet. She was crying.
 
-He knew it was so. He got up, and took her father's hammer off the wall.
+He got up, and took her father's hammer off the wall.
 
 * * *
 

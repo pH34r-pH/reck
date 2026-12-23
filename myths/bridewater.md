@@ -76,7 +76,7 @@ Where the turf came away a little lip of earth broke off. Into the low place wen
 
 He gathered up Ana and came down in one stride. The cut was far from the houses. The mere was running out to sea. The water went back down all twelve stairs and on down out of reach of the lifts.
 
-On the top stair Nisaba took the flower from behind her ear. She had counted right. She had never asked how many were coming.
+On the top stair Nisaba took the flower from behind her ear.
 
 All his life Dovren had been entitled to the work of every man and woman who called him Uncle. He opened his mouth to claim it. He wanted them all on the bank to stop the cut. Along the garden shore his relations were running after their boats. A man had his little boy by the seat of his breeches in one hand and his livelihood by a string in the other.
 
@@ -90,11 +90,11 @@ High above the gardens stood his feast hall where the two ends of the table met 
 
 Face down on the end of the table by the garden lifts, Ana watched the sea come in. The tide had turned. Back through the cut came a long line of foam and in it, rolling and dipping, a wooden wheel. Once as it turned she saw the sun on the bright brass plate at the hub.
 
-She reached for it. It went by. The sea gave back the wheel and kept the ring Veyle had pledged for the road.
+She reached for it. It went by. The sea gave back the wheel. It kept the ring that the goddess of loans had pledged for the road.
 
 Ana put her wet fingers in her mouth and spat.
 
-The tide climbed the stairs. All along both shores the growers set their wheels turning and tasted what came up in the buckets. This was what they had now to give the trees. The houses stood safe and there was no sweet water left to drink.
+The tide climbed the stairs. All along both shores the growers set their wheels turning and tasted what came up in the buckets. The houses stood safe and there was no sweet water left to drink.
 
 The boats came over from the low shore loaded to the gunwales. In their wedding clothes, with the flowers still fresh in their buttonholes, the people of both shores went up the long table carrying their children.
 

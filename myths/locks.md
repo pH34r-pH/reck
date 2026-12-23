@@ -52,11 +52,11 @@ In the eighth year the rain drove them home at noon.
 
 By then the corn stood in sheaves on the four quarters of the common. They had a fine crop outside the walls and four empty granaries inside. When the rain held on they agreed with a cheer to open all four gates at dawn and get it in together.
 
-Bess put the key of Bell in the cart and kept her hand on it. She could see the old spear racks on the wall of Bell. Let her own key come first and her sons could get out to meet anything Kit sent across the grass.
+Bess put the key of Bell in the cart and kept her hand on it. She could see the old spear racks on the wall of Bell.
 
 “Soon as I have mine,” she called to Kit.
 
-Kit could see the long hooks the salt diggers carried. He wanted his gate open before theirs. “Soon as I have mine,” he called to Linn.
+Kit could see the long hooks the salt diggers carried. “Soon as I have mine,” he called to Linn.
 
 And spears were cheap to make in a town full of flax knives, Linn thought, and kept the key of Blue Hill till Kit should send him the key of Salt. And Moss, who could still smell his flax burning whenever he saw those three red coats, held fast to the key of Rag Fair till Linn should send him his.
 
@@ -66,7 +66,7 @@ By noon Bess had heard her own words come all the way round the common and back 
 
 “Keep us safe,” they prayed that night, and in the dark Ananke felt the strength of four whole cities come into her hands again.
 
-Leave them a way to pass a spear from wall to wall and how could they feel safe? She locked the wheels of the carts. Still they begged. Under each gate was a gap big enough to pass a flat loaf through. She locked the gates to the ground.
+She locked the wheels of the carts. Still they begged. Under each gate was a gap big enough to pass a flat loaf through. She locked the gates to the ground.
 
 She had only locks.
 
@@ -94,7 +94,7 @@ She put it through a cut in the shutter into the empty hand of Bess.
 
 Six dry peas rattled on the floor of the watch house. The boys had upset the pot in the struggle. One went down on his knees to pick them up. The other saw his mother turn the great key once and slip out alone.
 
-His mother had a key. He let go the key of Bell before the key of Rag Fair came. Down the rope it flew.
+He let go the key of Bell before the key of Rag Fair came. Down the rope it flew.
 
 Now Kit had his own key. Away went the key of Salt to Linn. Away went the key of Blue Hill to Moss. And the lad on his knees at Rag Fair heard the cart come knocking against the shutter with the key his mother had waited for.
 
@@ -106,7 +106,7 @@ All around them people were cutting into the stacks to get at the sound grain in
 
 “Can you two keep that up till supper?” Bess asked.
 
-They could. They did. By supper the people of four cities had seen what it would cost to keep the great key in any one of them. They brought out Kit's furnace on rollers. Still the blades held, till Bess herself tossed the key into the white belly of the furnace.
+They could. They did. By supper the people of four cities had brought out Kit's furnace on rollers. Still the blades held, till Bess herself tossed the key into the white belly of the furnace.
 
 * * *
 

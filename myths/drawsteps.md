@@ -20,7 +20,7 @@ You ate those peaches leaning out over the gunwale with your sleeves up past you
 
 What had one extra dip cost? On the low shore opposite, where the ferryman lived, the water fell by less than the thickness of his thumbnail. It fell that much at every door round the mere. Every bit of the fruit was Dessa's.
 
-By the time the late peaches began to swell every cousin on the slope was taking the extra dip. By evening the ferry was rubbing her belly on the stones. At Dessa's wedding Dovren had made kin of the two shores and given kin leave to draw. He hadn't said how often.
+By the time the late peaches began to swell every cousin on the slope was taking the extra dip. By evening the ferry was rubbing her belly on the stones. At Dessa's wedding Dovren, the god of in-laws, had made kin of the two shores and given kin leave to draw. He hadn't said how often.
 
 “Tell me what you will swear to,” said Nisaba.
 
@@ -60,7 +60,7 @@ On the third evening there were two jars in the river row. Four in the garden ro
 
 Dessa took off her good coat and put it down for Rilla to walk on. The first step she took in the middle of it brought both sleeves up round her legs.
 
-Nisaba turned over the tablet. There was a wet mark against every name. Every house had kept the oath and the water had fallen all three days.
+Nisaba turned over the tablet. There was a wet mark against every name.
 
 She laid her own hand flat on the clean side.
 

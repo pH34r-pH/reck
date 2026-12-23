@@ -104,7 +104,7 @@ The third dog wore blue, white, blue, white, turn about. He would lose her at th
 
 * * *
 
-Autumn after autumn the beech leaves blew up in heaps against her ankles as she went from dog to dog. At the fourth dog she took the fourth span, at the fifth the fifth, always turning her own the other way. However she numbered them, for every dog she could put her finger on a fork where he went one way and she the other. Name the dog you think might bring her back. She came to him. She took that much trouble over him.
+Autumn after autumn the beech leaves blew up in heaps against her ankles as she went from dog to dog. At the fourth dog she took the fourth span, at the fifth the fifth, always turning her own the other way. Name the dog you think might bring her back. She came to him. She took that much trouble over him.
 
 There was no last dog. But one autumn the leaves blew back on to the beeches and there she stood again at the mouth of the wood, with her hair quite white. Viddy rose on his hind legs to put his paws on her shoulders, and she bent so that he could reach.
 

@@ -62,8 +62,6 @@ In the tenth she counted thirty and went on standing in the water till the lamps
 
 Ten fleets of three hundred had gone out. A thousand sails in all had been carried up the steps to Sophia.
 
-For once she wanted the others.
-
 * * *
 
 She took the shoes down off the peg. The sparrows flew up in a cloud. For the first time in her life Sophia went out of her temple to look.
@@ -82,15 +80,11 @@ She went aboard the next ship. Through the heart of the sail she saw the rock.
 
 Two thousand ships of Aster lie there off the Tern Rock. In every sail the same great hole. Straight through it the wind had gone and left the ship to drift broadside on to the teeth of the rock. She put her hand through the broken ribs of one.
 
-What she saw below fitted what she had seen above like a lid on a box.
-
 * * *
 
 One finger at a time she eased the boy's hand off the rope and took him up to his mother.
 
 Back up the steps they carried him between them. At her private door Sophia scuffed away the last of the dust. She set the shoes where she could step into them every morning.
-
-“I had to go and look,” she said.
 
 With the good shears she cut the gold heart out of the sail and laid it on the boy for a covering. His mother held the skein for her while she wound a shield of shining cord across the heart of every sail in Aster.
 

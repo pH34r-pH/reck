@@ -60,8 +60,6 @@ She pulled out the roll of turf. With both hands she tore away the hump down to 
 
 By the time the great brown hill of water behind it struck the bend there was a river running where the carts had run. It had cut so far down that even the top of the flood went by below the mouth of the old bed.
 
-Veyle could never give the carters back their road.
-
 “What have I got of my own?” she asked the keeper of accounts.
 
 “Everything anybody ever pledged to you and lost.”
@@ -78,7 +76,7 @@ On the low shore you got used to counting your neighbours in bed. You could hear
 
 The ferryman took a boatload of mothers over to the garden shore in search of their children and met his daughters halfway with a boatload of children in search of their mothers. They sorted them out in deep water. On landing he discovered he still had a child and went back.
 
-By breakfast the dog had brought Rilla one of her young man's boots. She and his mother went up the riverside track together. At the bend they stood in the dry mouth of the old bed and looked down a whole bank's height at the river. The flood was gone. The everyday water ran out to sea below them. To get into the long bed again it would have to be lifted up that step.
+By breakfast the dog had brought Rilla one of her young man's boots. She and his mother went up the riverside track together. At the bend they stood in the dry mouth of the old bed and looked down a whole bank's height at the river. The flood was gone. The everyday water ran out to sea below them.
 
 “You might give me a hand,” said a voice among the leaves.
 

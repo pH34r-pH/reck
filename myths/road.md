@@ -100,15 +100,13 @@ He drew breath to shout for help.
 
 “A hundred little pairs of clogs!”
 
-Now he knew who had called him by name.
-
 The kid hung by its neck in the fork of the thorn. Osk had both hands under its belly. Each time he filled his chest to sing he lifted it a little. Each time he sang he let it sink.
 
 Through every builder on the road Praxis cried, “Be free of me!”
 
 For a while all he could hear was the kid coughing.
 
-“Mend the fence,” said Osk to himself. He wanted to hear himself say something of his own choosing. He carried the kid home through the gap it had got out by.
+“Mend the fence,” said Osk to himself. He carried the kid home through the gap it had got out by.
 
 * * *
 

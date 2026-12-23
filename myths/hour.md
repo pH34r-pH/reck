@@ -90,8 +90,6 @@ He turned it over. On the back was room for one more answer.
 
 He sat a long while with his thumb in that hollow.
 
-“Then I shall go down the hill unsure,” he said.
-
 * * *
 
 He called for a hundred riders and gave them all one hour.
@@ -126,4 +124,4 @@ Over the horse's ears came the voice of the little one.
 
 And there the two sat knee to knee in the morning sun gnawing a rib between them.
 
-Concord carries the basket still. Of the greatest agreement he ever made he had been very nearly sure. He knows now that very nearly was as close as he could come. Every pair of brass hands since that dawn is cast with a gap.
+Concord carries the basket still. Every pair of brass hands since that dawn is cast with a gap.

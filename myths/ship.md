@@ -64,7 +64,7 @@ There was no carpenter aboard. Carpenters weigh as much as anyone. All night the
 
 * * *
 
-Gale and ship reached the amber coast together. On the reef stood the ribs of every ship that had tried to be first. With a keel she would have joined them. She went over it like a hand over a cat, and with no anchor to stop her ran up the beach and lay on her side, and amber ran in at the hatches.
+Gale and ship reached the amber coast together. On the reef stood the ribs of every ship that had tried to be first. She went over it like a hand over a cat, and with no anchor to stop her ran up the beach and lay on her side, and amber ran in at the hatches.
 
 Nobody was dead. Nobody would fetch them, either. Ilvane climbed out, knee deep in wealth, on a shore with nothing to buy, and the wind leaned on her back.
 

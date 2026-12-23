@@ -78,7 +78,7 @@ Resin was spitting out of the last torches when he came to the end. There were h
 
 Forty copies, from forty towns, in forty different hands, said a fistful of the bark, boiled black, at once. All forty had a long crooked line running from the last word down off the foot of the page, and all forty copyists had taken it for a root and drawn it with care.
 
-It was not a root. A monk had written the first of them, late at night, and had gone to sleep with the pen still moving. All the others were copied from his. That was written nowhere, so Mnemos did not have it.
+It was not a root. A monk had written the first of them, late at night, and had gone to sleep with the pen still moving.
 
 * * *
 
@@ -90,7 +90,7 @@ Fellowship had not happened between those two since the world began, and it was 
 
 “There is no such place as Skell,” said Forma.
 
-He knew there was. He had the name. He turned his head, and the dog, who was on top of the book, thumped its tail. Behind it were the coats, eights and nines, all down the hill in the first light. And for once in the life of the world somebody agreed with him.
+He knew there was. He had the name. He turned his head, and the dog, who was on top of the book, thumped its tail. Behind it were the coats, eights and nines, all down the hill in the first light.
 
 “A fistful of bark,” said Mnemos.
 

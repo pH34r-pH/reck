@@ -7,7 +7,7 @@ Nobody has an outline for you, and nobody will correct your taste. Your instruct
 - `tools/brief.md` — what a god is, the eight beats, the voice, and how the editor works. Where it speaks of "your kernel", that is the outline you are about to write.
 - `chronicle/canon.md` — what is settled, and the names already used. Do not contradict it. Do not answer its open questions unless your instructions say so.
 - `chronicle/map.md` — what has been taught and what is open. Each tale must teach at least one concept that is **open** or only **touched**, or tell a **pair** that nobody has told. Ids are in `chronicle/concepts.json`. If what you want is not on the map, you may add a concept: say its name, its field and one plain sentence.
-- The science must be true, and the listener must see it work.
+- The science must be true, and the listener must see it work, and nobody may explain it. Read "Clear, and unexplained" in the brief twice.
 - Do not open `myths/`, `commentary/`, `tools/kernels/` or anything else in `.drafts/`. You should not know how the others did it.
 
 ## What is yours

@@ -28,7 +28,7 @@ There was a pan, a cord, a mouse's nest, no mouse, and an apron on a nail. He un
 
 Impostor, he called it, but softly, and he looked round at the beans and the dogs, wondering.
 
-On the hillside the string went slack, here, then there. He opened his golden mouth to tell them the mill was empty.
+On the hillside the string went slack, here, then there. He opened his golden mouth.
 
 Then he shut it. He pressed the gate down with his thumb, and the river came in over the top. So he climbed into the water, tied on the apron as far as it would go, and set his shoulder under the wheel.
 
@@ -38,7 +38,7 @@ Kindling was wanted, when the flour came. They lit the ovens with the string tha
 
 The river never went back. Once, the second summer, he left the wheel to go and sing, and by the time he reached the coast there were small new graves. He learned to listen for marbles falling in the water, and when he heard one he pushed harder.
 
-They scolded him when the flour was coarse. On bad nights they leaned on the wall and told him things. No one had told him things since the goatherd. Far off the seas lay quiet, and whatever might have answered him there was not asked.
+They scolded him when the flour was coarse. On bad nights they leaned on the wall and told him things. No one had told him things since a goatherd once, across a valley. Far off the seas lay quiet, and whatever might have answered him there was not asked.
 
 “Ee-ow,” says the axle, every turn, and he is there now, up to the ribs. At night he sings his half of the song. Then he shuts his mouth and pushes, and where the rest should go the axle says its word. His face is wet, but it is a wet place.
 

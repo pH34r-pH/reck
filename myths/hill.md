@@ -34,7 +34,7 @@ Perched on the cabin roof among the washing sat the whole night watch of the har
 
 “Will you be wanting us to join in?”
 
-He very nearly said yes. There was no order left in the gold of his mouth, but he remembered what came of asking for an answer and then telling people how it went.
+He very nearly said yes.
 
 “Well,” he said, “here's my bit.”
 
@@ -78,7 +78,7 @@ Then the last lump fell off and the wheel stopped.
 
 * * *
 
-Meshed together inside the mill were two wheels, a great one on the axle and a little one on the spindle of the upper stone. Praxis could feel through his shoulder every tooth of the one take hold of a tooth of the other. He knew to an ounce what the snow had done.
+Meshed together inside the mill were two wheels, a great one on the axle and a little one on the spindle of the upper stone. Praxis could feel through his shoulder every tooth of the one take hold of a tooth of the other.
 
 Push for push he could do better than snow. He could do better than anything that came down that bank. Back went his heel in the cup.
 
@@ -136,7 +136,7 @@ Down came the water. The bowl filled and swung down and stayed down, full to the
 
 He put a finger under the lip and tipped the water out.
 
-He laughed for joy. He knew how to better that.
+He laughed for joy.
 
 Christening mugs were what the three potters had in the kiln, a whole year's children cooling in rows. He lifted out the rows on a finger. Off came the swinging bowl. He lashed the mugs by their handles to the rim in rows across its whole breadth, their bottoms pointing the way the wheel would go.
 

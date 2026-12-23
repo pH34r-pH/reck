@@ -34,11 +34,11 @@ Chrysopoe turned a blue-ringed egg in her palm. “My children could almost make
 
 “Don't,” Runa laughed. “Hens are loud.”
 
-Two dozen blue-ringed eggs dried along the window-shelf without a speck of soot. Because the bench-half kept her hands supple and her soup hot, and because she trusted the iced half in the larder to come out fresh in January, Runa oiled her trowel handles, hung her splitting-axe on the highest peg, and sent Mika the wood-carter away empty.
+Two dozen blue-ringed eggs dried along the window-shelf without a speck of soot. Runa oiled her trowel handles, hung her splitting-axe on the highest peg, and sent Mika the wood-carter away empty.
 
 Serva chalked JANUARY in neat letters beneath her rows of April dates. “Half for autumn,” she said, pleased as a grocer with a full loft. “Half waiting fresh in the ice for the deep freeze.”
 
-Every week Serva unlocked the larder to check the iron box, and every week she found the ice melted to water in its tray. “This box must leak,” she muttered each time, packing fresh ice around it and smearing new beeswax along the lid. She never once suspected the stone inside.
+Every week Serva unlocked the larder to check the iron box, and every week she found the ice melted to water in its tray. “This box must leak,” she muttered each time, packing fresh ice around it and smearing new beeswax along the lid.
 
 Runa balanced a tin of pea-soup straight on the brass cup. “If I'd had this at twenty, I'd never have learned to build a stove.”
 
@@ -46,7 +46,7 @@ Runa balanced a tin of pea-soup straight on the brass cup. “If I'd had this at
 
 Serva carried the iron box out of the cold larder sixty days later, on the first hard freeze of December, its lid wet again with melted ice.
 
-Runa's bench-half had dropped by half, warming only four cupfuls of well-water before noon instead of eight. Nobody had worried. That was why the larder held its twin.
+Runa's bench-half had dropped by half, warming only four cupfuls of well-water before noon instead of eight.
 
 Serva lifted out the iced half and set it in a brass cup beside the bucket. All morning they measured. By noon it had warmed four cupfuls and no fifth, matching the bench-half to the drop.
 
@@ -60,7 +60,7 @@ Runa stood at the window watching her last winter wood go up the kiln-flue. “T
 
 Neither god looked up.
 
-Chrysopoe waited for the kiln to cool, split the baked crumb open to lay bare its core, and tested it beside Serva's waxed crumb. Both warmed a thimble of well-water in the exact same time. White fire had not hurried one by a grain, and beeswax, salt, and Serva's calm had not paused the other.
+Chrysopoe waited for the kiln to cool, split the baked crumb open to lay bare its core, and tested it beside Serva's waxed crumb. Both warmed a thimble of well-water in the exact same time.
 
 Chrysopoe held her drop of glass over the grey ore, hunting for tired grains—cracked, dull, or older ones she might sort from the fresh.
 
@@ -73,8 +73,6 @@ Mika the wood-carter tapped his whip-handle against the frosted window as his sl
 Runa held her cold knuckles behind her apron. “I'm warm enough, Mika,” she called back, and watched his sled drag on into the snow.
 
 Behind her, Serva dropped both grey halves—the bench one and the iced one—into the single brass cup. Together they warmed eight cupfuls now, half of October's sixteen. She left the iron box empty beside them.
-
-“No use locking it up,” Serva said quietly. “It spends itself in the dark just the same.”
 
 Chrysopoe slipped her drop of glass back inside her collar and set Runa's chisel down without a clink. “My children made a gold grain out of lead,” she said, looking at the two grey halves. “They never told me the slag kept its own calendar.”
 

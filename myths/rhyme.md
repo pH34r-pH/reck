@@ -38,7 +38,7 @@ Forma looked up the path, which was wide and clean, with no old trees on it. She
 
 Conches blew along the coast. A shore of nations, saved in the night, came in boats to tell her, singing it. Forma held the paring up against the song. The song limped. She heard the runner's mouth fill. She stood there while the sun crossed Skell, and nobody hurried her.
 
-Then she put it back, and gave the thread a little pull, and the horse got up.
+Then she put the paring back in her apron, and gave the thread a little pull, and the horse got up.
 
 * * *
 

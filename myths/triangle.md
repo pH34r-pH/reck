@@ -16,7 +16,7 @@ Conjurers worked that harbor, and one of them, a girl called Sefa, had a trick t
 
 “Put out your hearths,” Ma'at told the two nations, “and give me the fire.”
 
-It was autumn, and high on Dorn the autumn has teeth. Every hearth on the plateau went dark in one evening, and the embers went up in cook pots and helmets to the three great mountains that stand around it, Anvil and Mother and the Heron, so far apart that no one living had seen all three. On each summit the nations built a lamp as tall as a temple, glazed with every window they owned. Thousands of priests fed the fires. The soldiers melted their swords and cast three bronze rings, each as wide as a threshing floor, to measure the corners with. They had given her all that kept them warm and all that kept them safe.
+It was autumn, and high on Dorn the autumn has teeth. Every hearth on the plateau went dark in one evening, and the embers went up in cook pots and helmets to the three great mountains that stand around it, Anvil and Mother and the Heron, so far apart that no one living had seen all three. On each summit the nations built a lamp as tall as a temple, glazed with every window they owned. Thousands of priests fed the fires. The soldiers melted their swords and cast three bronze rings, each as wide as a threshing floor, to measure the corners with.
 
 On the ninth night there was cooing in the lamp on Anvil, from inside the fire. The priests looked in and saw a pair of phoenixes, treading round in the coals as hens do in straw. Within the week there was a pair in each lamp. They brought cinnamon twigs from nobody knew where, and the whole plateau smelled like a feast, so the people made it one. They came up to the lamps to cook, Keld and Varra at the same fire, and quarreled about nothing worse than salt. Tobit and Brannoch, sharing a pot, found out at last who had been moving the stone. They laughed till they had to be held up, and the story went round every fire on Dorn.
 
@@ -62,7 +62,7 @@ There was nothing left to eat in that camp but apples, and Ma'at asked for one. 
 
 She looked at the apple. She looked at Dorn.
 
-“It isn't me,” she said quietly, and then so loudly that the snow came down off the Heron, “It isn't me! It's round! The whole world is round!” And far away in the House of Weights, with nobody near it, the little bell rang.
+“It isn't me,” she said quietly, and then so loudly that the snow came down off the Heron, “It isn't me!” And far away in the House of Weights, with nobody near it, the little bell rang.
 
 Lovely things, her maps were, with gold seas and little blown ships, and every one she had ever blessed was flat, and wrong. She had them all brought up to Dorn, her whole life's work, and lit them at the lamp on Anvil, and gave them out for hearth fire. The nations warmed their hands at coasts and kingdoms.
 

@@ -62,7 +62,7 @@ Rolf stepped clean across Serein's chalk line to peer closer at the wall.
 
 “I want to see what's cracked in your sky,” Rolf said, leaning over Petra's bench.
 
-Petra's lit grape-spirit lamp sat right below the shutter-slit, its faint blue flame shining through the lower half of the same narrow slit and crystal bar. On the dark strip of plaster directly beneath the sun's rainbow, the blue flame showed almost nothing.
+Petra had cut a second slit, the twin of the first, in a strip of brass. Her lit grape-spirit lamp stood behind it on the bench, so that its faint blue light fell through the lower half of the crystal bar. On the dark strip of plaster directly beneath the sun's rainbow, the blue flame showed almost nothing.
 
 As Rolf leaned forward, a dry crust of brine-salt flaked off his cracked thumb and dropped straight into the blue spirit-flame.
 
@@ -70,11 +70,11 @@ The tiny flame leaped fierce yellow. Through the lower half of the slit and crys
 
 Nobody moved. Rolf held up his white-crusted thumb and stared from the lamp to the wall.
 
-“I know that yellow,” Rolf said quietly. “I've watched my pan-salt spit that exact fierce yellow off hot stove-iron for forty winters. Look where it lands, Lord. Straight under your black scratch.”
+“I know that yellow,” Rolf said quietly. “I've watched my pan-salt spit that exact fierce yellow off hot stove-iron for forty winters.”
 
 Bera pressed her fist to her mouth. “It's a trick of the glass.”
 
-“The glass is clean,” Petra said. “Both beams came through the same knife-slit.”
+“The glass is clean,” Petra said. “Both beams came through it.”
 
 * * *
 
@@ -90,7 +90,7 @@ On the whitewashed plaster, the dark scratch in the sun's yellow did not brighte
 
 Serein froze. Petra reached out and drew the small lamp out of the sunbeam. At once the charcoal slash eased back to its usual sharp dark hair. She slid the salted lamp back into the noon beam, and the line turned soot-black again.
 
-The small, cooler flame was stealing from the blinding sun the exact yellow it shone in the dark. When Petra pulled the lamp aside, the thinner scratch still stood in the naked beam—already stolen before the light left the sky, by a cooler breath round the sun's white heart holding the very stuff that burned yellow inside Rolf's salt.
+When Petra pulled the lamp aside, the thinner scratch still stood in the naked beam.
 
 * * *
 
@@ -118,7 +118,7 @@ Serein had no answer for her. As the pennants fell along the estuary, he shrank 
 
 At dusk Rolf sat on an upturned tub outside his pan-house, Bera on the plank bench across from him, Serein standing quiet on the causeway beside them. Rolf pinched grey salt from his own pan onto his supper bread as though salting it with sky, and took a slow bite.
 
-“Summer or winter, I'm done washing my hands with shame,” Rolf said. He broke the loaf in two and pushed the half and the salt-dish across the planks toward Bera. “Eat, Bera. Whatever burns inside this pan is burning overhead.”
+“Summer or winter, I'm done washing my hands with shame,” Rolf said. He broke the loaf in two and pushed the half and the salt-dish across the planks toward Bera. “Eat, Bera.”
 
 Bera stared down at the grey salt, then at her split knuckles, then up at the dimming yellow sky. She took the bread, left the salt-dish untouched, and did not smile. Serein watched them both and did not look away.
 

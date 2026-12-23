@@ -26,7 +26,7 @@ She felt behind the horizon for more, and the only warm thing left was the fire 
 
 Applause was the first thing Therma had ever heard. In that cave they had beaten their dead hands together to get the blood back, and she had taken it for clapping, and stood up.
 
-If she left that fire, the south would have somewhere to walk to. If she took it, there would be nothing more to give anybody, ever. The forty towns had brought her their last onion, and they had stopped shivering. She looked at the old woman's hands.
+The forty towns had brought her their last onion, and they had stopped shivering. She looked at the old woman's hands.
 
 “I'm sorry,” said Therma, and reached between them and took it.
 
@@ -40,6 +40,6 @@ The thread leaped. It struck the top of the glass and broke it. She snatched her
 
 Mire lay all round the shore, and the albatrosses had come down on it and would not fly. Therma went on her knees through the shallows, turning over sledges. She was no taller now than a woman, and she was cold, and did not know what that was until she saw her arms shake.
 
-Far down in the south she could hear clapping. It was eleven kingdoms in a dark cave, beating their hands together. She knew now what it was, and what it had always been.
+Far down in the south she could hear clapping. It was eleven kingdoms in a dark cave, beating their hands together.
 
 The last sledge was the right way up, with the bowl still on it. She sat down in the mud with it and touched it to her lip. It was much too hot for anybody, and she bent her head and blew on it.

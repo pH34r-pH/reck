@@ -14,7 +14,7 @@ She said the words with them. She wanted one grain. One true grain of gold that 
 
 “Simmer,” she said to a mountain, and it did.
 
-This was the morning after the fair, and she was showing herself what she could do. The mountain was green stone from top to bottom, crumbly stuff, no use to anyone. She breathed on it. The green went black, the black went bright, and out of the foot of it ran a red river of copper, so that people came running with buckets, then with carts. She put her hand on a bank of mud and it was brick. She put her hand on red dirt and it was iron, and rang.
+This was the morning after the fair. The mountain was green stone from top to bottom, crumbly stuff, no use to anyone. She breathed on it. The green went black, the black went bright, and out of the foot of it ran a red river of copper, so that people came running with buckets, then with carts. She put her hand on a bank of mud and it was brick. She put her hand on red dirt and it was iron, and rang.
 
 “Green to red,” said Chrysopoe. “Dirt to iron. Soft to hard. Anything can be made into anything, if the fire is right.”
 
@@ -84,15 +84,15 @@ In front of every furnace there were two hollows in the ash. She put her thumb i
 
 “Knees,” said Pim.
 
-There was a small sharp pair where Gammer Thrupp had knelt, and a pair a yard apart for Stoop, who was fat. There were thousands. Chrysopoe had breathed on every one of these fires, and had asked each of them one question, and had been looking over their heads for the gold when they answered. She went along the whole row and learned the knees by heart.
+There was a small sharp pair where Gammer Thrupp had knelt, and a pair a yard apart for Stoop, who was fat. There were thousands. Chrysopoe went along the whole row and learned the knees by heart.
 
 “Confound the gold,” said Chrysopoe.
 
 She looked up at her chalk marks, all the failures in their rows, right across the night. She licked her thumb and rubbed out the first one, and in its place she wrote *bark*. She rubbed out the next and wrote *looking*. She wrote *purple*, and *white cups*, and *the green glaze that came out crackled*. It took her until morning, and then she read them over aloud and laughed. It was a big surprised laugh, and Pim's head came up. She had heard it before, in a bell.
 
-“Those are my children,” said Chrysopoe, “and I never once told them well done.”
+“Those are my children,” said Chrysopoe.
 
-She put Pim on one shoulder and the calf on the other, and she waded the river to go and say it.
+She put Pim on one shoulder and the calf on the other, and she waded the river.
 
 * * *
 

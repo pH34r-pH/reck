@@ -22,7 +22,7 @@ Mint fires were burning by then. In the sand lay the mould of two lips, each as 
 
 On the first morning of the seventh winter the god's voice came out of the master of the mint. “Bring me the best counter in the land, to count this gold.”
 
-That was the clerk of the granary. He put down his pen in the middle of a word, closed the velvet, and went. Praxis had strained toward the better, and something had given way, and it was not the snow.
+That was the clerk of the granary. He put down his pen in the middle of a word, closed the velvet, and went.
 
 * * *
 
@@ -36,15 +36,13 @@ Nobody stood to attention. There was no order in the gold. On the far hill a man
 
 Bacon was spitting on ten thousand fires when Signa came through the smoke, goddess of every message sent. Behind her came eleven women from Farrow, looking at the bacon.
 
-“All winter these came down to the granary,” said Signa, “and told an empty desk. Their houses are empty now too.”
+“All winter these came down to the granary,” said Signa, “and told an empty desk. There is nobody else in their houses now.”
 
 Each woman set her hollow door key to her lips and blew. The sound was all breath. It was the call. *Who's over there?* They waited, and blew again.
 
 Forks went down across the plain. The man with cake in his beard turned his back on the god, faced the women, and drew breath to answer.
 
-Praxis might have turned with him. He had the mouth for it now, and it was eleven doors. But he had had his song for one morning, and could already hear how it would sound without him in it.
-
-So he reached past the gold, and took hold of every throat that had ever built a hen house. “SING,” said the clerk, and the king, and the man on the far hill. “SING.”
+Praxis reached past the gold, and took hold of every throat that had ever built a hen house. “SING,” said the clerk, and the king, and the man on the far hill. “SING.”
 
 Visitors from six kingdoms said they never heard such singing. *COME OVER AND SEE*, all on one beat, and nobody flat. Chimneys fell. The women blew until red in the face. Then they laid eleven keys on the book's velvet, where they made no noise, and Signa took them home.
 

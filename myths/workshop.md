@@ -312,4 +312,4 @@ Readers named these as the most repeated moves in this cycle:
 
 ## Before publication
 
-Read aloud without the commentary. Remove lines that merely translate a scene. Have a second reader identify the turning point and predict a new outcome. Have a subject reviewer check what happens physically. Document invented chronology, translations and any cultural review still needed.
+Read aloud without the commentary. Remove lines that merely translate a scene. Ask one reader what happened, and mend whatever they got wrong. Ask another why, and if the answer comes quickly and in one sentence, find the place that told them and cut it. Have a second reader identify the turning point and predict a new outcome. Have a subject reviewer check what happens physically. Document invented chronology, translations and any cultural review still needed.

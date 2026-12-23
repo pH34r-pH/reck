@@ -32,7 +32,7 @@ She went on toward the cliff.
 
 “Kyber!” they screamed, and it poured into him until his arms shook. He could have thrown that cliff into another sea. He took hold of his own wrists. He did not even breathe.
 
-Clumps of sea-pink came up out of the dark, then the limpets. A thorn tree hung off the cliff by its roots, in flower, and it dragged along the rail and left blossom in people’s hair. Kyber held his wrists until the bones creaked. And the small push, given and left alone, told. Grandmother’s head stopped. It considered. Then it came back, wide, but not so wide as before.
+Clumps of sea-pink came up out of the dark, then the limpets. A thorn tree hung off the cliff by its roots, in flower, and it dragged along the rail and left blossom in people’s hair. Kyber held his wrists until the bones creaked. And the small push told. Grandmother’s head stopped. It considered. Then it came back, wide, but not so wide as before.
 
 At the far side he gave her another small one, and let go again. It was no easier the second time.
 
@@ -40,6 +40,6 @@ At the far side he gave her another small one, and let go again. It was no easie
 
 Nuccia, six years old, looked at the needle by daylight. “It’s saying no,” she said. It went a little to one side and a little to the other, and went on doing it while the hungry side came down to the beach with pots. They ate wet barley for a year and named their daughters after a barge.
 
-By then the harbors had emptied onto the sea. Kyber knew he would not dream of the field again. There would always be a push on its way to somebody. But nine hundred people had come ashore with thorn blossom in their hair, and he had smelled it awake.
+By then the harbors had emptied onto the sea. Nine hundred people had come ashore with thorn blossom in their hair, and he had smelled it awake.
 
 The Straits wander now, out into the gaps he made and back. A ship is turning there tonight. Kyber has touched her once, lightly. He has hold of his own wrists, the rocks are coming up out of the dark, and he is waiting.

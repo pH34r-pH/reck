@@ -62,17 +62,17 @@ Therma stood up and curled her fingers tight. “I never pushed a hair.”
 
 Serva answered with everything she had. She laid a dead calm on the yard so not a leaf twitched, mortared a second course of brick against the inside wall—two hand-breadths thick now—and locked the larder twice.
 
-Therma sat still by the stove with her split bowl dry in her lap, proving she shoved nothing.
+Therma sat still by the stove with her split bowl dry in her lap.
 
 For three more days the larder brick stayed cold. On the fourth evening since the fire was lit, the plaster grew warm under Serva's knuckles, and the front crate against the brick smelled faintly of cider. On the sill, the walnut-stain stood two finger-widths up the glass.
 
 Runa pulled out the spoiled front crate, bit into a soft russet, and chewed it without a word.
 
-Serva still glared at Therma as if she were shoving heat through the lime. Therma reached for Runa's tin of brick-tallies instead. She chalked even notches along the shelf, set one button on the center mark, and flipped a glaze-chip—blue for left, clay for right. The lone button hopped left, twice right, and back left, getting nowhere.
+Serva still glared at Therma. Therma reached for Runa's tin of brick-tallies instead. She chalked even notches along the shelf, set one button on the center mark, and flipped a glaze-chip—blue for left, clay for right. The lone button hopped left, twice right, and back left.
 
 “You see,” Serva snapped. “It goes nowhere.”
 
-Therma tipped the rest of the tin onto the center mark—a hundred buttons in one heap—and nudged each by the flip of the chip, favoring neither side. After one round the heap lay a notch wide on each side. After four rounds it had widened to two. Not a hand shoved it and not a breath blew, yet the crowd crept outward into one calm band while the front crate softened behind the locked door.
+Therma tipped the rest of the tin onto the center mark—a hundred buttons in one heap—and nudged each by the flip of the chip, favoring neither side. After one round the heap lay a notch wide on each side. After four rounds it had widened to two.
 
 * * *
 
@@ -96,7 +96,7 @@ Therma moved her stool back twice to stay out of the lime. “You are making the
 
 Before locking the larder that evening, Serva took Runa's stub of chalk from the button-shelf and wrote THE FOURTH OF APRIL in tall letters across the larder brick.
 
-Runa wedged her workbench sideways against the north window because the thirteen-hand wall had stolen nearly half her shop. She shoved the turnip basket underneath and dumped the jar of walnut-stain on the cobbles. Inside the shrunken larder, the two unspoiled back crates sat clear of the brick, while the spoiled crate stood in six jam-pots along the beam. At her brass wheel, Runa's left elbow knocked the new plaster unless she tucked it tight to her ribs.
+Runa wedged her workbench sideways against the north window. She shoved the turnip basket underneath and dumped the jar of walnut-stain on the cobbles. Inside the shrunken larder, the two unspoiled back crates sat clear of the brick, while the spoiled crate stood in six jam-pots along the beam. At her brass wheel, Runa's left elbow knocked the new plaster unless she tucked it tight to her ribs.
 
 “Tight fit,” Therma murmured, her knees nearly touching the stove.
 

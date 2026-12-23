@@ -64,7 +64,7 @@ On the thirteenth day the people of Ambry lay down in rows in the cut barley. Di
 
 They did hold on. When it was over, somebody had to open the hands.
 
-Six thousand of the twenty thousand died. That is three in every ten. Theriac knew that number. It was the number for water. Near enough the number for frogs.
+Six thousand of the twenty thousand died. That is three in every ten.
 
 “Stands to reason,” said Theriac, who had gone grey, “that they were holding it wrong.”
 
@@ -92,7 +92,7 @@ He put the worst at the north end, which was peppermint, where fourteen more had
 
 Last, at the south end, he set down toad.
 
-Saying nothing, he walked the whole mile with his palm flat on the tops of the heaps. There was one small step at the start, up from peppermint, and after that they rose under his hand as smooth as the back of a hill. He came to the toad. It was one small step up, the same as the first. It was only where the hill stopped.
+Saying nothing, he walked the whole mile with his palm flat on the tops of the heaps. There was one small step at the start, up from peppermint, and after that they rose under his hand as smooth as the back of a hill. He came to the toad. It was one small step up, the same as the first.
 
 He took toad away. Lavender stood at the end now, the one that had won by twelve. Somebody would have put that on a door.
 

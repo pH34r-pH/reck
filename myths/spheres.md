@@ -78,7 +78,7 @@ He took hold. He dug his knees in, and clenched his back round ten heavens to ke
 
 Nothing so much as tinkled.
 
-The masons said it first, because a mason knocks on every wall he meets. “If a thing can go through and there's no knock,” they said, “there's no wall.” By the end of the month every kitchen knew it. There was no crystal up there. Nobody was angry. People put the brass heaven away in the cupboard, and at night they pulled up the blanket and simply went to sleep.
+The masons said it first, because a mason knocks on every wall he meets. “If a thing can go through and there's no knock,” they said, “there's no wall.” By the end of the month every kitchen knew it. Nobody was angry. People put the brass heaven away in the cupboard, and at night they pulled up the blanket and simply went to sleep.
 
 Hardly anybody said “Hold.”
 
@@ -95,8 +95,6 @@ Only Sabeth Lorne was there. She was old now, and still brought him apples, most
 Orbis looked at her sleeping. His left arm gave.
 
 Bike is the old word for a wasps' nest. The ground jumped, and the bike jumped in its hoops. He saw what the wasps did. Not one of them tried to hold it up. They ran in over the young ones and lay down on them, wing over wing.
-
-All his life he had thought there were two things, holding and dropping.
 
 “Oh,” said Orbis.
 
@@ -122,9 +120,9 @@ She crept out. He was no bigger than she was, and going out like a lamp, and the
 
 She did not know. Ananke was standing in the orchard with leaves in her hair. She had been looking for that road ever since.
 
-“There was no road down,” she said. “They were never going to fall.”
+“There was no road down,” she said.
 
-He thought about his knees, and all the mornings he had leaned into place. It was the whole of his life, and it had not been needed for one night of it.
+He thought about his knees, and all the mornings he had leaned into place.
 
 “Then I can look,” he said.
 

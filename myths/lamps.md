@@ -22,7 +22,7 @@ She lit her finger again and reached toward the Rock. At the wrist the flame was
 
 She looked back at the empty water. “I said none,” said Signa, and the asses began to scream.
 
-“Come here,” she said to every noise on the land, and it came. The screaming left the asses with their mouths still open. The fiddle came, and the snores of forty towns, and the bells with their ropes still jerking, and the surf off two hundred miles. She shut her mouth on it all. The bride was in the middle of a word, and it left her. In a loft at Senn a child called for its mother on the stair, and was not heard, and fell. Signa felt that one go in. She held on, and closed her eyes, which had told her none, and put her ear to the sea.
+“Come here,” she said to every noise on the land, and it came. The screaming left the asses with their mouths still open. The fiddle came, and the snores of forty towns, and the bells with their ropes still jerking, and the surf off two hundred miles. She shut her mouth on it all. The bride was in the middle of a word, and it left her. In a loft at Senn a child called for its mother on the stair, and was not heard, and fell. Signa felt that one go in. She held on, and closed her eyes, and put her ear to the sea.
 
 * * *
 
@@ -34,7 +34,7 @@ Thirty. Twenty-nine.
 
 Beckoning was no use, and no fire she had would carry. So Signa knelt where the bar was open, and the sea stood up the cliffs on either side, and she let the coast out. Out went bells, surf, fiddle, asses and snoring, in one long note from one place, and twenty-nine crews turned their heads the same way.
 
-It tore her. She was made to take in and not to give out, and her voice split and has been two notes ever since. In Thole the goose jumped on the table. The pilots ran for their boats, Pask still knotted to his, and rowed out toward the roar.
+It tore her. Her voice split and has been two notes ever since. In Thole the goose jumped on the table. The pilots ran for their boats, Pask still knotted to his, and rowed out toward the roar.
 
 The first boat in was full of sheep.
 

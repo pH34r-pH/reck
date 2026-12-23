@@ -44,7 +44,7 @@ On Monday morning Lade walked the parapet and stopped beside the fourth boom. Th
 
 “It hangs loose a quarter of the day,” Lade said, tapping the chalk slate with her oak rod. “Three booms lift sixty baskets an hour. Your boats land fifty-seven. Even with three, you have three lifts left over every hour.”
 
-Edtrid set down her willow knife and rose from the steps. “Your slate smooths the day flat, Lady. The sea never lands smooth. Five boats drop on one wave, and my herring sit in the sun.”
+Edtrid set down her willow knife and rose from the steps. “Five boats drop on one wave, and my herring sit in the sun.”
 
 “Sixty beats fifty-seven in every harbour on earth,” Lade said.
 
@@ -126,4 +126,4 @@ An hour later the swell thinned. The fourth boom slowed, stopped, and hung empty
 
 The fourth crew stepped out of their drum to eat bread and dry their shirts on the warm chalk. Up at the salt-sheds, nobody spat on a ledger. The chalk-boy chalked fifty-nine beside eighty and left the spare space unmarked.
 
-Ask any harbour-warden in Chine why the fourth boom hangs loose a quarter of the day, and he will point to Lade sitting beside it on the chalk parapet, the two halves of her snapped oak tally-rod laid across her lap. When the tide runs thin and the brass hook swings idle in the sea-wind, Lade nods at it and keeps the room open where the next five boats will land.
+Ask any harbour-warden in Chine why the fourth boom hangs loose a quarter of the day, and he will point to Lade sitting beside it on the chalk parapet, the two halves of her snapped oak tally-rod laid across her lap. When the tide runs thin and the brass hook swings idle in the sea-wind, Lade nods at it.
