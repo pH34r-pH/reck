@@ -100,7 +100,7 @@ def page(path, title, description, body, here="", cls=""):
     nav = "".join(f'<a href="{u}"{" aria-current=page" if u == here else ""}>{t}</a>' for u, t in NAV)
     full = "The Reck" if path == "" else f"{title} · The Reck"
     out = f"""<!doctype html>
-<html lang="en">
+<html lang="en" data-register="folio">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -112,6 +112,7 @@ def page(path, title, description, body, here="", cls=""):
 <meta property="og:type" content="{"article" if "tale" in cls else "website"}">
 <link rel="icon" href="/icon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/brygada.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/tokens.css">
 <link rel="stylesheet" href="/style.css">
 <script src="/early.js"></script>
 <script src="/reck.js" defer></script>
@@ -210,7 +211,7 @@ def home():
 <section class="begin">
 <h2>Where to begin</h2>
 <ul class="picks">{begin}</ul>
-<p><a href="/tales/">All {count} stories</a></p>
+<p class="onward"><a href="/tales/">All {count} stories</a></p>
 </section>
 <section class="runs">
 <h2>Three that must be heard in order</h2>
@@ -226,7 +227,7 @@ def tales_index():
         rows = "".join(
             f'<li data-slug="{s}" data-find="{esc((TALES[s]["title"] + " " + " ".join(TALES[s]["gods"]) + " " + " ".join(c["says"] + " " + c["name"] for c in teaches(s))).lower())}">'
             f'{cord(TALES[s]["shape"], 26, 84, knot=2.2)}<div><h3>{a_tale(s)}</h3><p>{esc(FIELD["heard"][s])}</p></div>'
-            f'<p class="long">{minutes(TALES[s]["body"])} min aloud</p></li>' for s in g["tales"])
+            f'<p class="long meta-rail">{minutes(TALES[s]["body"])} min aloud</p></li>' for s in g["tales"])
         out.append(f'<section class="group" id="{g["id"]}"><h2>{esc(g["title"])}</h2>' + (f'<p>{esc(g["note"])}</p>' if g["note"] else "") + f"<ul>{rows}</ul></section>")
     page("tales", "The stories", "Every story collected so far, and where it was heard.", f"""
 <h1>The stories</h1>
@@ -262,24 +263,24 @@ def tale_page(slug):
     if tale["other"]:
         rows.append(f'<dt>Also told</dt><dd><a href="/tales/{slug}/other/">Another way</a>, by somebody who had not heard this one</dd>')
     note, end = tale["note"], ENDINGS[slug]
-    place = "" if group["id"] == "alone" else f'<p class="in"><a href="/tales/#{group["id"]}">{esc(group["title"])}</a>, {i + 1} of {len(group["tales"])}</p>'
+    place = "" if group["id"] == "alone" else f'<p class="in meta-rail"><a href="/tales/#{group["id"]}">{esc(group["title"])}</a>, {i + 1} of {len(group["tales"])}</p>'
     on = (f'<a class="next" href="/tales/{following}/"><span>Next night</span>{esc(TALES[following]["title"])}</a>' if following
           else '<a class="next" href="/tales/"><span>That is the end of it</span>Choose another story</a>')
     page(f"tales/{slug}", tale["title"], FIELD["heard"][slug], f"""
 <article data-slug="{slug}">
 <header>{place}<h1>{esc(tale["title"])}</h1>
 <p class="heard">{esc(FIELD["heard"][slug])}</p>
-<div class="laid">{cord(tale["shape"], 300, 44, "cord side", side=True)}<p>{minutes(tale["body"])} minutes aloud</p></div></header>
+<div class="laid">{cord(tale["shape"], 300, 44, "cord side", side=True)}<p class="meta-rail">{minutes(tale["body"])} minutes aloud</p></div></header>
 <div class="follow" aria-hidden="true">{cord(tale["shape"], 48, 460, "cord follow-cord")}</div>
 <div class="story" id="story">
 {prose(tale["body"])}
 </div>
 <section class="says" aria-label="What the fieldworker says">
-<p class="who">The fieldworker says</p>
+<p class="who meta-rail">The fieldworker says</p>
 {prose(end["says"])}
 </section>
 <section class="hung" aria-label="Four lines">
-<p class="who">As the cord goes back</p>
+<p class="who meta-rail">As the cord goes back</p>
 <p class="verse">{"".join(f"<span>{esc(v)} </span>" for v in end["verse"])}</p>
 </section>
 <p class="done" id="done">{on}</p>
@@ -300,7 +301,7 @@ def tale_page(slug):
         body = re.sub(r"^\*Another telling.*?\*\n", "", body).strip()
         page(f"tales/{slug}/other", f"{title}, told another way", f"A second telling of {title}.", f"""
 <article>
-<header><p class="in"><a href="/tales/{slug}/">Back to the usual telling</a></p><h1>{esc(title)}</h1>
+<header><p class="in meta-rail"><a href="/tales/{slug}/">Back to the usual telling</a></p><h1>{esc(title)}</h1>
 <p class="heard">Told another way, by somebody who had not heard the usual one. Where the two disagree, most tellers side with the other.</p></header>
 <div class="story">{prose(body)}</div>
 <p class="done"><a class="next" href="/tales/{slug}/"><span>Now compare</span>The usual telling</a></p>
@@ -369,7 +370,7 @@ def fragments():
         slip = f'<aside class="notes"><h2>Notes, for afterwards</h2><p>{esc(f["slip"])}</p></aside>' if f["slip"] else ""
         page(f"fragments/{f['id']}", f["title"], f"{f['title']}, as told by three people who had never met.", f"""
 <article>
-<header><p class="in"><a href="/fragments/">Told three ways</a></p><h1>{esc(f["title"])}</h1><ol class="jump">{jump}</ol></header>
+<header><p class="in meta-rail"><a href="/fragments/">Told three ways</a></p><h1>{esc(f["title"])}</h1><ol class="jump">{jump}</ol></header>
 {parts}
 {slip}
 <p class="done"><a class="next" href="/fragments/{nxt["id"]}/"><span>Another, told three ways</span>{esc(nxt["title"])}</a></p>
@@ -415,14 +416,14 @@ def about_page():
 <p>Most of the gods are new. A few have old names, among them Ma'at from Egypt, Nisaba from Sumer, and Tyche, Ananke and Sophia from Greece. What they do here is made up. It is not a description of what anybody believed.</p></section>
 <section><h2>The rest</h2>
 <p>The site remembers which stories you have finished and whether you chose the night page. That is kept in your own browser and sent nowhere. There are no cookies, no accounts and no counters.</p>
-<p>The text is set in Brygada 1918, a typeface that was made in Poland, lost, and found again in a museum many years later. That part is true. The rest is in Familjen Grotesk. Both are free to use under the Open Font License.</p></section>
+<p>The text is set in Brygada 1918, a typeface that was made in Poland, lost, and found again in a museum many years later. That part is true. The rest is in Familjen Grotesk. Both are free to use under the Open Font License. The small field labels borrow a typewriter face from your own device.</p></section>
 """, cls="study")
 
 
 def main():
     load()
     DIST.mkdir(parents=True, exist_ok=True)
-    for name in ("style.css", "reck.js", "early.js", "icon.svg", "staticwebapp.config.json"):
+    for name in ("tokens.css", "style.css", "reck.js", "early.js", "icon.svg", "staticwebapp.config.json"):
         shutil.copy(SITE / name, DIST / name)
     shutil.copytree(SITE / "fonts", DIST / "fonts", dirs_exist_ok=True)
     home(), tales_index(), gods_page(), knowledge_page(), study_page(), about_page(), fragments()
@@ -431,7 +432,7 @@ def main():
     page("404.html", "Nobody here", "There is no page here.", """
 <h1>Nobody has told us that one.</h1>
 <p class="lead">There is no page here. It may have been moved, or it may never have been written down.</p>
-<p><a href="/tales/">See the stories we do have</a></p>
+<p class="onward"><a href="/tales/">See the stories we do have</a></p>
 """, cls="list")
     slips = [f"{f.relative_to(DIST)}: {m[0]}" for f in DIST.rglob("*.html") if f.parent.name != "about"
              for m in re.finditer(r"\b(?:GPT|Claude|Gemini|language models?|fiction\w*|are invented|is invented|inventions)\b", f.read_text(encoding="utf-8"))]
